@@ -1,0 +1,542 @@
+[
+  {
+    "id": "pd-0610-0610-42-m-j-26-q1",
+    "code": "0610/42/M/J/26 · Q1",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Transport in Plants",
+    "subtopic": "Transpiration and potometer investigation",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 10,
+    "timeMinutes": 12,
+    "prompt": "A student investigated the effect of wind speed on the rate of transpiration in a plant shoot.\nFigure 1.1 shows the apparatus used.\nAs water is taken up by the plant shoot, the air bubble in the capillary tube moves towards the shoot.\n\nThe student used a fan set at different speeds to change the wind speed.\nHe measured the distance travelled by the air bubble in 300 seconds.\nThe results of the student's investigation are shown in Table 1.1.\n\nTable 1.1\n| wind speed / m s⁻¹ | distance travelled by the air bubble in 300 s / mm | rate of transpiration / mm s⁻¹ |\n| 0 | 2 | 0.01 |\n| 2 | 12 | 0.04 |\n| 4 | 20 | 0.07 |\n| 6 | 35 | 0.12 |\n| 8 | 115 | 0.38 |\n| 10 | 135 | |",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "text": "Calculate the rate of transpiration for a wind speed of 10 m s⁻¹ where the distance moved by the bubble was 135 mm in 300 seconds.\nWrite your answer in Table 1.1.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(ii)",
+        "text": "Describe the effect on the rate of transpiration of increasing the wind speed in this investigation.",
+        "marks": 2
+      },
+      {
+        "label": "(a)(iii)",
+        "text": "Suggest why the rate of transpiration is only an estimate of water uptake in a plant.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(iv)",
+        "text": "State two other environmental factors that can change the rate of transpiration in a plant shoot.",
+        "marks": 2
+      },
+      {
+        "label": "(b)",
+        "text": "Explain how transpiration causes the movement of water in the xylem.",
+        "marks": 4
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDYwIDI1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSAxLjEgUG90b21ldGVyIGFwcGFyYXR1cyBzaG93aW5nIGEgcGxhbnQgc2hvb3QsIHJlc2Vydm9pciwgY2FwaWxsYXJ5IHR1YmUsIHJ1bGVyLCBhaXIgYnViYmxlIGFuZCBiZWFrZXIgb2Ygd2F0ZXIiPjxyZWN0IHdpZHRoPSI0NjAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTQ4IDkyIEw0OCAxNTIgUTQ4IDE2NiA2NCAxNjYgTDE0MiAxNjYgTDE0MiAxNTIgTDEwNiAxNTIgTDEwNiAxMjIgTDk0IDEyMiBMOTQgMTUyIEw2NCAxNTIgUTYyIDE1MiA2MiAxNTAgTDYyIDkyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cmVjdCB4PSI0NSIgeT0iODQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNCIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjxsaW5lIHgxPSI1NSIgeTE9IjEwNiIgeDI9IjU1IiB5Mj0iMjQiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cGF0aCBkPSJNNTUgMjQgUTUxIDE2IDU1IDEwIFE2MCAxNiA1NSAyNCBaIiBmaWxsPSIjMTc1OTRhIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS4xIi8+PHBhdGggZD0iTTU1IDQwIFEzMiAzMiAyMiA0NiBRMzggNDYgNTUgNDAgWiIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik01NSA2MiBRMjQgNTggMjQgODggUTQ0IDc0IDU1IDYyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNNTUgNTIgUTg0IDQ0IDc2IDgwIFE2MCA2NiA1NSA1MiBaIiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHBhdGggZD0iTTk0IDEwMiBDODIgOTQgODIgNzggOTIgNzAgTDEwOCA3MCBDMTE4IDc4IDExOCA5NCAxMDYgMTAyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSI5MCIgeT0iMTA0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMTEiIHI9IjMuNSIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMiIvPjxyZWN0IHg9IjExMCIgeT0iMTA3IiB3aWR0aD0iNSIgaGVpZ2h0PSI4IiBmaWxsPSIjZDRkY2Q3IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHJlY3QgeD0iMTQyIiB5PSIxNTEiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNiIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjxyZWN0IHg9IjE3NiIgeT0iMTM1IiB3aWR0aD0iMTE4IiBoZWlnaHQ9IjQyIiBmaWxsPSIjZDRkY2Q3IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PGxpbmUgeDE9IjE4MiIgeTE9IjE0NSIgeDI9IjI4OCIgeTI9IjE0NSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNMTg2IDE0NSB2LTYgTTE5MiAxNDUgdi00IE0xOTggMTQ1IHYtNCBNMjA0IDE0NSB2LTQgTTIxMCAxNDUgdi02IE0yMTYgMTQ1IHYtNCBNMjIyIDE0NSB2LTQgTTIyOCAxNDUgdi00IE0yMzQgMTQ1IHYtNiBNMjQwIDE0NSB2LTQgTTI0NiAxNDUgdi00IE0yNTIgMTQ1IHYtNCBNMjU4IDE0NSB2LTYgTTI2NCAxNDUgdi00IE0yNzAgMTQ1IHYtNCBNMjc2IDE0NSB2LTQgTTI4MiAxNDUgdi02IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMSIvPjxwYXRoIGQ9Ik0xNTYgMTU2IEwzMTYgMTU2IFEzMjQgMTU2IDMyNCAxNjQgTDMyNCAxOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI1LjUiLz48cGF0aCBkPSJNMTU2IDE1NiBMMzE2IDE1NiBRMzI0IDE1NiAzMjQgMTY0IEwzMjQgMTk2IiBmaWxsPSJub25lIiBzdHJva2U9IiNlNGVmZTkiIHN0cm9rZS13aWR0aD0iMyIvPjxlbGxpcHNlIGN4PSIyMzYiIGN5PSIxNTYiIHJ4PSI0LjUiIHJ5PSIyLjIiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNMzA0IDE3NiBMMzA0IDIxNCBRMzA0IDIyMCAzMTAgMjIwIEwzMzYgMjIwIFEzNDIgMjIwIDM0MiAyMTQgTDM0MiAxNzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNMzA1IDE4NiBMMzQxIDE4NiBMMzQxIDIxNCBRMzQxIDIxOSAzMzYgMjE5IEwzMTAgMjE5IFEzMDUgMjE5IDMwNSAyMTQgWiIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTc1OTRhIiBzdHJva2Utd2lkdGg9IjEiLz48ZyBzdHJva2U9IiM0YjU2NTIiIHN0cm9rZS13aWR0aD0iMS4xIj48bGluZSB4MT0iNzQiIHkxPSI1NiIgeDI9IjEyNCIgeTI9IjM0Ii8+PGxpbmUgeDE9IjEwNiIgeTE9Ijg2IiB4Mj0iMTYwIiB5Mj0iNzIiLz48bGluZSB4MT0iMzIwIiB5MT0iMTU2IiB4Mj0iMzY4IiB5Mj0iMTA0Ii8+PGxpbmUgeDE9IjE4OCIgeTE9IjE3NCIgeDI9IjE2NiIgeTI9IjIwNiIvPjxsaW5lIHgxPSIyMzYiIHkxPSIxNjAiIHgyPSIyMjQiIHkyPSIyMjIiLz48bGluZSB4MT0iMzMyIiB5MT0iMjAyIiB4Mj0iMzc4IiB5Mj0iMTkwIi8+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGYzZDMyIj48dGV4dCB4PSIxMjgiIHk9IjM2Ij5wbGFudCBzaG9vdDwvdGV4dD48dGV4dCB4PSIxNjQiIHk9Ijc2Ij5yZXNlcnZvaXI8L3RleHQ+PHRleHQgeD0iMzQ0IiB5PSI5OCI+Y2FwaWxsYXJ5IHR1YmU8L3RleHQ+PHRleHQgeD0iMTQ4IiB5PSIyMTgiPnJ1bGVyPC90ZXh0Pjx0ZXh0IHg9IjE5NiIgeT0iMjM2Ij5haXIgYnViYmxlPC90ZXh0Pjx0ZXh0IHg9IjM4MiIgeT0iMTk0Ij53YXRlcjwvdGV4dD48dGV4dCB4PSIzOTIiIHk9IjIzNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzRiNTY1MiI+bm90IHRvIHNjYWxlPC90ZXh0Pjx0ZXh0IHg9IjE5OCIgeT0iMjQ2IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTQxOTE4Ij5GaWd1cmUgMS4xPC90ZXh0PjwvZz48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "(a)(i) B1",
+        "text": "0.45",
+        "marks": 1
+      },
+      {
+        "code": "(a)(ii) MP1",
+        "text": "(as windspeed increases the rate of transpiration) increases / there is a positive correlation / AW (A (rate of) water uptake for transpiration; I linear)",
+        "marks": 1
+      },
+      {
+        "code": "(a)(ii) MP2",
+        "text": "not a linear relationship / greater increase in (transpiration) rate at higher wind speeds / AW (A exponential / not linear / AW)",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iii) B1",
+        "text": "any one from: not all of the water (taken up by the plant) is lost through transpiration; (named) use of water by a plant (e.g. photosynthesis / turgidity / enzyme reactions / solvent; R used in respiration; A released from respiration)",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iv) B2",
+        "text": "any two from: temperature (A heat); humidity (A moisture in air); light intensity; AVP e.g. soil moisture / AW, carbon dioxide concentration / level",
+        "marks": 2
+      },
+      {
+        "code": "(b) B4",
+        "text": "any four from: 1 transpiration pull; 2 water moves up the xylem (A water moves from root to leaf); 3 there is a column of water molecules (in the xylem); 4 water molecules are held together by forces of attraction between them / AW (A cohesion between water molecules); 5 loss of water from leaf (cells) lowers water potential at the top of the plant / in the leaf / AW; 6 (this) pulls on / creates tension, on water molecules (in xylem); 7 water evaporates / water vapour moves, from the surfaces / cell walls, of mesophyll cells OR water evaporates into air spaces in the mesophyll; 8 loss of water (vapour) by diffusion, through stomata (out of leaf)",
+        "marks": 4
+      }
+    ],
+    "workedSolution": "(a)(i) Rate = distance ÷ time = 135 mm ÷ 300 s = 0.45 mm s⁻¹.\n(a)(ii) As wind speed increases, the rate of transpiration increases (positive correlation), and the relationship is non-linear with a steeper increase at higher wind speeds.\n(a)(iii) Not all water absorbed is lost in transpiration because some water is used by the plant for photosynthesis, maintaining turgidity, or as a solvent.\n(a)(iv) Temperature and humidity (or light intensity).\n(b) Water evaporates from the surfaces of mesophyll cells into air spaces and diffuses out through stomata. This lowers the water potential in the leaf cells, creating tension (transpiration pull) that pulls a continuous column of water molecules up the xylem, held together by cohesive forces of attraction between water molecules.",
+    "examinerNote": "In (a)(iii), stating that water is used in respiration is rejected (water is released in respiration, not used).",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q2",
+    "code": "0610/42/M/J/26 · Q2",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Human Influences on Ecosystems",
+    "subtopic": "Sustainable resources, fish farming, eutrophication and conservation",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 23,
+    "timeMinutes": 28,
+    "prompt": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Describe what is meant by a sustainable resource.",
+        "marks": 2
+      },
+      {
+        "label": "(b)",
+        "text": "Tilapia is a type of fish that is eaten by many people around the world.\nIn the wild, tilapia feed on producers.\nFish farmers grow these fish in water in outdoor ponds.\nThe ponds are positioned to maximise access to sunlight.\nSuggest how maximising sunlight leads to an increase in the growth of tilapia.",
+        "marks": 3
+      },
+      {
+        "label": "(c)(i)",
+        "text": "Tilapia are a good source of protein. Some farmers add waste organic material to the ponds as a source of mineral ions for the fish.\nState the name of the mineral ion that provides an element found in all proteins.",
+        "marks": 1
+      },
+      {
+        "label": "(c)(ii)",
+        "text": "State one reason why proteins are important in the human diet.",
+        "marks": 1
+      },
+      {
+        "label": "(c)(iii)",
+        "text": "State the name of a process that could occur if the farmer adds excessive waste organic material to the pond.",
+        "marks": 1
+      },
+      {
+        "label": "(d)",
+        "text": "One way of conserving wild fish stocks is to regulate the size of the holes in the nets that are used to catch the fish.\nExplain how this helps to conserve fish stocks.",
+        "marks": 4
+      },
+      {
+        "label": "(e)",
+        "text": "Some species are threatened with extinction.\nExplain the reasons why species become endangered.",
+        "marks": 6
+      },
+      {
+        "label": "(f)",
+        "text": "Organisms can be conserved in captive breeding programmes by using the techniques of artificial insemination (AI) and in vitro fertilisation (IVF).\nDescribe the processes of artificial insemination (AI) and in vitro fertilisation (IVF).\n\nartificial insemination (AI)\nin vitro fertilisation (IVF)",
+        "marks": 5
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "(a) MP1",
+        "text": "produced as rapidly as it is used (A it is renewable; I regrown / reused / recycled)",
+        "marks": 1
+      },
+      {
+        "code": "(a) MP2",
+        "text": "(idea that it) does not run out",
+        "marks": 1
+      },
+      {
+        "code": "(b) B3",
+        "text": "any three from: 1 plants / producers / phytoplankton / algae (use light) to photosynthesise; 2 light energy is converted to chemical energy / glucose; 3 more plants / producers / food / (chemical) energy / biomass (for the fish); 4 (so more / faster) production of new cells / (named) tissues (in fish) (A fish can reproduce (more)); 5 AVP e.g. (photosynthesis produces) oxygen for aerobic respiration (of fish) / less competition (between tilapia) for food",
+        "marks": 3
+      },
+      {
+        "code": "(c)(i) B1",
+        "text": "nitrate (A ammonium (ions))",
+        "marks": 1
+      },
+      {
+        "code": "(c)(ii) B1",
+        "text": "(needed for) growth / repair (tissues) / AVP (R repair cells; A making muscle / enzymes / antibodies / hormones / new cells / named protein; I ref. to energy)",
+        "marks": 1
+      },
+      {
+        "code": "(c)(iii) B1",
+        "text": "eutrophication (I algal bloom)",
+        "marks": 1
+      },
+      {
+        "code": "(d) B4",
+        "text": "any four from: 1 holes should be large (ora; I nets are large); 2 small / young / non-target / AW fish escape OR only large / old / target fish are caught; 3 small / young / escaped fish are able to grow (to adults) / reach sexual maturity / reach breeding age (ora); 4 (small / young / escaped fish) can reproduce (ora); 5 (results in) larger / maintains populations / number of a fish (species) (in the wild) (ora; A more young fish produced to replace older ones that are caught)",
+        "marks": 4
+      },
+      {
+        "code": "(e) B6",
+        "text": "any six from: 1 climate change / global warming / (enhanced) greenhouse effect (A increased named greenhouse gas emissions); 2 (climate change / changed environment / less genetic variation) means that species less able to adapt / evolve (fast enough); 3,4 named example of habitat destruction (max 2: urbanisation / deforestation / mining / land clearing / monocultures / intensive livestock farming / natural disasters; A habitat destruction / loss for MP3); 5 (habitat destruction / pollution) causes a lack of (named) / more competition for resources (necessary for survival); 6 hunting (by humans); 7 overharvesting; 8,9 named examples of pollutants (max 2: pesticide / non-biodegradable plastics / poison / excess fertiliser / untreated sewage / oil spill / nuclear radiation; A pollution for MP8; I named greenhouse gases); 10 causes a decrease in the population size / number of a species; 11 (decreased population size results in) less genetic variation (within the species) (A reduced gene pool / inbreeding / genetic diversity); 12 (decreased population size results in) reduced reproduction / harder to find a mate; 13 introduced / invasive / alien species OR new predator; 14 causes (too much) competition with (local) species (for resources); 15 disruption of food chain / web OR description (I disruption of ecosystem unqualified); 16 example of consequence of disrupted ecosystem (e.g. fewer pollinators resulting in less reproduction of plant); 17 disease that kills whole / most of a population (before the population can recover) / AW; 18 AVP",
+        "marks": 6
+      },
+      {
+        "code": "(f) B5",
+        "text": "any five from: 1 ref. to (female given) fertility drugs / LH and FSH / drugs for ovulation / drugs for egg production (AI or IVF); 2 ref. to screening / selecting / quality checking sperm (AI / IVF) / embryos (IVF) / eggs (IVF) (R screening of sperm and eggs for AI); 3 freeze semen / sperm (AI or IVF) / embryos (IVF) / eggs (IVF) OR use sperm bank (AI) OR use sperm (AI or IVF) or eggs (IVF) or embryos (IVF) collected far away / long ago (A gametes for eggs and sperm); AI: 4 semen / sperm / male gamete collected / extracted (R extract/collect of sperm and eggs); 5 semen / sperm / male gamete inserted into vagina / uterus / (near) cervix / oviduct; 6 ref. to (sperm insertion) at the time of fertility / ovulation; IVF: 7 gametes / eggs and sperm collected / extracted; 8 fertilisation / described occurs outside the body / in a dish / in a laboratory / AW (A egg nucleus and sperm nucleus fuse/join/combine outside the body; A inject/insert sperm into egg); 9 embryo inserted in uterus; 10 AVP (e.g. use of surrogate mother (IVF) / many embryos inserted at same time (IVF) / gametes selected from different populations to improve genetic variation)",
+        "marks": 5
+      }
+    ],
+    "workedSolution": "(a) A resource produced as rapidly as it is removed/used so that it does not run out.\n(b) Maximising sunlight increases photosynthesis by algae/producers, converting more light energy into chemical energy/biomass, giving tilapia more food for faster production of new cells and tissues.\n(c)(i) Nitrate ions.\n(c)(ii) Needed for growth and repair of tissues (or making enzymes/antibodies/hormones).\n(c)(iii) Eutrophication.\n(d) Using nets with larger mesh holes allows young/small fish to escape so they can grow to sexual maturity and reproduce, maintaining wild fish populations.\n(e) Factors include climate change reducing ability to adapt, habitat destruction (e.g. deforestation, urbanisation), pollution (e.g. plastics, pesticides), hunting/overharvesting, introduced species increasing competition, disrupted food webs, disease, and resulting small populations with reduced genetic variation and fewer mates.\n(f) In AI, sperm/semen is collected (and may be screened or frozen) and inserted into the female's uterus/vagina around ovulation. In IVF, fertility drugs stimulate egg production, eggs and sperm are collected, fertilisation occurs outside the body in a laboratory dish, and resulting embryos are implanted into the uterus.",
+    "examinerNote": "In (c)(ii) 'repair cells' is rejected (must be tissues or making new cells). In (d) 'nets are large' is ignored—specify that the holes/mesh must be large. In (f) do not claim eggs are extracted or screened during AI.",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q3",
+    "code": "0610/42/M/J/26 · Q3",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Reproduction",
+    "subtopic": "Human male reproductive system and meiosis",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Easy",
+    "marks": 9,
+    "timeMinutes": 11,
+    "prompt": "Figure 3.1 shows the human male reproductive system.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Use the information in Figure 3.1 to complete Table 3.1.\n\nTable 3.1\n| name | letter from Figure 3.1 | function |\n| | E | |\n| prostate gland | | |\n| | F | |\n| | | tube for urine and sperm to pass through |\n| penis | | |",
+        "marks": 5
+      },
+      {
+        "label": "(b)",
+        "text": "Meiosis occurs in structure J in Figure 3.1.\nExplain the importance of meiosis occurring in structure J.",
+        "marks": 4
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzgwIDI4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSAzLjEgRGlhZ3JhbSBvZiB0aGUgaHVtYW4gbWFsZSByZXByb2R1Y3RpdmUgc3lzdGVtIHdpdGggc3RydWN0dXJlcyBsYWJlbGxlZCBELCBFLCBGLCBHLCBIIGFuZCBKIj48cmVjdCB3aWR0aD0iMzgwIiBoZWlnaHQ9IjI4MCIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik0xNDIgMzAgQzE0MiAxMiAyMjIgMTIgMjIyIDMwIEMyMjIgNTggMjA2IDcyIDE4MiA4MiBDMTU4IDcyIDE0MiA1OCAxNDIgMzAgWiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjxjaXJjbGUgY3g9IjE4MiIgY3k9Ijk4IiByPSIxNiIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik0xNjQgODIgQzE1OCA2OCAxNjQgNTYgMTcwIDY0IEMxNzIgNzIgMTY4IDc4IDE2NiA4NCIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0yMDAgODIgQzIwNiA2OCAyMDAgNTYgMTk0IDY0IEMxOTIgNzIgMTk2IDc4IDE5OCA4NCIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0xODIgODIgTDE4MiAyMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI0LjUiLz48cGF0aCBkPSJNMTgyIDgyIEwxODIgMjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNzggMTAwIEwxNTIgMTAwIEMxMzQgMTAwIDEyMCA3MiAxMTQgNTYgQzEwNiAzOCA5MiA0OCA5OCA3MiBMMTE2IDExNiBDMTIyIDEzMiAxMDYgMTY0IDEwOCAxOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTE3OCAxMDAgTDE1MiAxMDAgQzEzNCAxMDAgMTIwIDcyIDExNCA1NiBDMTA2IDM4IDkyIDQ4IDk4IDcyIEwxMTYgMTE2IEMxMjIgMTMyIDEwNiAxNjQgMTA4IDE5MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik0xODYgMTAwIEwyMTIgMTAwIEMyMzAgMTAwIDI0NCA3MiAyNTAgNTYgQzI1OCAzOCAyNzIgNDggMjY2IDcyIEwyNDggMTE2IEMyNDIgMTMyIDI1OCAxNjQgMjU2IDE5MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMTg2IDEwMCBMMjEyIDEwMCBDMjMwIDEwMCAyNDQgNzIgMjUwIDU2IEMyNTggMzggMjcyIDQ4IDI2NiA3MiBMMjQ4IDExNiBDMjQyIDEzMiAyNTggMTY0IDI1NiAxOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNMTY0IDEyOCBMMTY0IDIwNiBDMTY0IDIxOCAxNzIgMjI2IDE3OCAyMjggTDE4NiAyMjggQzE5MiAyMjYgMjAwIDIxOCAyMDAgMjA2IEwyMDAgMTI4IiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGxpbmUgeDE9IjE4MiIgeTE9IjEyOCIgeDI9IjE4MiIgeTI9IjIyNiIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMTI4IiBjeT0iMTc0IiByeD0iMjAiIHJ5PSIzMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTQgMTI4IDE3NCkiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48ZWxsaXBzZSBjeD0iMjM2IiBjeT0iMTc0IiByeD0iMjAiIHJ5PSIzMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE0IDIzNiAxNzQpIiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTTEwMiAxMjIgQzExMCAxMjggMTAwIDE1OCA5NCAxODIgQzg4IDIwNCAxMTQgMjE2IDEzOCAyMDYgQzE0OCAyMDIgMTU0IDE5MCAxNTggMTc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHBhdGggZD0iTTI2MiAxMjIgQzI1NCAxMjggMjY0IDE1OCAyNzAgMTgyIEMyNzYgMjA0IDI1MCAyMTYgMjI2IDIwNiBDMjE2IDIwMiAyMTAgMTkwIDIwNiAxNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48ZyBzdHJva2U9IiM0YjU2NTIiIHN0cm9rZS13aWR0aD0iMS4yIj48bGluZSB4MT0iMTk0IiB5MT0iMTA0IiB4Mj0iMzAwIiB5Mj0iODYiLz48bGluZSB4MT0iMjQ4IiB5MT0iMTI0IiB4Mj0iMzI0IiB5Mj0iMTM2Ii8+PGxpbmUgeDE9IjI2NCIgeTE9IjE5NiIgeDI9IjMxNCIgeTI9IjIwOCIvPjxsaW5lIHgxPSIxODIiIHkxPSIxOTYiIHgyPSIyMzgiIHkyPSIyNDYiLz48bGluZSB4MT0iMTc0IiB5MT0iMTg2IiB4Mj0iMTI2IiB5Mj0iMjQ0Ii8+PGxpbmUgeDE9IjEyMiIgeTE9IjE4NiIgeDI9IjU2IiB5Mj0iMjIyIi8+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYzZDMyIj48dGV4dCB4PSIzMDYiIHk9IjkwIj5EPC90ZXh0Pjx0ZXh0IHg9IjMzMCIgeT0iMTQxIj5FPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjE0Ij5GPC90ZXh0Pjx0ZXh0IHg9IjI0MiIgeT0iMjU2Ij5HPC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iMjU2Ij5IPC90ZXh0Pjx0ZXh0IHg9IjQyIiB5PSIyMzAiPko8L3RleHQ+PC9nPjx0ZXh0IHg9IjE1OCIgeT0iMjcyIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MTkxOCI+RmlndXJlIDMuMTwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "(a) Row 1 B1",
+        "text": "sperm duct | E | transports / AW sperm (from testis / to urethra) (I transports seminal fluid / semen; R transports urine and sperm)",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 2 B1",
+        "text": "prostate gland | D | produces / secretes seminal / nutrient-rich / alkaline fluid (for sperm cells to use) (A stops urine release during sperm release; I produces semen (fluid))",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 3 B1",
+        "text": "scrotum | F | holds / contains / protects / AW the testes (outside the body) (A allows sperm / testes to be cool(er); I regulate / maintain temperature)",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 4 B1",
+        "text": "urethra | G | tube for urine and semen to pass through",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 5 B1",
+        "text": "penis | H | delivers / passes / AW sperm / semen into the vagina OR for urination OR removal / excretion of urine OR urine released out the body",
+        "marks": 1
+      },
+      {
+        "code": "(b) B4",
+        "text": "any four from: 1 (J) produce sperm / male gametes; 2 for sexual reproduction; 3 to halve the number of chromosomes / produce haploid (daughter / sperm) cells OR reduction division (A 46 to 23 chromosomes); 4 so that sperm can fertilise an egg (cell) / female gamete (A sperm nucleus can fuse / join / combine with egg nucleus); 5 (zygote / fertilised egg / offspring) is diploid / has two sets of chromosomes (A maintains diploid number from one generation to the next / AW); 6 allows genetic variation (between sperm / in offspring to occur) (A creates genetically different (daughter) cells); 7 (sperm) determines the sex of the offspring / maintains a 50:50 ratio between the sexes in a population (A sperm will have either an X or a Y chromosome)",
+        "marks": 4
+      }
+    ],
+    "workedSolution": "(a) Row 1: sperm duct, E, transports sperm from testis to urethra.\nRow 2: prostate gland, D, secretes alkaline/nutrient-rich seminal fluid.\nRow 3: scrotum, F, holds and protects the testes outside the body so they remain cooler.\nRow 4: urethra, G, tube for urine and sperm to pass through.\nRow 5: penis, H, delivers semen into the vagina (or removes urine from the body).\n(b) Structure J is the testis, where meiosis produces haploid male gametes (sperm) by halving the chromosome number (46 to 23). When a sperm fertilises a haploid egg, the diploid number is restored in the zygote; meiosis also produces genetic variation among gametes.",
+    "examinerNote": "In (a), claiming the sperm duct transports urine and sperm is rejected; for the scrotum, simply stating 'regulates temperature' is ignored—specify it holds/protects the testes or keeps them cooler.",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q4",
+    "code": "0610/42/M/J/26 · Q4",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Coordination & Response",
+    "subtopic": "Blood glucose regulation and diabetes",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 13,
+    "timeMinutes": 16,
+    "prompt": "Glucose is a carbohydrate.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "List the chemical elements that are found in all carbohydrates.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(i)",
+        "text": "Figure 4.1 is a diagram that shows part of the human digestive system.\nState the letter of the structure shown in Figure 4.1 that:\nproduces urea\nproduces pepsin",
+        "marks": 2
+      },
+      {
+        "label": "(b)(ii)",
+        "text": "Structure M in Figure 4.1 releases a hormone that increases blood glucose concentration.\nState the name of this hormone and explain how it increases blood glucose concentration.",
+        "marks": 3
+      },
+      {
+        "label": "(b)(iii)",
+        "text": "State the name of one other hormone that increases blood glucose concentration.",
+        "marks": 1
+      },
+      {
+        "label": "(c)",
+        "text": "People with diabetes cannot control their blood glucose concentration.\nFigure 4.2 is a graph that shows the changes in blood glucose concentration after eating a meal in a person without diabetes and in a person with diabetes.\nDescribe the differences between the blood glucose concentrations of the person without diabetes and the person with diabetes.",
+        "marks": 3
+      },
+      {
+        "label": "(d)",
+        "text": "Outline the treatment for type 1 diabetes.",
+        "marks": 3
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjQwIDI4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSA0LjEgUGFydCBvZiB0aGUgaHVtYW4gZGlnZXN0aXZlIHN5c3RlbSB3aXRoIHN0cnVjdHVyZXMgTCwgTSwgTiwgUCwgUSBhbmQgRmlndXJlIDQuMiBHcmFwaCBvZiBibG9vZCBnbHVjb3NlIGNvbmNlbnRyYXRpb24gYWZ0ZXIgZWF0aW5nIGEgbWVhbCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSIyODAiIGZpbGw9IiNmZmZmZmYiLz48Zz48cGF0aCBkPSJNMTY0IDE2IEwxNjQgNDYgTDE4MCA0NiBMMTgwIDE2IiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTYyIDE3OCBDNDYgMTIyIDUwIDYwIDExMCA0NiBDMTQ0IDQyIDE5MCA0OCAyMTQgNTggQzIwMiA4OCAxNjQgMTE0IDE0MiAxMDggQzEyNiAxMjggODQgMTc2IDYyIDE3OCBaIiBmaWxsPSIjZDRkY2Q3IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHBhdGggZD0iTTE0NCA0NiBDMTQwIDY2IDEzMiA5NiAxMzAgMTA4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTk0IDE0MiBDODIgMTQ2IDg0IDEyOCAxMDIgMTE4IEMxMTIgMTEyIDExOCAxMTggMTEwIDEzMCBDMTA0IDEzOCA5OCAxNDIgOTQgMTQyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48cGF0aCBkPSJNMjEyIDY0IEMyNDQgNjQgMjUwIDExMiAyMjQgMTQ2IEMxOTggMTc2IDE0NiAxNzQgMTI2IDE0OCBDMTE0IDEzMiAxMzggMTE0IDE2NCAxMTIiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNMTI0IDEzNiBDMTA0IDE0OCAxMDIgMTkyIDEyOCAyMTggQzE1NCAyNDIgMTg2IDIyMCAyMDIgMjEyIEMyMTQgMjA2IDIyMiAyMjAgMjIwIDIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTI0IDEzNiBDMTA0IDE0OCAxMDIgMTkyIDEyOCAyMTggQzE1NCAyNDIgMTg2IDIyMCAyMDIgMjEyIEMyMTQgMjA2IDIyMiAyMjAgMjIwIDIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMzQgMTg0IEMxNDQgMTc0IDE3OCAxNzQgMjI2IDE1NCBDMjM2IDE1MCAyMzQgMTY0IDIxOCAxNzYgQzE5NiAxOTIgMTYyIDIxMiAxNDIgMjA0IEMxMzIgMjAwIDEyOCAxOTAgMTM0IDE4NCBaIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTEzOCAxODggTDIyMCAxNjIiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNMTEwIDEyNCBMMTM0IDE4NCIgc3Ryb2tlPSIjMTc1OTRhIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxnIHN0cm9rZT0iIzRiNTY1MiIgc3Ryb2tlLXdpZHRoPSIxLjEiPjxsaW5lIHgxPSI3NCIgeTE9IjgwIiB4Mj0iMzIiIHkyPSI3MCIvPjxsaW5lIHgxPSI5OCIgeTE9IjEzMiIgeDI9IjMyIiB5Mj0iMTYyIi8+PGxpbmUgeDE9IjEzMiIgeTE9IjIxNCIgeDI9Ijk4IiB5Mj0iMjQ0Ii8+PGxpbmUgeDE9IjE5NCIgeTE9IjE4NCIgeDI9IjI1NCIgeTI9IjE5NCIvPjxsaW5lIHgxPSIyMjQiIHkxPSI5NiIgeDI9IjI2MiIgeTI9Ijc0Ii8+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYzZDMyIj48dGV4dCB4PSIxOCIgeT0iNzQiPlE8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE2NiI+UDwvdGV4dD48dGV4dCB4PSI4NiIgeT0iMjU2Ij5OPC90ZXh0Pjx0ZXh0IHg9IjI1OCIgeT0iMTk4Ij5NPC90ZXh0Pjx0ZXh0IHg9IjI2NiIgeT0iNzYiPkw8L3RleHQ+PC9nPjx0ZXh0IHg9IjEyMiIgeT0iMjcyIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MTkxOCI+RmlndXJlIDQuMTwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAwLDApIj48ZyBzdHJva2U9IiNkNGRjZDciIHN0cm9rZS13aWR0aD0iMC44Ij48bGluZSB4MT0iNzAiIHkxPSIyNCIgeDI9IjMxMCIgeTI9IjI0Ii8+PGxpbmUgeDE9IjcwIiB5MT0iNTYiIHgyPSIzMTAiIHkyPSI1NiIvPjxsaW5lIHgxPSI3MCIgeTE9Ijg4IiB4Mj0iMzEwIiB5Mj0iODgiLz48bGluZSB4MT0iNzAiIHkxPSIxMjAiIHgyPSIzMTAiIHkyPSIxMjAiLz48bGluZSB4MT0iNzAiIHkxPSIxNTIiIHgyPSIzMTAiIHkyPSIxNTIiLz48bGluZSB4MT0iMTEwIiB5MT0iMjQiIHgyPSIxMTAiIHkyPSIxODQiLz48bGluZSB4MT0iMTUwIiB5MT0iMjQiIHgyPSIxNTAiIHkyPSIxODQiLz48bGluZSB4MT0iMTkwIiB5MT0iMjQiIHgyPSIxOTAiIHkyPSIxODQiLz48bGluZSB4MT0iMjMwIiB5MT0iMjQiIHgyPSIyMzAiIHkyPSIxODQiLz48bGluZSB4MT0iMjcwIiB5MT0iMjQiIHgyPSIyNzAiIHkyPSIxODQiLz48bGluZSB4MT0iMzEwIiB5MT0iMjQiIHgyPSIzMTAiIHkyPSIxODQiLz48L2c+PHBvbHlsaW5lIHBvaW50cz0iNzAsMjQgNzAsMTg0IDMxMCwxODQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cG9seWxpbmUgcG9pbnRzPSI3MCwxMjYuNCA5MCwxMDcuMiAxMTAsOTQuNCAxMzAsMTA3LjIgMTUwLDEyMy4yIDE3MCwxMjYuNCAzMTAsMTI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlsaW5lIHBvaW50cz0iNzAsMTA3LjIgOTAsNzIgMTEwLDU2IDEzMCw2Mi40IDE1MCw3NS4yIDE5MCw4OCAyMzAsOTkuNSAyNTAsMTA0IDI3MCwxMDUuOSAzMTAsMTA3LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI2LDQiLz48ZyBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzRiNTY1MiIgdGV4dC1hbmNob3I9ImVuZCI+PHRleHQgeD0iNjQiIHk9IjI4Ij4yNTA8L3RleHQ+PHRleHQgeD0iNjQiIHk9IjYwIj4yMDA8L3RleHQ+PHRleHQgeD0iNjQiIHk9IjkyIj4xNTA8L3RleHQ+PHRleHQgeD0iNjQiIHk9IjEyNCI+MTAwPC90ZXh0Pjx0ZXh0IHg9IjY0IiB5PSIxNTYiPjUwPC90ZXh0Pjx0ZXh0IHg9IjY0IiB5PSIxODgiPjA8L3RleHQ+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNGI1NjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj48dGV4dCB4PSI3MCIgeT0iMTk4Ij4wPC90ZXh0Pjx0ZXh0IHg9IjExMCIgeT0iMTk4Ij4xPC90ZXh0Pjx0ZXh0IHg9IjE1MCIgeT0iMTk4Ij4yPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMTk4Ij4zPC90ZXh0Pjx0ZXh0IHg9IjIzMCIgeT0iMTk4Ij40PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMTk4Ij41PC90ZXh0Pjx0ZXh0IHg9IjMxMCIgeT0iMTk4Ij42PC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjE0IiBmaWxsPSIjMGYzZDMyIj50aW1lIGFmdGVyIGVhdGluZyBhIG1lYWwgLyBob3VyczwvdGV4dD48L2c+PHRleHQgeD0iMjIiIHk9IjEwNCIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmM2QzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwNCkiPmJsb29kIGdsdWNvc2UgLyBtZyBwZXIgMTAwIGNtwrM8L3RleHQ+PGxpbmUgeDE9Ijc0IiB5MT0iMjMyIiB4Mj0iMTA0IiB5Mj0iMjMyIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjExMCIgeT0iMjM2IiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmM2QzMiI+cGVyc29uIHdpdGhvdXQgZGlhYmV0ZXM8L3RleHQ+PGxpbmUgeDE9Ijc0IiB5MT0iMjUwIiB4Mj0iMTA0IiB5Mj0iMjUwIiBzdHJva2U9IiMxNzU5NGEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiw0Ii8+PHRleHQgeD0iMTEwIiB5PSIyNTQiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYzZDMyIj5wZXJzb24gd2l0aCBkaWFiZXRlczwvdGV4dD48dGV4dCB4PSIxNjQiIHk9IjI3MiIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNDE5MTgiPkZpZ3VyZSA0LjI8L3RleHQ+PC9nPjwvc3ZnPg==",
+    "markScheme": [
+      {
+        "code": "(a) B1",
+        "text": "carbon and hydrogen and oxygen (in any order)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(i) B1",
+        "text": "(urea) Q",
+        "marks": 1
+      },
+      {
+        "code": "(b)(i) B1",
+        "text": "(pepsin) L",
+        "marks": 1
+      },
+      {
+        "code": "(b)(ii) MP1",
+        "text": "glucagon (I adrenaline / insulin)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(ii) MP2-3",
+        "text": "any two from: (stimulates) the breakdown / conversion / AW of glycogen to glucose (ecf if glucagon and glycogen are switched with each other); in liver (cells) (I muscle); prevents glucose uptake (into liver cells)",
+        "marks": 2
+      },
+      {
+        "code": "(b)(iii) B1",
+        "text": "adrenaline (A glucagon as ecf if it was not given in Q4(b)(ii))",
+        "marks": 1
+      },
+      {
+        "code": "(c) B3",
+        "text": "any three from: (without diabetes) 1 (blood glucose concentration) is always lower (ora; A lower at start / AW); 2 (blood glucose concentration) increases more slowly / increases by a smaller concentration / AW (ora); 3 (blood glucose concentration) decreases / returns to initial concentration faster (ora; A returned to initial concentration in 5 or 5.5 or 6 hours (with) and 2.5 hours (without)); 4 comparative data quote (units must be stated at least once for both variables)",
+        "marks": 3
+      },
+      {
+        "code": "(d) B3",
+        "text": "any three from: 1 insulin injection / therapy / patch / pump (I insulin unqualified; A artificial pancreas / closed loop system); 2 monitoring blood glucose / regular blood glucose tests; 3 counting / monitoring (named) carbohydrates (in diet) (A limit alcohol intake OR restrict carbohydrate / sugar content of diet); 4 matching food / carbohydrate intake to activity; 5 keeping a healthy weight; 6 pancreas transplant OR islet / beta / stem cell transplant; 7 AVP (e.g. immunotherapy OR regular exercise OR consuming sugar / glucose if blood glucose is low)",
+        "marks": 3
+      }
+    ],
+    "workedSolution": "(a) Carbon, hydrogen and oxygen.\n(b)(i) Urea is produced in the liver (Q); pepsin is produced in the stomach (L).\n(b)(ii) Glucagon stimulates the breakdown of glycogen to glucose in liver cells (and reduces glucose uptake into liver cells).\n(b)(iii) Adrenaline.\n(c) The person without diabetes always has a lower blood glucose concentration (e.g. starting at 90 mg per 100 cm³ compared to 120 mg per 100 cm³), increases by a smaller amount (peaks at 140 vs 200 mg per 100 cm³ at 1 hour), and returns to the initial concentration faster (2.5 hours vs 5–6 hours).\n(d) Regular blood glucose monitoring, insulin injections/pump, and controlling or counting carbohydrate intake to match activity.",
+    "examinerNote": "In (b)(ii), ensure clear spelling distinction between glucagon and glycogen. In (c), comparative data quotes must include units for both variables at least once. In (d), 'insulin' unqualified is ignored—specify injection, pump, patch, or therapy.",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q5",
+    "code": "0610/42/M/J/26 · Q5",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Movement into and out of Cells",
+    "subtopic": "Osmosis in plant cells, mitosis, stem cells and active transport",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Hard",
+    "marks": 14,
+    "timeMinutes": 17,
+    "prompt": "A student investigated the effect of salt solution concentration on some plant cells.\nThe student immersed cells from one onion plant in two different concentrations of salt solution, labelled A and B.\nFigure 5.1 shows photomicrographs of the plant cells one hour after being placed in the different salt solutions.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Explain the appearance of the plant cells shown in Figure 5.1.\n\ncells in solution A\ncells in solution B",
+        "marks": 6
+      },
+      {
+        "label": "(b)(i)",
+        "text": "Describe the roles of mitosis in a root.",
+        "marks": 3
+      },
+      {
+        "label": "(b)(ii)",
+        "text": "Roots contain stem cells.\nSuggest the role of stem cells in a root.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(iii)",
+        "text": "Roots absorb magnesium ions from the soil.\nState the name of the substance that contains magnesium ions in a palisade mesophyll cell.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(iv)",
+        "text": "Explain how mineral ions are absorbed by roots.",
+        "marks": 3
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDYwIDIyMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSA1LjEgUGxhbnQgY2VsbHMgYWZ0ZXIgb25lIGhvdXIgaW4gc2FsdCBzb2x1dGlvbiBBICh0dXJnaWQpIGFuZCBzYWx0IHNvbHV0aW9uIEIgKHBsYXNtb2x5c2VkKSI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIyMjAiIGZpbGw9IiNmZmZmZmYiLz48Zz48cmVjdCB4PSIxOCIgeT0iMTYiIHdpZHRoPSIxOTYiIGhlaWdodD0iMTU0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGcgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNCI+PHBvbHlnb24gcG9pbnRzPSIyMiwyMCAxMDgsMjAgMTE2LDU4IDIyLDY0Ii8+PHBvbHlnb24gcG9pbnRzPSIxMTIsMjAgMjEwLDIwIDIxMCw2MCAxMjAsNTgiLz48cG9seWdvbiBwb2ludHM9IjIyLDY4IDEyOCw2MiAxMzQsMTEyIDIyLDExNiIvPjxwb2x5Z29uIHBvaW50cz0iMTMyLDYyIDIxMCw2NCAyMTAsMTE0IDEzOCwxMTIiLz48cG9seWdvbiBwb2ludHM9IjIyLDEyMCAxMTYsMTE2IDEyMiwxNjYgMjIsMTY2Ii8+PHBvbHlnb24gcG9pbnRzPSIxMjAsMTE2IDIxMCwxMTggMjEwLDE2NiAxMjYsMTY2Ii8+PC9nPjx0ZXh0IHg9IjExNiIgeT0iMTkwIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzBmM2QzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+c29sdXRpb24gQTwvdGV4dD48L2c+PGc+PHJlY3QgeD0iMjQ2IiB5PSIxNiIgd2lkdGg9IjE5NiIgaGVpZ2h0PSIxNTQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNkNGRjZDciIHN0cm9rZS13aWR0aD0iMS40Ij48cG9seWdvbiBwb2ludHM9IjI1MCwyMCAzMzYsMjAgMzQ0LDU4IDI1MCw2NCIvPjxwb2x5Z29uIHBvaW50cz0iMzQwLDIwIDQzOCwyMCA0MzgsNjAgMzQ4LDU4Ii8+PHBvbHlnb24gcG9pbnRzPSIyNTAsNjggMzU2LDYyIDM2MiwxMTIgMjUwLDExNiIvPjxwb2x5Z29uIHBvaW50cz0iMzYwLDYyIDQzOCw2NCA0MzgsMTE0IDM2NiwxMTIiLz48cG9seWdvbiBwb2ludHM9IjI1MCwxMjAgMzQ0LDExNiAzNTAsMTY2IDI1MCwxNjYiLz48cG9seWdvbiBwb2ludHM9IjM0OCwxMTYgNDM4LDExOCA0MzgsMTY2IDM1NCwxNjYiLz48L2c+PGcgZmlsbD0iIzE3NTk0YSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMiI+PGVsbGlwc2UgY3g9IjI4NCIgY3k9IjQyIiByeD0iMjIiIHJ5PSIxNiIvPjxyZWN0IHg9IjM1OCIgeT0iMjYiIHdpZHRoPSI2NCIgaGVpZ2h0PSIyOCIgcng9IjE0Ii8+PGVsbGlwc2UgY3g9IjMwNCIgY3k9Ijg4IiByeD0iMjQiIHJ5PSIxOCIvPjxlbGxpcHNlIGN4PSIzOTgiIGN5PSI4OCIgcng9IjIwIiByeT0iMTciLz48ZWxsaXBzZSBjeD0iMjgwIiBjeT0iMTQ0IiByeD0iMTYiIHJ5PSIxNiIvPjxyZWN0IHg9IjMxNiIgeT0iMTMwIiB3aWR0aD0iODIiIGhlaWdodD0iMjIiIHJ4PSIxMSIvPjwvZz48dGV4dCB4PSIzNDQiIHk9IjE5MCIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjNkMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnNvbHV0aW9uIEI8L3RleHQ+PC9nPjx0ZXh0IHg9IjIzMCIgeT0iMjEyIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MTkxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmlndXJlIDUuMTwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "(a) B6",
+        "text": "any six from: 1 ref. to osmosis; 2 water moves across a partially / AW permeable membrane (A semi / selectively permeable membrane); 3 concentration of salt solution in A is lower than in B (ora); 4 water moved into cells in A (ora: water moved out of cells in B); 5 volume of vacuole / cell sap / cytoplasm increased in A (ora: decreased in B); 6 (lighter colour) because the vacuole / cell sap / cytoplasm takes up more space / is less concentrated / AW (ora: darker colour in B because takes up less space / more concentrated); 7 because (salt) solution A has a higher water potential than cells / solution A is hypotonic / solution A has a lower concentration (of salt) than in the cells (ora for B: lower water potential / hypertonic / higher salt concentration; I water concentration); 8 in solution A: cell membrane / contents / sap / water / cytoplasm pushes on cell wall OR turgor pressure has increased / is high; 9 in solution A: cell wall prevents cells from bursting / AW; 10 in solution B: cell membrane / cytoplasm comes away from the cell wall / turgor pressure has decreased (Alternative approach for MP4–MP7 allowed if treating solution A as isotonic with no net water movement)",
+        "marks": 6
+      },
+      {
+        "code": "(b)(i) B3",
+        "text": "any three from: 1 produce (new) cells; 2 (for) growth / increase in length (of root) (I cell elongation); 3 repair of (damaged) tissues; 4 replacement of cells (I repair cells); 5 asexual reproduction (A production of tubers)",
+        "marks": 3
+      },
+      {
+        "code": "(b)(ii) B1",
+        "text": "to produce unspecialised / genetically identical / undifferentiated cells OR to produce / form (daughter) cells that (can then become) specialised / named specialised cell in a root (A make more stem cells; A to produce root hair cells / phloem / xylem)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(iii) B1",
+        "text": "chlorophyll (I chloroplast)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(iv) B3",
+        "text": "any three from: 1 by active transport; 2 (mineral ions absorbed) across / through a cell membrane; 3 into root hair (cells); 4 (mineral ions absorbed by active transport) from a low(er) concentration to high(er) concentration OR against the concentration gradient; 5 (active transport uses) energy (from respiration) / ATP; 6 (active transport uses) protein carriers / pumps / channels / molecules (in the cell membrane); 7 diffusion (of mineral ions) if they are in a higher concentration outside cells / in soil (I diffusion unqualified)",
+        "marks": 3
+      }
+    ],
+    "workedSolution": "(a) In solution A, the salt solution has a higher water potential than the cell sap, so water moves into the cells by osmosis across the partially permeable membrane; vacuole volume increases (appearing lighter/less concentrated), pushing the cell membrane against the cell wall (high turgor pressure) while the cell wall prevents bursting. In solution B, the salt solution has a lower water potential than the cells, so water leaves by osmosis, decreasing vacuole volume (darker/more concentrated) and causing the cell membrane/cytoplasm to pull away from the cell wall (plasmolysis).\n(b)(i) Mitosis produces new cells for growth of the root, repair of damaged tissues, replacement of worn-out cells, and asexual reproduction.\n(b)(ii) Divide to produce unspecialised cells that can differentiate into specialised root cells such as root hair cells, xylem or phloem.\n(b)(iii) Chlorophyll.\n(b)(iv) Absorbed into root hair cells across the cell membrane by active transport, moving against a concentration gradient (low to high concentration) using energy from respiration and carrier proteins in the membrane.",
+    "examinerNote": "In (a), 'water concentration' is ignored—use 'water potential' or 'salt concentration'. In (b)(iii), 'chloroplast' is ignored because the question asks for the substance (chlorophyll).",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q6",
+    "code": "0610/42/M/J/26 · Q6",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Transport in Animals",
+    "subtopic": "Heart structure, heart-lung machine and double circulation",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 11,
+    "timeMinutes": 13,
+    "prompt": "When surgeons operate on a heart, the patient can be connected to a heart-lung machine to keep blood flowing around the body during the operation.\nFigure 6.1 is a diagram of a heart-lung machine connected to a human heart.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "text": "State the name of the heart structures labelled Q, R and S in Figure 6.1.\nQ\nR\nS",
+        "marks": 3
+      },
+      {
+        "label": "(a)(ii)",
+        "text": "State the letter of the heart structure in Figure 6.1 that separates oxygenated and deoxygenated blood.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(iii)",
+        "text": "State the name of the blood vessel in Figure 6.1 that the drainage tubes labelled U are connected to.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(iv)",
+        "text": "State the name of the organ that the oxygenator replaces in Figure 6.1.",
+        "marks": 1
+      },
+      {
+        "label": "(b)",
+        "text": "State the name of the arteries that supply the heart muscle with oxygen.",
+        "marks": 1
+      },
+      {
+        "label": "(c)",
+        "text": "Complete the sentences about the human circulatory system.\n\nIn a human, blood passes through the heart ............................... during one complete circuit of the body.\nThis type of circulatory system is called a ............................... circulation.\nAn advantage of this type of circulatory system is that blood can be transported at ............................... pressure around the body. This increases the efficiency of supplying oxygen molecules to cells for ............................... to release energy.",
+        "marks": 4
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTIwIDI4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSA2LjEgSGVhcnQtbHVuZyBtYWNoaW5lIGNvbm5lY3RlZCB0byBhIGh1bWFuIGhlYXJ0IHdpdGggc3RydWN0dXJlcyBsYWJlbGxlZCBRLCBSLCBTLCBUIGFuZCBkcmFpbmFnZSB0dWJlcyBVIj48cmVjdCB3aWR0aD0iNTIwIiBoZWlnaHQ9IjI4MCIgZmlsbD0iI2ZmZmZmZiIvPjxnPjxwYXRoIGQ9Ik0yODYgMzAgTDI4NiAxMTIgTTMwNiAzMCBMMzA2IDEwNiIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNiIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjI4NyIgeT0iMzAiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3NiIgZmlsbD0iI2Q0ZGNkNyIvPjxwYXRoIGQ9Ik0yOTIgMTg0IEwyOTIgMjMyIE0zMTAgMTg2IEwzMTAgMjMyIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS42IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMjkzIiB5PSIxODYiIHdpZHRoPSIxNiIgaGVpZ2h0PSI0NiIgZmlsbD0iI2Q0ZGNkNyIvPjxwYXRoIGQ9Ik0zMzIgMTA0IEMzMzIgNDYgMzc2IDQ0IDM3OCA4NiBMMzc4IDIzMiBMMzU0IDIzMiBMMzU0IDExNCIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjxwYXRoIGQ9Ik0zMTIgMTA0IEMyODIgMTA2IDI3NCAxNDggMjk0IDE3NiBDMzE4IDIwOCAzNjYgMjE4IDM4NiAyMDIgQzQwNiAxODYgNDA4IDEzNCAzOTYgMTA2IEMzODggODggMzU4IDkyIDM0NiAxMDggWiIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik0zMTYgMTE0IEMyOTYgMTE4IDI5NCAxNDYgMzA4IDE2NCBDMzI0IDE4NCAzNDIgMTkyIDM1NiAxODggTDM0MiAxNDYgTDMzMiAxNDggTDMyNiAxMTggWiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0zNjYgMTA2IEMzODQgMTAyIDM5NCAxMjAgMzkwIDE0MiBDMzg2IDE2OCAzODIgMTkyIDM3MCAxOTIgTDM1NCAxNDQgTDM2MiAxMjYgWiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0zNDIgMTQ2IEwzNTYgMTg4IEwzNzAgMTkyIEwzNTQgMTQ0IFoiIGZpbGw9IiNkNGRjZDciIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48cGF0aCBkPSJNMzYyIDEyNiBMMzc0IDEzNCBNMzc2IDEyNiBMMzg0IDEzNiIgc3Ryb2tlPSIjMTc1OTRhIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik0zNTAgMTIwIFEzNTYgMTI4IDM2MCAxMjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNMzIwIDY2IEwzMzggNjYgTDMzOCA3OCBMMjM2IDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iNS41Ii8+PHBhdGggZD0iTTMyMCA2NiBMMzM4IDY2IEwzMzggNzggTDIzNiA3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTRlZmU5IiBzdHJva2Utd2lkdGg9IjIuOCIvPjxjaXJjbGUgY3g9IjIxNiIgY3k9IjcyIiByPSIyMiIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjxyZWN0IHg9IjIxMyIgeT0iNTIiIHdpZHRoPSI2IiBoZWlnaHQ9IjQwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHBhdGggZD0iTTE5NCA2NCBMMTUyIDY0IFExNDIgNjQgMTQyIDc0IEwxNDIgOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI1LjUiLz48cGF0aCBkPSJNMTk0IDY0IEwxNTIgNjQgUTE0MiA2NCAxNDIgNzQgTDE0MiA5MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTRlZmU5IiBzdHJva2Utd2lkdGg9IjIuOCIvPjxyZWN0IHg9IjEyMiIgeT0iOTIiIHdpZHRoPSIzNCIgaGVpZ2h0PSIzNCIgcng9IjQiIHRyYW5zZm9ybT0icm90YXRlKDQ1IDEzOSAxMDkpIiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNzU5NGEiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHBhdGggZD0iTTEzNCAxMzQgTDEzNCAxNTAgUTEzNCAxNTYgMTQyIDE1NiBMMTY4IDE1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjUuNSIvPjxwYXRoIGQ9Ik0xMzQgMTM0IEwxMzQgMTUwIFExMzQgMTU2IDE0MiAxNTYgTDE2OCAxNTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U0ZWZlOSIgc3Ryb2tlLXdpZHRoPSIyLjgiLz48cG9seWdvbiBwb2ludHM9IjE2OCwxNDQgMjEyLDE0NCAyMDYsMTc4IDE3NCwxNzgiIGZpbGw9IiNkNGRjZDciIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNMjEwIDE1OCBMMjMyIDE1OCBMMjMyIDEyNiBRMjMyIDExNCAyNDQgMTE0IEwyOTQgMTE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iNS41Ii8+PHBhdGggZD0iTTIxMCAxNTggTDIzMiAxNTggTDIzMiAxMjYgUTIzMiAxMTQgMjQ0IDExNCBMMjk0IDExNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTRlZmU5IiBzdHJva2Utd2lkdGg9IjIuOCIvPjxwYXRoIGQ9Ik0yMzIgMTU4IEwyMzIgMTk0IFEyMzIgMjA0IDI0NCAyMDQgTDI5OCAyMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI1LjUiLz48cGF0aCBkPSJNMjMyIDE1OCBMMjMyIDE5NCBRMjMyIDIwNCAyNDQgMjA0IEwyOTggMjA0IiBmaWxsPSJub25lIiBzdHJva2U9IiNlNGVmZTkiIHN0cm9rZS13aWR0aD0iMi44Ii8+PGcgc3Ryb2tlPSIjNGI1NjUyIiBzdHJva2Utd2lkdGg9IjEuMSI+PGxpbmUgeDE9IjEyMiIgeTE9IjEwNCIgeDI9IjgyIiB5Mj0iODYiLz48bGluZSB4MT0iMTc0IiB5MT0iMTY4IiB4Mj0iMTI2IiB5Mj0iMTkyIi8+PGxpbmUgeDE9IjI1NiIgeTE9Ijc4IiB4Mj0iMjI2IiB5Mj0iMjgiLz48bGluZSB4MT0iMjUyIiB5MT0iMTE0IiB4Mj0iMjM0IiB5Mj0iMjQwIi8+PGxpbmUgeDE9IjI2OCIgeTE9IjIwNCIgeDI9IjIzNCIgeTI9IjI0MCIvPjxsaW5lIHgxPSIzODIiIHkxPSIxMzIiIHgyPSI0NDYiIHkyPSIxMTQiLz48bGluZSB4MT0iMzU4IiB5MT0iMTI2IiB4Mj0iNDQ2IiB5Mj0iMTgwIi8+PGxpbmUgeDE9IjM4MiIgeTE9IjE2OCIgeDI9IjQ0NiIgeTI9IjIwNiIvPjxsaW5lIHgxPSIzNjIiIHkxPSIxODQiIHgyPSI0MjQiIHkyPSIyNDAiLz48L2c+PGcgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEuNSIgZmlsbD0iIzBmM2QzMiI+PHRleHQgeD0iMTIyIiB5PSIyMiI+Ymxvb2QgcmV0dXJuZWQgdG8gdGhlIGJvZHk8L3RleHQ+PHRleHQgeD0iMTgiIHk9Ijg4Ij5veHlnZW5hdG9yPC90ZXh0Pjx0ZXh0IHg9IjE5NiIgeT0iMTEwIj5wdW1wPC90ZXh0Pjx0ZXh0IHg9IjIwIiB5PSIyMDIiPnJlc2Vydm9pciBvZiBibG9vZDwvdGV4dD48dGV4dCB4PSIyMCIgeT0iMjE2Ij5yZW1vdmVkIGZyb20gdGhlIGJvZHk8L3RleHQ+PHRleHQgeD0iMTg2IiB5PSIyNTYiPmRyYWluYWdlIHR1YmVzIDx0c3BhbiBmb250LXdlaWdodD0iNzAwIj5VPC90c3Bhbj48L3RleHQ+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYzZDMyIj48dGV4dCB4PSI0NTIiIHk9IjExOCI+UTwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjE4NCI+UjwvdGV4dD48dGV4dCB4PSI0NTIiIHk9IjIxMiI+UzwvdGV4dD48dGV4dCB4PSI0MjgiIHk9IjI0OCI+VDwvdGV4dD48L2c+PHRleHQgeD0iMjM2IiB5PSIyNzQiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTQxOTE4Ij5GaWd1cmUgNi4xPC90ZXh0PjwvZz48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "(a)(i) B1",
+        "text": "Q atrioventricular valve",
+        "marks": 1
+      },
+      {
+        "code": "(a)(i) B1",
+        "text": "R semilunar valve",
+        "marks": 1
+      },
+      {
+        "code": "(a)(i) B1",
+        "text": "S left ventricle",
+        "marks": 1
+      },
+      {
+        "code": "(a)(ii) B1",
+        "text": "T",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iii) B1",
+        "text": "vena cava",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iv) B1",
+        "text": "lung(s)",
+        "marks": 1
+      },
+      {
+        "code": "(b) B1",
+        "text": "coronary (artery)",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP1",
+        "text": "twice / two (times)",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP2",
+        "text": "double",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP3",
+        "text": "high(er) (A more / increase)",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP4",
+        "text": "(aerobic) respiration",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a)(i) Q: atrioventricular valve; R: semilunar valve; S: left ventricle.\n(a)(ii) T (the septum).\n(a)(iii) Vena cava.\n(a)(iv) Lungs.\n(b) Coronary arteries.\n(c) Blood passes through the heart twice during one complete circuit of the body. This is called a double circulation. Blood can be transported at higher pressure around the body, increasing the efficiency of supplying oxygen molecules to cells for aerobic respiration to release energy.",
+    "examinerNote": "",
+    "sample": false
+  }
+]
