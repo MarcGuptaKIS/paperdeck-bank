@@ -1,0 +1,747 @@
+[
+  {
+    "id": "pd-9709-9709-12-f-m-26-q1",
+    "code": "9709/12/F/M/26 · Q1",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Differentiation",
+    "subtopic": "Stationary points and their nature",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Easy",
+    "marks": 5,
+    "timeMinutes": 6,
+    "prompt": "The equation of a curve is y = x³ − 3x² + 9. Find the coordinates of the stationary points of the curve and determine their nature.",
+    "parts": [],
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "dy/dx = 3x² − 6x",
+        "marks": 1
+      },
+      {
+        "code": "M1*",
+        "text": "3x(x − 2) = 0; x = 0 or 2. Equate their two-term derivative to 0 and solve for x and y.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "(0, 9) and (2, 5). Must be clearly paired.",
+        "marks": 1
+      },
+      {
+        "code": "DM1",
+        "text": "d²y/dx² = 6x − 6. Find second derivative and substitute x-coordinates.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "x = 0, d²y/dx² = −6 < 0, [(0, 9)] maximum point; x = 2, d²y/dx² = 6 > 0, [(2, 5)] minimum point. All correct WWW. Second derivative must be evaluated with their x-coordinates.",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Differentiating gives dy/dx = 3x² − 6x. Setting dy/dx = 0 gives 3x(x − 2) = 0, so x = 0 or x = 2. Substituting into y = x³ − 3x² + 9 gives (0, 9) and (2, 5). The second derivative is d²y/dx² = 6x − 6. At x = 0, d²y/dx² = −6 < 0 so (0, 9) is a maximum point. At x = 2, d²y/dx² = 6 > 0 so (2, 5) is a minimum point.",
+    "examinerNote": "Coordinates must be clearly paired, and the second derivative must be evaluated at the candidate's x-coordinates. SC: If candidates only obtain (2, 5), max 3/5.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q2",
+    "code": "9709/12/F/M/26 · Q2",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Circular measure",
+    "subtopic": "Arc length, sector area and trigonometry",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 7,
+    "timeMinutes": 8,
+    "prompt": "The diagram shows a triangle ABC with AB = 12 cm, AC = 9 cm and angle CAB = 0.8 radians. An arc with centre A and radius 9 cm is drawn inside the triangle as shown. The shaded region is bounded by this arc, the line segment BC and part of the line segment AB.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Find the perimeter of the shaded region. Give your answer correct to 3 significant figures.",
+        "marks": 4
+      },
+      {
+        "label": "(b)",
+        "text": "Find the area of the shaded region. Give your answer correct to 3 significant figures.",
+        "marks": 3
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzgwIDIyNSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlRyaWFuZ2xlIEFCQyB3aXRoIEFCID0gMTIgY20sIEFDID0gOSBjbSwgYW5nbGUgQ0FCID0gMC44IHJhZCwgYW5kIGFuIGFyYyBvZiBjZW50cmUgQSBhbmQgcmFkaXVzIDkgY20gYm91bmRpbmcgYSBzaGFkZWQgcmVnaW9uIGFsb25nIEJDIGFuZCBwYXJ0IG9mIEFCIj48cGF0aCBkPSJNIDIwMC41IDM1LjEgQSAyMTYgMjE2IDAgMCAxIDI2NiAxOTAgTCAzMzggMTkwIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0ibm9uZSIvPjxwb2x5Z29uIHBvaW50cz0iNTAsMTkwIDMzOCwxOTAgMjAwLjUsMzUuMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0gMjAwLjUgMzUuMSBBIDIxNiAyMTYgMCAwIDEgMjY2IDE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc1OTRhIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik0gNzkuMyAxNTkuOSBBIDQyIDQyIDAgMCAxIDkyIDE5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTc1OTRhIiBzdHJva2Utd2lkdGg9IjEuMyIvPjx0ZXh0IHg9IjM0IiB5PSIyMDQiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXN0eWxlPSJpdGFsaWMiIGZpbGw9IiMxNDE5MTgiPkE8L3RleHQ+PHRleHQgeD0iMzQ0IiB5PSIyMDQiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXN0eWxlPSJpdGFsaWMiIGZpbGw9IiMxNDE5MTgiPkI8L3RleHQ+PHRleHQgeD0iMTk2IiB5PSIyNCIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZmlsbD0iIzE0MTkxOCI+QzwvdGV4dD48dGV4dCB4PSI4OCIgeT0iMTA1IiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzRiNTY1MiI+OSBjbTwvdGV4dD48dGV4dCB4PSIxODAiIHk9IjIxMSIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0YjU2NTIiPjEyIGNtPC90ZXh0Pjx0ZXh0IHg9Ijk5IiB5PSIxODEiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGYzZDMyIj4wLjggcmFkPC90ZXh0Pjwvc3ZnPg==",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "[(a)] Arc [= 9 × 0.8] = 7.2 (OE).",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(a)] BC² = 9² + 12² − 2 × 9 × 12 × cos(0.8). Use of cosine rule to find BC.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] BC = 8.63 (CAO, WWW).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] Perimeter = 8.63 + 7.2 + 3 = 18.8 (3sf). Add the correct 3 lengths together to get the perimeter.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] Triangle Area = 0.5 × 9 × 12 × sin(0.8) = 38.74 cm². Uses 0.5ab sin C.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] Shaded Area = [38.74 −] 0.5 × 9² × 0.8. Uses 0.5r²θ.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] = 6.34 cm² (WWW).",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) Arc length = rθ = 9 × 0.8 = 7.2 cm. Straight edge along AB = 12 − 9 = 3 cm. By the cosine rule, BC² = 9² + 12² − 2(9)(12)cos(0.8) = 74.511..., so BC = 8.632 cm. Perimeter = 8.632 + 7.2 + 3 = 18.8 cm (3 s.f.). (b) Area of triangle ABC = 0.5 × 9 × 12 × sin(0.8) = 38.737... cm². Area of sector = 0.5 × 9² × 0.8 = 32.4 cm². Shaded area = 38.737... − 32.4 = 6.34 cm² (3 s.f.).",
+    "examinerNote": "Ensure calculator is in radian mode. In (a), remember to include the straight segment of length 12 − 9 = 3 cm along AB.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q3",
+    "code": "9709/12/F/M/26 · Q3",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Quadratics",
+    "subtopic": "Completed square form and graph translations",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Easy",
+    "marks": 6,
+    "timeMinutes": 7,
+    "prompt": "The graph of y = ax² + bx + c has its vertex at (3, −5) and intersects the y-axis at (0, 31).",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Find the values of the constants a, b and c.",
+        "marks": 4
+      },
+      {
+        "label": "(b)",
+        "text": "The graph is translated by the vector (−2, 7). Find the equation of the translated graph.",
+        "marks": 2
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "M1",
+        "text": "[(a)] y = a(x − 3)² − 5. Allow, if assuming a = 1, (x − 3)² − 5. (Alternative: finds dy/dx = 2ax + b.)",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(a)] Sub x = 0 → 9a − 5 = 31. Must be solving an equation for an unknown; if assumed a = 1, x = 0 → y = 4 is M0. (Alternative: forms at least two of 6a + b = 0, 9a + 3b + c = −5, c = 31.)",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] a = 4 (CAO). (Alternative: solves correctly to obtain two of the three constants.)",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] y = 4x² − 24x + 31 (or a = 4, b = −24 & c = 31) (CAO).",
+        "marks": 1
+      },
+      {
+        "code": "B1",
+        "text": "[(b)] y = 4(x + 2)² − 24(x + 2) + 31 + 7 or y = 4(x − 3 + 2)² − 5 + 7. Using y = f(x + 2) + ... for their a, b and c.",
+        "marks": 1
+      },
+      {
+        "code": "B1FT",
+        "text": "[(b)] [y = 4x² − 8x + 6] or y = 4(x − 1)² + 2. Using y = f(...) + 7 for their a, b and c.",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) Using vertex form, y = a(x − 3)² − 5. Substituting (0, 31) gives 9a − 5 = 31, so 9a = 36 and a = 4. Expanding y = 4(x − 3)² − 5 = 4(x² − 6x + 9) − 5 = 4x² − 24x + 31 gives a = 4, b = −24, c = 31. (b) Translating by (−2, 7) replaces x with x + 2 and adds 7 to y: y = 4(x + 2 − 3)² − 5 + 7 = 4(x − 1)² + 2 = 4x² − 8x + 6.",
+    "examinerNote": "In (a), assuming a = 1 forfeits the second M1 mark. In (b), SC B1 for y = a(x + 2)² + b(x + 2) + c + 7; if 'y =' is omitted, max B1.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q4",
+    "code": "9709/12/F/M/26 · Q4",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Functions",
+    "subtopic": "Inverse and composite functions",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 6,
+    "timeMinutes": 7,
+    "prompt": "The function f is defined by f(x) = (2x + 1)/(x − 3) for x < 3.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Find an expression for f⁻¹(x).",
+        "marks": 3
+      },
+      {
+        "label": "(b)",
+        "text": "Given that ff(x) ≡ (px + q)/(r + sx), find the possible values of the integers p, q, r and s.",
+        "marks": 3
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "M1",
+        "text": "[(a)] y = (2x + 1)/(x − 3), swap x and y: x = (2y + 1)/(y − 3).",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(a)] xy − 3x = 2y + 1; y(x − 2) = 3x + 1. Rearrange to make y the subject (must get to the factorisation stage).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] f⁻¹(x) = (3x + 1)/(x − 2) (OE, e.g. 7/(x − 2) + 3 or 3 − 7/(2 − x)).",
+        "marks": 1
+      },
+      {
+        "code": "M1*",
+        "text": "[(b)] ff(x) = (2((2x + 1)/(x − 3)) + 1) / (((2x + 1)/(x − 3)) − 3). Substituting f(x) into f(x).",
+        "marks": 1
+      },
+      {
+        "code": "DM1",
+        "text": "[(b)] = (2(2x + 1) + 1(x − 3)) / (2x + 1 − 3(x − 3)). Process to eliminate embedded fractions.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] [= (5x − 1)/(10 − x)]. So p = 5, q = −1, r = 10, s = −1 (CAO; accept equivalent forms such as (1 − 5x)/(x − 10) or −(1 − 5x)/(10 − x)).",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) Let y = (2x + 1)/(x − 3). Swapping x and y gives x = (2y + 1)/(y − 3) ⇒ xy − 3x = 2y + 1 ⇒ y(x − 2) = 3x + 1, so f⁻¹(x) = (3x + 1)/(x − 2). (b) ff(x) = (2((2x + 1)/(x − 3)) + 1) / (((2x + 1)/(x − 3)) − 3). Multiplying numerator and denominator by (x − 3) gives (4x + 2 + x − 3)/(2x + 1 − 3x + 9) = (5x − 1)/(10 − x), so p = 5, q = −1, r = 10, s = −1 (or any non-zero integer multiple, e.g. p = −5, q = 1, r = −10, s = 1).",
+    "examinerNote": "In (a), candidates must reach the factorisation stage y(x − 2) = 3x + 1 to earn the second M1. In (b), equivalent forms such as (1 − 5x)/(x − 10) are also accepted.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q5",
+    "code": "9709/12/F/M/26 · Q5",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Trigonometry",
+    "subtopic": "Trigonometric identities and equations",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 7,
+    "timeMinutes": 8,
+    "prompt": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Prove the identity 1/(1 − sin θ) + 1/(1 + sin θ) ≡ 2/(cos² θ).",
+        "marks": 3
+      },
+      {
+        "label": "(b)",
+        "text": "Hence, solve the equation 3/(1 − sin θ) + 3/(1 + sin θ) = 12 for 0° ≤ θ ≤ 360°.",
+        "marks": 4
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "M1",
+        "text": "[(a)] LHS = (1 + sin θ + 1 − sin θ) / ((1 − sin θ)(1 + sin θ)). Common denominator.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(a)] = 2 / (1 − sin² θ). Expand and simplify.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] = 2 / cos² θ = RHS. Achieves the required result.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] 6 / cos² θ = 12. Uses identity established in 5(a). (Alternative: forms a horizontal equation in sin θ: 6 = 12(1 − sin² θ).)",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] cos θ = ±1/√2. Rearrange and solve for cos θ (condone missing ±). (Alternative: sin² θ = 1/2, sin θ = ±1/√2.)",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] At least 2 correct final answers from θ = 45°, 135°, 225°, 315°.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] θ = 45°, 315°, 135° or 225°. All 4 correct and no others in range.",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) LHS = (1 + sin θ + 1 − sin θ) / ((1 − sin θ)(1 + sin θ)) = 2 / (1 − sin² θ) = 2 / cos² θ = RHS. (b) Using part (a), 3 × (2 / cos² θ) = 12 ⇒ 6 / cos² θ = 12 ⇒ cos² θ = 1/2 ⇒ cos θ = ±1/√2. For 0° ≤ θ ≤ 360°, θ = 45°, 135°, 225°, 315°.",
+    "examinerNote": "Missing the ± when taking the square root of cos² θ = 1/2 is condoned for the M1 mark, but loses the final A1 since only two of the four solutions will be found.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q6",
+    "code": "9709/12/F/M/26 · Q6",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Coordinate geometry",
+    "subtopic": "Equation of a circle and line-circle intersection",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 8,
+    "timeMinutes": 10,
+    "prompt": "The equation of a circle is x² + y² = 45/4.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "State the centre and radius of the circle.",
+        "marks": 2
+      },
+      {
+        "label": "(b)",
+        "text": "The line x + y = 3/2 intersects the circle at the points A and B. Find the exact distance AB.",
+        "marks": 6
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "[(a)] Centre (0, 0)",
+        "marks": 1
+      },
+      {
+        "code": "B1",
+        "text": "[(a)] Radius = (3/2)√5 (OE, e.g. √45/2 or √(45/4)).",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] x² + (3/2 − x)² = 45/4. Rearrange linear equation and substitute into circle equation.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] 2x² − 3x − 9 = 0. Simplify to three-term quadratic OE (terms must be collected, not necessarily on same side).",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] (2x + 3)(x − 3) = 0. Solve quadratic and obtain two x/y values (method must be clearly shown).",
+        "marks": 1
+      },
+      {
+        "code": "B1",
+        "text": "[(b)] x = −3/2 or 3; y = 3 or −3/2 (CAO; must have all four values in correct pairs).",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] AB² = (3 − (−3/2))² + (3 − (−3/2))² = 81/2. Uses Pythagoras to find distance between two points.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] AB = (9√2)/2 (or exact equivalent, e.g. 9/√2 or √40.5).",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) Centre is (0, 0) and radius is √(45/4) = (3√5)/2. (b) Substituting y = 3/2 − x into x² + y² = 45/4 gives x² + 9/4 − 3x + x² = 45/4 ⇒ 2x² − 3x − 9 = 0 ⇒ (2x + 3)(x − 3) = 0. Thus x = −3/2 (y = 3) and x = 3 (y = −3/2). Distance AB = √((3 − (−3/2))² + (−3/2 − 3)²) = √((9/2)² + (−9/2)²) = √(81/2) = (9√2)/2.",
+    "examinerNote": "In (b), the method for solving the quadratic must be clearly shown, and all four coordinates must be given in their correct pairs.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q7",
+    "code": "9709/12/F/M/26 · Q7",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Integration",
+    "subtopic": "Indefinite integration and vertical translations",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 7,
+    "timeMinutes": 8,
+    "prompt": "The equation of a curve, C, is such that dy/dx = (x − 3)²/√x. The curve passes through the point (4, 7).",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Find y in terms of x.",
+        "marks": 5
+      },
+      {
+        "label": "(b)",
+        "text": "The equation of a different curve, D, is also such that dy/dx = (x − 3)²/√x. This curve instead passes through the point (4, k). Describe, in terms of k, the transformation that maps curve C onto curve D.",
+        "marks": 2
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "M1*",
+        "text": "[(a)] y = ∫ ((x² − 6x + 9)/√x) dx = ∫ (x^(3/2) − 6x^(1/2) + 9x^(−1/2)) dx. Rearrange to integrable form.",
+        "marks": 1
+      },
+      {
+        "code": "DM1**",
+        "text": "[(a)] Integrate two of their three terms correctly (must be integrating fractional indices of equivalent difficulty).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] y = (2/5)x^(5/2) − 4x^(3/2) + 18x^(1/2) [+ c] (CAO).",
+        "marks": 1
+      },
+      {
+        "code": "DM1",
+        "text": "[(a)] 7 = (2/5)(32) − 4(8) + 36 + c. Substitute point and evaluate c.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] y = (2/5)x^(5/2) − 4x^(3/2) + 18x^(1/2) − 49/5 (CAO; must have 'y =' at some point).",
+        "marks": 1
+      },
+      {
+        "code": "B1",
+        "text": "[(b)] Translation parallel to the y-axis (or Translation by column vector with 0 in top element).",
+        "marks": 1
+      },
+      {
+        "code": "B1",
+        "text": "[(b)] k − 7 units (or k − 7 in lower element of column vector (0, k − 7)).",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) Expanding gives dy/dx = (x² − 6x + 9)/x^(1/2) = x^(3/2) − 6x^(1/2) + 9x^(−1/2). Integrating gives y = (2/5)x^(5/2) − 4x^(3/2) + 18x^(1/2) + c. Substituting (4, 7): 7 = (2/5)(32) − 4(8) + 18(2) + c = 64/5 + 4 + c ⇒ c = 3 − 64/5 = −49/5, so y = (2/5)x^(5/2) − 4x^(3/2) + 18x^(1/2) − 49/5. (b) Since both curves have the same derivative, they differ by a constant shift vertically from y = 7 to y = k at x = 4: a translation parallel to the y-axis by k − 7 units (or translation by the vector (0, k − 7)).",
+    "examinerNote": "In (a), 'y =' must appear at some point for the final A1. In (b), if using vector form, candidates must write 'Translation' and have 0 in the top element for the first B1, and k − 7 in the lower element for the second B1.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q8",
+    "code": "9709/12/F/M/26 · Q8",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Series",
+    "subtopic": "Binomial expansion",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Easy",
+    "marks": 6,
+    "timeMinutes": 7,
+    "prompt": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Find the complete expansion of (3 − 2x)⁴.",
+        "marks": 3
+      },
+      {
+        "label": "(b)",
+        "text": "Use your answer to 8(a) to find (3 − 2√2)⁴. Give your answer in the form p + q√2, where p and q are integers to be determined.",
+        "marks": 3
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "M1",
+        "text": "[(a)] 3⁴ + 4(3)³(−2x) + 6(3)²(−2x)² + 4(3)(−2x)³ + (−2x)⁴. Binomial structure with at least three terms correct (must be −2x).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] At least three terms correct in 81 − 216x + 216x² − 96x³ + 16x⁴.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] All five terms correct: 81 − 216x + 216x² − 96x³ + 16x⁴.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] Sub √2 into their expression from 8(a).",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(b)] = 81 − 216√2 + 216(2) − 96(2√2) + 16(4). Correct evaluation of powers of √2.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] = 577 − 408√2. Final answer.",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) (3 − 2x)⁴ = 3⁴ + 4(3³)(−2x) + 6(3²)(−2x)² + 4(3)(−2x)³ + (−2x)⁴ = 81 − 216x + 216x² − 96x³ + 16x⁴. (b) Letting x = √2 gives 81 − 216√2 + 216(2) − 96(2√2) + 16(4) = (81 + 432 + 64) + (−216 − 192)√2 = 577 − 408√2.",
+    "examinerNote": "In (a), make sure the negative sign in (−2x) is included in every power so signs alternate properly.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q9",
+    "code": "9709/12/F/M/26 · Q9",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Quadratics",
+    "subtopic": "Equations reducible to quadratic form",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 4,
+    "timeMinutes": 5,
+    "prompt": "Solve the equation x^(2/3) + (8x)^(1/3) = 24.",
+    "parts": [],
+    "markScheme": [
+      {
+        "code": "M1*",
+        "text": "x^(2/3) + 2x^(1/3) − 24 = 0. Simplifying the (8x)^(1/3) term correctly.",
+        "marks": 1
+      },
+      {
+        "code": "DM1",
+        "text": "t = x^(1/3); t² + 2t − 24 = 0. Treat expression as three-term quadratic and attempt to solve (may be implied by the correct final answer).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "t = −6 or 4. Solving correct quadratic.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[x = t³ ⇒] x = −216, 64. Both x-values. A0 if only one value stated.",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Since (8x)^(1/3) = 8^(1/3)x^(1/3) = 2x^(1/3), the equation becomes x^(2/3) + 2x^(1/3) − 24 = 0. Let t = x^(1/3): t² + 2t − 24 = 0 ⇒ (t + 6)(t − 4) = 0, so t = −6 or t = 4. Cubing gives x = (−6)³ = −216 and x = 4³ = 64.",
+    "examinerNote": "Both x-values must be stated; discarding the negative root t = −6 loses the final A1 mark (A0 if only one value is stated).",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q10",
+    "code": "9709/12/F/M/26 · Q10",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Series",
+    "subtopic": "Arithmetic progressions and quadratic inequalities",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Hard",
+    "marks": 8,
+    "timeMinutes": 10,
+    "prompt": "The 7th term of an arithmetic progression is 77. The sum of the first n terms of the progression is denoted by Sₙ. It is given that S₁₁ = 880.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Find the 20th term of the progression.",
+        "marks": 4
+      },
+      {
+        "label": "(b)",
+        "text": "Find the smallest number of terms, N, such that S_N < 50.",
+        "marks": 4
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "M1",
+        "text": "[(a)] a + 6d = 77. Uses nth term of an arithmetic progression.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(a)] (11/2)(2a + 10d) = 880 [(→ a + 5d = 80)]. Uses Sₙ for an arithmetic progression (does not need to be simplified).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] [a = 95,] d = −3 (CAO).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] 20th term = 38 (CAO).",
+        "marks": 1
+      },
+      {
+        "code": "M1*",
+        "text": "[(b)] (N/2)(190 − 3(N − 1)) < 50. Forms quadratic inequality using S_N.",
+        "marks": 1
+      },
+      {
+        "code": "DM1",
+        "text": "[(b)] 3N² − 193N + 100 > 0. Simplifies to three-term quadratic.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] Solves inequality (or equation) to obtain N > 63.8 (or N < 0.52).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(b)] N = 64 (CAO, WWW).",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) From u₇ = 77, a + 6d = 77. From S₁₁ = 880, (11/2)(2a + 10d) = 880 ⇒ a + 5d = 80. Subtracting gives d = −3 and a = 95. Thus u₂₀ = 95 + 19(−3) = 38. (b) S_N = (N/2)(190 − 3(N − 1)) < 50 ⇒ N(193 − 3N) < 100 ⇒ 3N² − 193N + 100 > 0. Roots are N = (193 ± √(193² − 1200))/6 = (193 ± √36049)/6 ≈ 0.52 or 63.81. Since N is a positive integer, N > 63.81 gives smallest N = 64.",
+    "examinerNote": "In (b), remember that N must be a positive integer, so the lower branch N < 0.52 yields no valid term count and N = 64 is required.",
+    "sample": false
+  },
+  {
+    "id": "pd-9709-9709-12-f-m-26-q11",
+    "code": "9709/12/F/M/26 · Q11",
+    "board": "Cambridge (CIE)",
+    "level": "AS & A Level",
+    "subjectCode": "9709",
+    "subjectName": "Mathematics",
+    "topic": "Integration",
+    "subtopic": "Stationary points and area between a curve and a line",
+    "paper": "Paper 1 (Pure Mathematics 1)",
+    "year": 2026,
+    "season": "Feb/Mar",
+    "type": "Structured",
+    "difficulty": "Hard",
+    "marks": 11,
+    "timeMinutes": 13,
+    "prompt": "The diagram shows the curve with equation y = −x³ + 9x² − 15x − 3 and a straight line. The straight line passes through the two stationary points of the curve.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Show that the equation of the straight line is y = 8x − 18.",
+        "marks": 5
+      },
+      {
+        "label": "(b)",
+        "text": "Verify that the curve also meets the straight line when x = 3.",
+        "marks": 1
+      },
+      {
+        "label": "(c)",
+        "text": "The shaded region is bounded by the curve and the straight line. Find the area of the shaded region.",
+        "marks": 5
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDIwIDI2NSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkdyYXBoIG9mIGN1YmljIGN1cnZlIHkgPSAteF4zICsgOXheMiAtIDE1eCAtIDMgYW5kIHN0cmFpZ2h0IGxpbmUgdGhyb3VnaCBpdHMgdHdvIHN0YXRpb25hcnkgcG9pbnRzLCB3aXRoIHRoZSByZWdpb24gYm91bmRlZCBiZXR3ZWVuIHRoZSBtaWRkbGUgaW50ZXJzZWN0aW9uIGFuZCB0aGUgbWF4aW11bSBwb2ludCBzaGFkZWQiPjxwYXRoIGQ9Ik0gMTk2LjAsMTQ4LjAgTCAxOTguMSwxNDUuMCBMIDIwMC4yLDE0Mi4wIEwgMjAyLjMsMTM5LjAgTCAyMDQuNCwxMzYuMCBMIDIwNi41LDEzMy4xIEwgMjA4LjYsMTMwLjEgTCAyMTAuNywxMjcuMiBMIDIxMi44LDEyNC4zIEwgMjE0LjksMTIxLjUgTCAyMTcuMCwxMTguNiBMIDIxOS4xLDExNS44IEwgMjIxLjIsMTEzLjEgTCAyMjMuMywxMTAuNCBMIDIyNS40LDEwNy43IEwgMjI3LjUsMTA1LjEgTCAyMjkuNiwxMDIuNiBMIDIzMS43LDEwMC4xIEwgMjMzLjgsOTcuNiBMIDIzNS45LDk1LjMgTCAyMzguMCw5My4wIEwgMjQwLjEsOTAuOCBMIDI0Mi4yLDg4LjcgTCAyNDQuMyw4Ni42IEwgMjQ2LjQsODQuNiBMIDI0OC41LDgyLjggTCAyNTAuNiw4MS4wIEwgMjUyLjcsNzkuMyBMIDI1NC44LDc3LjcgTCAyNTYuOSw3Ni4yIEwgMjU5LjAsNzQuOSBMIDI2MS4xLDczLjYgTCAyNjMuMiw3Mi41IEwgMjY1LjMsNzEuNSBMIDI2Ny40LDcwLjYgTCAyNjkuNSw2OS44IEwgMjcxLjYsNjkuMiBMIDI3My43LDY4LjcgTCAyNzUuOCw2OC4zIEwgMjc3LjksNjguMSBMIDI4MC4wLDY4LjAgTCAxOTYuMCwxNDguMCBaIiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9Im5vbmUiLz48bGluZSB4MT0iMTgiIHkxPSIxNzgiIHgyPSI0MDAiIHkyPSIxNzgiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48cG9seWdvbiBwb2ludHM9IjQwNiwxNzggMzk4LDE3NCAzOTgsMTgyIiBmaWxsPSIjMTQxOTE4Ii8+PGxpbmUgeDE9IjcwIiB5MT0iMjU2IiB4Mj0iNzAiIHkyPSIyMCIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjxwb2x5Z29uIHBvaW50cz0iNzAsMTQgNjYsMjIgNzQsMjIiIGZpbGw9IiMxNDE5MTgiLz48cGF0aCBkPSJNIDM0LjMsOTMuNyBMIDM3LjAsMTA0LjAgTCAzOS44LDExMy44IEwgNDIuNSwxMjMuMiBMIDQ1LjIsMTMyLjEgTCA0OC4wLDE0MC41IEwgNTAuNywxNDguNSBMIDUzLjQsMTU2LjAgTCA1Ni4xLDE2My4yIEwgNTguOSwxNjkuOSBMIDYxLjYsMTc2LjIgTCA2NC4zLDE4Mi4wIEwgNjcuMSwxODcuNSBMIDY5LjgsMTkyLjYgTCA3Mi41LDE5Ny4zIEwgNzUuMiwyMDEuNyBMIDc4LjAsMjA1LjcgTCA4MC43LDIwOS4zIEwgODMuNCwyMTIuNiBMIDg2LjIsMjE1LjUgTCA4OC45LDIxOC4xIEwgOTEuNiwyMjAuNCBMIDk0LjQsMjIyLjMgTCA5Ny4xLDIyNC4wIEwgOTkuOCwyMjUuNCBMIDEwMi42LDIyNi40IEwgMTA1LjMsMjI3LjIgTCAxMDguMCwyMjcuNyBMIDExMC43LDIyOC4wIEwgMTEzLjUsMjI4LjAgTCAxMTYuMiwyMjcuNyBMIDExOC45LDIyNy4yIEwgMTIxLjcsMjI2LjUgTCAxMjQuNCwyMjUuNSBMIDEyNy4xLDIyNC4zIEwgMTI5LjgsMjIzLjAgTCAxMzIuNiwyMjEuNCBMIDEzNS4zLDIxOS42IEwgMTM4LjAsMjE3LjcgTCAxNDAuOCwyMTUuNSBMIDE0My41LDIxMy4yIEwgMTQ2LjIsMjEwLjggTCAxNDkuMCwyMDguMiBMIDE1MS43LDIwNS40IEwgMTU0LjQsMjAyLjUgTCAxNTcuMSwxOTkuNSBMIDE1OS45LDE5Ni40IEwgMTYyLjYsMTkzLjIgTCAxNjUuMywxODkuOSBMIDE2OC4xLDE4Ni40IEwgMTcwLjgsMTgyLjkgTCAxNzMuNSwxNzkuMyBMIDE3Ni4zLDE3NS43IEwgMTc5LjAsMTcyLjAgTCAxODEuNywxNjguMiBMIDE4NC40LDE2NC40IEwgMTg3LjIsMTYwLjYgTCAxODkuOSwxNTYuNyBMIDE5Mi42LDE1Mi44IEwgMTk1LjQsMTQ4LjkgTCAxOTguMSwxNDUuMCBMIDIwMC44LDE0MS4xIEwgMjAzLjYsMTM3LjIgTCAyMDYuMywxMzMuNCBMIDIwOS4wLDEyOS41IEwgMjExLjcsMTI1LjggTCAyMTQuNSwxMjIuMCBMIDIxNy4yLDExOC4zIEwgMjE5LjksMTE0LjcgTCAyMjIuNywxMTEuMiBMIDIyNS40LDEwNy43IEwgMjI4LjEsMTA0LjMgTCAyMzAuOSwxMDEuMSBMIDIzMy42LDk3LjkgTCAyMzYuMyw5NC44IEwgMjM5LjEsOTEuOSBMIDI0MS44LDg5LjEgTCAyNDQuNSw4Ni40IEwgMjQ3LjIsODMuOSBMIDI1MC4wLDgxLjUgTCAyNTIuNyw3OS4zIEwgMjU1LjQsNzcuMyBMIDI1OC4yLDc1LjQgTCAyNjAuOSw3My43IEwgMjYzLjYsNzIuMyBMIDI2Ni40LDcxLjAgTCAyNjkuMSw2OS45IEwgMjcxLjgsNjkuMSBMIDI3NC41LDY4LjUgTCAyNzcuMyw2OC4xIEwgMjgwLjAsNjguMCBMIDI4Mi43LDY4LjEgTCAyODUuNSw2OC41IEwgMjg4LjIsNjkuMiBMIDI5MC45LDcwLjEgTCAyOTMuNiw3MS4zIEwgMjk2LjQsNzIuOSBMIDI5OS4xLDc0LjcgTCAzMDEuOCw3Ni44IEwgMzA0LjYsNzkuMyBMIDMwNy4zLDgyLjAgTCAzMTAuMCw4NS4yIEwgMzEyLjgsODguNiBMIDMxNS41LDkyLjQgTCAzMTguMiw5Ni42IEwgMzIxLjAsMTAxLjIgTCAzMjMuNywxMDYuMSBMIDMyNi40LDExMS40IEwgMzI5LjEsMTE3LjEgTCAzMzEuOSwxMjMuMiBMIDMzNC42LDEyOS43IEwgMzM3LjMsMTM2LjYgTCAzNDAuMSwxNDQuMCBMIDM0Mi44LDE1MS44IEwgMzQ1LjUsMTYwLjAgTCAzNDguMiwxNjguNyBMIDM1MS4wLDE3Ny44IEwgMzUzLjcsMTg3LjQgTCAzNTYuNCwxOTcuNSBMIDM1OS4yLDIwOC4xIEwgMzYxLjksMjE5LjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxsaW5lIHgxPSI4NC43IiB5MT0iMjU0LjAiIHgyPSIzMDcuMyIgeTI9IjQyLjAiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjU0IiB5PSIxOTUiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXN0eWxlPSJpdGFsaWMiIGZpbGw9IiMxNDE5MTgiPk88L3RleHQ+PHRleHQgeD0iMzk4IiB5PSIxOTYiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXN0eWxlPSJpdGFsaWMiIGZpbGw9IiMxNDE5MTgiPng8L3RleHQ+PHRleHQgeD0iNTQiIHk9IjI1IiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC1zdHlsZT0iaXRhbGljIiBmaWxsPSIjMTQxOTE4Ij55PC90ZXh0Pjwvc3ZnPg==",
+    "markScheme": [
+      {
+        "code": "M1*",
+        "text": "[(a)] dy/dx = −3x² + 18x − 15 [= 0]. Differentiates to ax² + bx + c.",
+        "marks": 1
+      },
+      {
+        "code": "DM1",
+        "text": "[(a)] x = 1 or 5. Equates to zero and solves for x.",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] (1, −10) and (5, 22) (CAO; must have all 4 values in pairs).",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(a)] y − 22 = ((22 − (−10))/(5 − 1))(x − 5). Attempt to find equation of straight line from their turning points (if using y = mx + c, must solve for both m and c; must see clear calculation of gradient, m = 32/4 minimum).",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(a)] y = 8x − 18 (CAO, AG; check for sign errors in points used).",
+        "marks": 1
+      },
+      {
+        "code": "B1",
+        "text": "[(b)] Sub x = 3 into both equation of line and curve: 8(3) − 18 = 6 and −(3)³ + 9(3)² − 15(3) − 3 = 6. Sub into both line and curve to obtain y = 6.",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(c)] Area = ∫₃⁵ ((−x³ + 9x² − 15x − 3) − (8x − 18)) dx [= ∫₃⁵ (−x³ + 9x² − 23x + 15) dx]. Could be implied later if subtracting results to get the area. (Alternative: finds area of trapezium under line = (6 + 22)×2/2 = 28 or ∫(8x − 18) dx = 4x² − 18x.)",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(c)] = [−(1/4)x⁴ + 3x³ − (23/2)x² + 15x]₃⁵. Integrates to get px⁴ + qx³ + rx² + sx (may see '+ c'; limits not needed at this stage; allow one sign/coefficient error). (Alternative: finds area under curve ∫₃⁵ (−x³ + 9x² − 15x − 3) dx.)",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(c)] All integrated coefficients correct: −(1/4)x⁴ + 3x³ − (23/2)x² + 15x. (Alternative: [−(1/4)x⁴ + 3x³ − (15/2)x² − 3x]₃⁵, CAO.)",
+        "marks": 1
+      },
+      {
+        "code": "M1",
+        "text": "[(c)] (−625/4 + 375 − 575/2 + 75) − (−81/4 + 81 − 207/2 + 45). Substitution of limits (must be 3 and 5). (Alternative: (−625/4 + 375 − 375/2 − 15) − (−81/4 + 81 − 135/2 − 9) [= 32].)",
+        "marks": 1
+      },
+      {
+        "code": "A1",
+        "text": "[(c)] [= 25/4 − 9/4] = 4 (CAO; Alternative: [32 − 28 =] 4).",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a) dy/dx = −3x² + 18x − 15 = 0 ⇒ x² − 6x + 5 = 0 ⇒ (x − 1)(x − 5) = 0, giving x = 1 and x = 5. Substituting into the curve gives stationary points (1, −10) and (5, 22). Gradient m = (22 − (−10))/(5 − 1) = 32/4 = 8. Line: y − 22 = 8(x − 5) ⇒ y = 8x − 18. (b) At x = 3, line gives y = 8(3) − 18 = 6 and curve gives y = −27 + 81 − 45 − 3 = 6; both equal 6, so they meet at (3, 6). (c) Area = ∫₃⁵ (−x³ + 9x² − 15x − 3 − (8x − 18)) dx = ∫₃⁵ (−x³ + 9x² − 23x + 15) dx = [−(1/4)x⁴ + 3x³ − (23/2)x² + 15x]₃⁵ = (−625/4 + 375 − 575/2 + 75) − (−81/4 + 81 − 207/2 + 45) = 25/4 − 9/4 = 4.",
+    "examinerNote": "In (a), because y = 8x − 18 is Answer Given (AG), gradient calculation (at least m = 32/4) and sign handling must be shown explicitly. In (b), x = 3 must be substituted into both equations to show both yield y = 6.",
+    "sample": false
+  }
+]
