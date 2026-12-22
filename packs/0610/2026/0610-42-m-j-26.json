@@ -1,0 +1,542 @@
+[
+  {
+    "id": "pd-0610-0610-42-m-j-26-q1",
+    "code": "0610/42/M/J/26 · Q1",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Transport in Plants",
+    "subtopic": "Transpiration and potometer investigation",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 10,
+    "timeMinutes": 12,
+    "prompt": "A student investigated the effect of wind speed on the rate of transpiration in a plant shoot.\nFigure 1.1 shows the apparatus used.\nAs water is taken up by the plant shoot, the air bubble in the capillary tube moves towards the shoot.\n\nThe student used a fan set at different speeds to change the wind speed.\nHe measured the distance travelled by the air bubble in 300 seconds.\nThe results of the student's investigation are shown in Table 1.1.\n\nTable 1.1\n| wind speed / m s⁻¹ | distance travelled by the air bubble in 300 s / mm | rate of transpiration / mm s⁻¹ |\n| 0 | 2 | 0.01 |\n| 2 | 12 | 0.04 |\n| 4 | 20 | 0.07 |\n| 6 | 35 | 0.12 |\n| 8 | 115 | 0.38 |\n| 10 | 135 | |",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "text": "Calculate the rate of transpiration for a wind speed of 10 m s⁻¹ where the distance moved by the bubble was 135 mm in 300 seconds.\nWrite your answer in Table 1.1.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(ii)",
+        "text": "Describe the effect on the rate of transpiration of increasing the wind speed in this investigation.",
+        "marks": 2
+      },
+      {
+        "label": "(a)(iii)",
+        "text": "Suggest why the rate of transpiration is only an estimate of water uptake in a plant.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(iv)",
+        "text": "State two other environmental factors that can change the rate of transpiration in a plant shoot.",
+        "marks": 2
+      },
+      {
+        "label": "(b)",
+        "text": "Explain how transpiration causes the movement of water in the xylem.",
+        "marks": 4
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDYwIDI1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSAxLjEgUG90b21ldGVyIGFwcGFyYXR1cyBzaG93aW5nIGEgcGxhbnQgc2hvb3QsIHJlc2Vydm9pciwgY2FwaWxsYXJ5IHR1YmUsIHJ1bGVyLCBhaXIgYnViYmxlIGFuZCBiZWFrZXIgb2Ygd2F0ZXIiPjxyZWN0IHdpZHRoPSI0NjAiIGhlaWdodD0iMjUwIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTQ4IDkyIEw0OCAxNTIgUTQ4IDE2NiA2NCAxNjYgTDE0MiAxNjYgTDE0MiAxNTIgTDEwNiAxNTIgTDEwNiAxMjIgTDk0IDEyMiBMOTQgMTUyIEw2NCAxNTIgUTYyIDE1MiA2MiAxNTAgTDYyIDkyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cmVjdCB4PSI0NSIgeT0iODQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNCIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjxsaW5lIHgxPSI1NSIgeTE9IjEwNiIgeDI9IjU1IiB5Mj0iMjQiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cGF0aCBkPSJNNTUgMjQgUTUxIDE2IDU1IDEwIFE2MCAxNiA1NSAyNCBaIiBmaWxsPSIjMTc1OTRhIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS4xIi8+PHBhdGggZD0iTTU1IDQwIFEzMiAzMiAyMiA0NiBRMzggNDYgNTUgNDAgWiIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik01NSA2MiBRMjQgNTggMjQgODggUTQ0IDc0IDU1IDYyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNNTUgNTIgUTg0IDQ0IDc2IDgwIFE2MCA2NiA1NSA1MiBaIiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS4zIi8+PHBhdGggZD0iTTk0IDEwMiBDODIgOTQgODIgNzggOTIgNzAgTDEwOCA3MCBDMTE4IDc4IDExOCA5NCAxMDYgMTAyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cmVjdCB4PSI5MCIgeT0iMTA0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMTEiIHI9IjMuNSIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMiIvPjxyZWN0IHg9IjExMCIgeT0iMTA3IiB3aWR0aD0iNSIgaGVpZ2h0PSI4IiBmaWxsPSIjZDRkY2Q3IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHJlY3QgeD0iMTQyIiB5PSIxNTEiIHdpZHRoPSIxNCIgaGVpZ2h0PSIxNiIgZmlsbD0iI2Q0ZGNkNyIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNCIvPjxyZWN0IHg9IjE3NiIgeT0iMTM1IiB3aWR0aD0iMTE4IiBoZWlnaHQ9IjQyIiBmaWxsPSIjZDRkY2Q3IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PGxpbmUgeDE9IjE4MiIgeTE9IjE0NSIgeDI9IjI4OCIgeTI9IjE0NSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNMTg2IDE0NSB2LTYgTTE5MiAxNDUgdi00IE0xOTggMTQ1IHYtNCBNMjA0IDE0NSB2LTQgTTIxMCAxNDUgdi02IE0yMTYgMTQ1IHYtNCBNMjIyIDE0NSB2LTQgTTIyOCAxNDUgdi00IE0yMzQgMTQ1IHYtNiBNMjQwIDE0NSB2LTQgTTI0NiAxNDUgdi00IE0yNTIgMTQ1IHYtNCBNMjU4IDE0NSB2LTYgTTI2NCAxNDUgdi00IE0yNzAgMTQ1IHYtNCBNMjc2IDE0NSB2LTQgTTI4MiAxNDUgdi02IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMSIvPjxwYXRoIGQ9Ik0xNTYgMTU2IEwzMTYgMTU2IFEzMjQgMTU2IDMyNCAxNjQgTDMyNCAxOTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI1LjUiLz48cGF0aCBkPSJNMTU2IDE1NiBMMzE2IDE1NiBRMzI0IDE1NiAzMjQgMTY0IEwzMjQgMTk2IiBmaWxsPSJub25lIiBzdHJva2U9IiNlNGVmZTkiIHN0cm9rZS13aWR0aD0iMyIvPjxlbGxpcHNlIGN4PSIyMzYiIGN5PSIxNTYiIHJ4PSI0LjUiIHJ5PSIyLjIiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNMzA0IDE3NiBMMzA0IDIxNCBRMzA0IDIyMCAzMTAgMjIwIEwzMzYgMjIwIFEzNDIgMjIwIDM0MiAyMTQgTDM0MiAxNzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNMzA1IDE4NiBMMzQxIDE4NiBMMzQxIDIxNCBRMzQxIDIxOSAzMzYgMjE5IEwzMTAgMjE5IFEzMDUgMjE5IDMwNSAyMTQgWiIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTc1OTRhIiBzdHJva2Utd2lkdGg9IjEiLz48ZyBzdHJva2U9IiM0YjU2NTIiIHN0cm9rZS13aWR0aD0iMS4xIj48bGluZSB4MT0iNzQiIHkxPSI1NiIgeDI9IjEyNCIgeTI9IjM0Ii8+PGxpbmUgeDE9IjEwNiIgeTE9Ijg2IiB4Mj0iMTYwIiB5Mj0iNzIiLz48bGluZSB4MT0iMzIwIiB5MT0iMTU2IiB4Mj0iMzY4IiB5Mj0iMTA0Ii8+PGxpbmUgeDE9IjE4OCIgeTE9IjE3NCIgeDI9IjE2NiIgeTI9IjIwNiIvPjxsaW5lIHgxPSIyMzYiIHkxPSIxNjAiIHgyPSIyMjQiIHkyPSIyMjIiLz48bGluZSB4MT0iMzMyIiB5MT0iMjAyIiB4Mj0iMzc4IiB5Mj0iMTkwIi8+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMGYzZDMyIj48dGV4dCB4PSIxMjgiIHk9IjM2Ij5wbGFudCBzaG9vdDwvdGV4dD48dGV4dCB4PSIxNjQiIHk9Ijc2Ij5yZXNlcnZvaXI8L3RleHQ+PHRleHQgeD0iMzQ0IiB5PSI5OCI+Y2FwaWxsYXJ5IHR1YmU8L3RleHQ+PHRleHQgeD0iMTQ4IiB5PSIyMTgiPnJ1bGVyPC90ZXh0Pjx0ZXh0IHg9IjE5NiIgeT0iMjM2Ij5haXIgYnViYmxlPC90ZXh0Pjx0ZXh0IHg9IjM4MiIgeT0iMTk0Ij53YXRlcjwvdGV4dD48dGV4dCB4PSIzOTIiIHk9IjIzNiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzRiNTY1MiI+bm90IHRvIHNjYWxlPC90ZXh0Pjx0ZXh0IHg9IjE5OCIgeT0iMjQ2IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTQxOTE4Ij5GaWd1cmUgMS4xPC90ZXh0PjwvZz48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "(a)(i) B1",
+        "text": "0.45",
+        "marks": 1
+      },
+      {
+        "code": "(a)(ii) MP1",
+        "text": "(as windspeed increases the rate of transpiration) increases / there is a positive correlation / AW (A (rate of) water uptake for transpiration; I linear)",
+        "marks": 1
+      },
+      {
+        "code": "(a)(ii) MP2",
+        "text": "not a linear relationship / greater increase in (transpiration) rate at higher wind speeds / AW (A exponential / not linear / AW)",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iii) B1",
+        "text": "any one from: not all of the water (taken up by the plant) is lost through transpiration; (named) use of water by a plant (e.g. photosynthesis / turgidity / enzyme reactions / solvent; R used in respiration; A released from respiration)",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iv) B2",
+        "text": "any two from: temperature (A heat); humidity (A moisture in air); light intensity; AVP e.g. soil moisture / AW, carbon dioxide concentration / level",
+        "marks": 2
+      },
+      {
+        "code": "(b) B4",
+        "text": "any four from: 1 transpiration pull; 2 water moves up the xylem (A water moves from root to leaf); 3 there is a column of water molecules (in the xylem); 4 water molecules are held together by forces of attraction between them / AW (A cohesion between water molecules); 5 loss of water from leaf (cells) lowers water potential at the top of the plant / in the leaf / AW; 6 (this) pulls on / creates tension, on water molecules (in xylem); 7 water evaporates / water vapour moves, from the surfaces / cell walls, of mesophyll cells OR water evaporates into air spaces in the mesophyll; 8 loss of water (vapour) by diffusion, through stomata (out of leaf)",
+        "marks": 4
+      }
+    ],
+    "workedSolution": "(a)(i) Rate = distance ÷ time = 135 mm ÷ 300 s = 0.45 mm s⁻¹.\n(a)(ii) As wind speed increases, the rate of transpiration increases (positive correlation), and the relationship is non-linear with a steeper increase at higher wind speeds.\n(a)(iii) Not all water absorbed is lost in transpiration because some water is used by the plant for photosynthesis, maintaining turgidity, or as a solvent.\n(a)(iv) Temperature and humidity (or light intensity).\n(b) Water evaporates from the surfaces of mesophyll cells into air spaces and diffuses out through stomata. This lowers the water potential in the leaf cells, creating tension (transpiration pull) that pulls a continuous column of water molecules up the xylem, held together by cohesive forces of attraction between water molecules.",
+    "examinerNote": "In (a)(iii), stating that water is used in respiration is rejected (water is released in respiration, not used).",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q2",
+    "code": "0610/42/M/J/26 · Q2",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Human Influences on Ecosystems",
+    "subtopic": "Sustainable resources, fish farming, eutrophication and conservation",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 23,
+    "timeMinutes": 28,
+    "prompt": "",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Describe what is meant by a sustainable resource.",
+        "marks": 2
+      },
+      {
+        "label": "(b)",
+        "text": "Tilapia is a type of fish that is eaten by many people around the world.\nIn the wild, tilapia feed on producers.\nFish farmers grow these fish in water in outdoor ponds.\nThe ponds are positioned to maximise access to sunlight.\nSuggest how maximising sunlight leads to an increase in the growth of tilapia.",
+        "marks": 3
+      },
+      {
+        "label": "(c)(i)",
+        "text": "Tilapia are a good source of protein. Some farmers add waste organic material to the ponds as a source of mineral ions for the fish.\nState the name of the mineral ion that provides an element found in all proteins.",
+        "marks": 1
+      },
+      {
+        "label": "(c)(ii)",
+        "text": "State one reason why proteins are important in the human diet.",
+        "marks": 1
+      },
+      {
+        "label": "(c)(iii)",
+        "text": "State the name of a process that could occur if the farmer adds excessive waste organic material to the pond.",
+        "marks": 1
+      },
+      {
+        "label": "(d)",
+        "text": "One way of conserving wild fish stocks is to regulate the size of the holes in the nets that are used to catch the fish.\nExplain how this helps to conserve fish stocks.",
+        "marks": 4
+      },
+      {
+        "label": "(e)",
+        "text": "Some species are threatened with extinction.\nExplain the reasons why species become endangered.",
+        "marks": 6
+      },
+      {
+        "label": "(f)",
+        "text": "Organisms can be conserved in captive breeding programmes by using the techniques of artificial insemination (AI) and in vitro fertilisation (IVF).\nDescribe the processes of artificial insemination (AI) and in vitro fertilisation (IVF).\n\nartificial insemination (AI)\nin vitro fertilisation (IVF)",
+        "marks": 5
+      }
+    ],
+    "markScheme": [
+      {
+        "code": "(a) MP1",
+        "text": "produced as rapidly as it is used (A it is renewable; I regrown / reused / recycled)",
+        "marks": 1
+      },
+      {
+        "code": "(a) MP2",
+        "text": "(idea that it) does not run out",
+        "marks": 1
+      },
+      {
+        "code": "(b) B3",
+        "text": "any three from: 1 plants / producers / phytoplankton / algae (use light) to photosynthesise; 2 light energy is converted to chemical energy / glucose; 3 more plants / producers / food / (chemical) energy / biomass (for the fish); 4 (so more / faster) production of new cells / (named) tissues (in fish) (A fish can reproduce (more)); 5 AVP e.g. (photosynthesis produces) oxygen for aerobic respiration (of fish) / less competition (between tilapia) for food",
+        "marks": 3
+      },
+      {
+        "code": "(c)(i) B1",
+        "text": "nitrate (A ammonium (ions))",
+        "marks": 1
+      },
+      {
+        "code": "(c)(ii) B1",
+        "text": "(needed for) growth / repair (tissues) / AVP (R repair cells; A making muscle / enzymes / antibodies / hormones / new cells / named protein; I ref. to energy)",
+        "marks": 1
+      },
+      {
+        "code": "(c)(iii) B1",
+        "text": "eutrophication (I algal bloom)",
+        "marks": 1
+      },
+      {
+        "code": "(d) B4",
+        "text": "any four from: 1 holes should be large (ora; I nets are large); 2 small / young / non-target / AW fish escape OR only large / old / target fish are caught; 3 small / young / escaped fish are able to grow (to adults) / reach sexual maturity / reach breeding age (ora); 4 (small / young / escaped fish) can reproduce (ora); 5 (results in) larger / maintains populations / number of a fish (species) (in the wild) (ora; A more young fish produced to replace older ones that are caught)",
+        "marks": 4
+      },
+      {
+        "code": "(e) B6",
+        "text": "any six from: 1 climate change / global warming / (enhanced) greenhouse effect (A increased named greenhouse gas emissions); 2 (climate change / changed environment / less genetic variation) means that species less able to adapt / evolve (fast enough); 3,4 named example of habitat destruction (max 2: urbanisation / deforestation / mining / land clearing / monocultures / intensive livestock farming / natural disasters; A habitat destruction / loss for MP3); 5 (habitat destruction / pollution) causes a lack of (named) / more competition for resources (necessary for survival); 6 hunting (by humans); 7 overharvesting; 8,9 named examples of pollutants (max 2: pesticide / non-biodegradable plastics / poison / excess fertiliser / untreated sewage / oil spill / nuclear radiation; A pollution for MP8; I named greenhouse gases); 10 causes a decrease in the population size / number of a species; 11 (decreased population size results in) less genetic variation (within the species) (A reduced gene pool / inbreeding / genetic diversity); 12 (decreased population size results in) reduced reproduction / harder to find a mate; 13 introduced / invasive / alien species OR new predator; 14 causes (too much) competition with (local) species (for resources); 15 disruption of food chain / web OR description (I disruption of ecosystem unqualified); 16 example of consequence of disrupted ecosystem (e.g. fewer pollinators resulting in less reproduction of plant); 17 disease that kills whole / most of a population (before the population can recover) / AW; 18 AVP",
+        "marks": 6
+      },
+      {
+        "code": "(f) B5",
+        "text": "any five from: 1 ref. to (female given) fertility drugs / LH and FSH / drugs for ovulation / drugs for egg production (AI or IVF); 2 ref. to screening / selecting / quality checking sperm (AI / IVF) / embryos (IVF) / eggs (IVF) (R screening of sperm and eggs for AI); 3 freeze semen / sperm (AI or IVF) / embryos (IVF) / eggs (IVF) OR use sperm bank (AI) OR use sperm (AI or IVF) or eggs (IVF) or embryos (IVF) collected far away / long ago (A gametes for eggs and sperm); AI: 4 semen / sperm / male gamete collected / extracted (R extract/collect of sperm and eggs); 5 semen / sperm / male gamete inserted into vagina / uterus / (near) cervix / oviduct; 6 ref. to (sperm insertion) at the time of fertility / ovulation; IVF: 7 gametes / eggs and sperm collected / extracted; 8 fertilisation / described occurs outside the body / in a dish / in a laboratory / AW (A egg nucleus and sperm nucleus fuse/join/combine outside the body; A inject/insert sperm into egg); 9 embryo inserted in uterus; 10 AVP (e.g. use of surrogate mother (IVF) / many embryos inserted at same time (IVF) / gametes selected from different populations to improve genetic variation)",
+        "marks": 5
+      }
+    ],
+    "workedSolution": "(a) A resource produced as rapidly as it is removed/used so that it does not run out.\n(b) Maximising sunlight increases photosynthesis by algae/producers, converting more light energy into chemical energy/biomass, giving tilapia more food for faster production of new cells and tissues.\n(c)(i) Nitrate ions.\n(c)(ii) Needed for growth and repair of tissues (or making enzymes/antibodies/hormones).\n(c)(iii) Eutrophication.\n(d) Using nets with larger mesh holes allows young/small fish to escape so they can grow to sexual maturity and reproduce, maintaining wild fish populations.\n(e) Factors include climate change reducing ability to adapt, habitat destruction (e.g. deforestation, urbanisation), pollution (e.g. plastics, pesticides), hunting/overharvesting, introduced species increasing competition, disrupted food webs, disease, and resulting small populations with reduced genetic variation and fewer mates.\n(f) In AI, sperm/semen is collected (and may be screened or frozen) and inserted into the female's uterus/vagina around ovulation. In IVF, fertility drugs stimulate egg production, eggs and sperm are collected, fertilisation occurs outside the body in a laboratory dish, and resulting embryos are implanted into the uterus.",
+    "examinerNote": "In (c)(ii) 'repair cells' is rejected (must be tissues or making new cells). In (d) 'nets are large' is ignored—specify that the holes/mesh must be large. In (f) do not claim eggs are extracted or screened during AI.",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q3",
+    "code": "0610/42/M/J/26 · Q3",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Reproduction",
+    "subtopic": "Human male reproductive system and meiosis",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Easy",
+    "marks": 9,
+    "timeMinutes": 11,
+    "prompt": "Figure 3.1 shows the human male reproductive system.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Use the information in Figure 3.1 to complete Table 3.1.\n\nTable 3.1\n| name | letter from Figure 3.1 | function |\n| | E | |\n| prostate gland | | |\n| | F | |\n| | | tube for urine and sperm to pass through |\n| penis | | |",
+        "marks": 5
+      },
+      {
+        "label": "(b)",
+        "text": "Meiosis occurs in structure J in Figure 3.1.\nExplain the importance of meiosis occurring in structure J.",
+        "marks": 4
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMzgwIDI4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSAzLjEgRGlhZ3JhbSBvZiB0aGUgaHVtYW4gbWFsZSByZXByb2R1Y3RpdmUgc3lzdGVtIHdpdGggc3RydWN0dXJlcyBsYWJlbGxlZCBELCBFLCBGLCBHLCBIIGFuZCBKIj48cmVjdCB3aWR0aD0iMzgwIiBoZWlnaHQ9IjI4MCIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik0xNDIgMzAgQzE0MiAxMiAyMjIgMTIgMjIyIDMwIEMyMjIgNTggMjA2IDcyIDE4MiA4MiBDMTU4IDcyIDE0MiA1OCAxNDIgMzAgWiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNiIvPjxjaXJjbGUgY3g9IjE4MiIgY3k9Ijk4IiByPSIxNiIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik0xNjQgODIgQzE1OCA2OCAxNjQgNTYgMTcwIDY0IEMxNzIgNzIgMTY4IDc4IDE2NiA4NCIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0yMDAgODIgQzIwNiA2OCAyMDAgNTYgMTk0IDY0IEMxOTIgNzIgMTk2IDc4IDE5OCA4NCIgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMyIvPjxwYXRoIGQ9Ik0xODIgODIgTDE4MiAyMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI0LjUiLz48cGF0aCBkPSJNMTgyIDgyIEwxODIgMjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xNzggMTAwIEwxNTIgMTAwIEMxMzQgMTAwIDEyMCA3MiAxMTQgNTYgQzEwNiAzOCA5MiA0OCA5OCA3MiBMMTE2IDExNiBDMTIyIDEzMiAxMDYgMTY0IDEwOCAxOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTE3OCAxMDAgTDE1MiAxMDAgQzEzNCAxMDAgMTIwIDcyIDExNCA1NiBDMTA2IDM4IDkyIDQ4IDk4IDcyIEwxMTYgMTE2IEMxMjIgMTMyIDEwNiAxNjQgMTA4IDE5MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIvPjxwYXRoIGQ9Ik0xODYgMTAwIEwyMTIgMTAwIEMyMzAgMTAwIDI0NCA3MiAyNTAgNTYgQzI1OCAzOCAyNzIgNDggMjY2IDcyIEwyNDggMTE2IEMyNDIgMTMyIDI1OCAxNjQgMjU2IDE5MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMTg2IDEwMCBMMjEyIDEwMCBDMjMwIDEwMCAyNDQgNzIgMjUwIDU2IEMyNTggMzggMjcyIDQ4IDI2NiA3MiBMMjQ4IDExNiBDMjQyIDEzMiAyNTggMTY0IDI1NiAxOTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz48cGF0aCBkPSJNMTY0IDEyOCBMMTY0IDIwNiBDMTY0IDIxOCAxNzIgMjI2IDE3OCAyMjggTDE4NiAyMjggQzE5MiAyMjYgMjAwIDIxOCAyMDAgMjA2IEwyMDAgMTI4IiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PGxpbmUgeDE9IjE4MiIgeTE9IjEyOCIgeDI9IjE4MiIgeTI9IjIyNiIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjIiLz48ZWxsaXBzZSBjeD0iMTI4IiBjeT0iMTc0IiByeD0iMjAiIHJ5PSIzMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTQgMTI4IDE3NCkiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48ZWxsaXBzZSBjeD0iMjM2IiBjeT0iMTc0IiByeD0iMjAiIHJ5PSIzMCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE0IDIzNiAxNzQpIiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTTEwMiAxMjIgQzExMCAxMjggMTAwIDE1OCA5NCAxODIgQzg4IDIwNCAxMTQgMjE2IDEzOCAyMDYgQzE0OCAyMDIgMTU0IDE5MCAxNTggMTc4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHBhdGggZD0iTTI2MiAxMjIgQzI1NCAxMjggMjY0IDE1OCAyNzAgMTgyIEMyNzYgMjA0IDI1MCAyMTYgMjI2IDIwNiBDMjE2IDIwMiAyMTAgMTkwIDIwNiAxNzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48ZyBzdHJva2U9IiM0YjU2NTIiIHN0cm9rZS13aWR0aD0iMS4yIj48bGluZSB4MT0iMTk0IiB5MT0iMTA0IiB4Mj0iMzAwIiB5Mj0iODYiLz48bGluZSB4MT0iMjQ4IiB5MT0iMTI0IiB4Mj0iMzI0IiB5Mj0iMTM2Ii8+PGxpbmUgeDE9IjI2NCIgeTE9IjE5NiIgeDI9IjMxNCIgeTI9IjIwOCIvPjxsaW5lIHgxPSIxODIiIHkxPSIxOTYiIHgyPSIyMzgiIHkyPSIyNDYiLz48bGluZSB4MT0iMTc0IiB5MT0iMTg2IiB4Mj0iMTI2IiB5Mj0iMjQ0Ii8+PGxpbmUgeDE9IjEyMiIgeTE9IjE4NiIgeDI9IjU2IiB5Mj0iMjIyIi8+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYzZDMyIj48dGV4dCB4PSIzMDYiIHk9IjkwIj5EPC90ZXh0Pjx0ZXh0IHg9IjMzMCIgeT0iMTQxIj5FPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMjE0Ij5GPC90ZXh0Pjx0ZXh0IHg9IjI0MiIgeT0iMjU2Ij5HPC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iMjU2Ij5IPC90ZXh0Pjx0ZXh0IHg9IjQyIiB5PSIyMzAiPko8L3RleHQ+PC9nPjx0ZXh0IHg9IjE1OCIgeT0iMjcyIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MTkxOCI+RmlndXJlIDMuMTwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "(a) Row 1 B1",
+        "text": "sperm duct | E | transports / AW sperm (from testis / to urethra) (I transports seminal fluid / semen; R transports urine and sperm)",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 2 B1",
+        "text": "prostate gland | D | produces / secretes seminal / nutrient-rich / alkaline fluid (for sperm cells to use) (A stops urine release during sperm release; I produces semen (fluid))",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 3 B1",
+        "text": "scrotum | F | holds / contains / protects / AW the testes (outside the body) (A allows sperm / testes to be cool(er); I regulate / maintain temperature)",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 4 B1",
+        "text": "urethra | G | tube for urine and semen to pass through",
+        "marks": 1
+      },
+      {
+        "code": "(a) Row 5 B1",
+        "text": "penis | H | delivers / passes / AW sperm / semen into the vagina OR for urination OR removal / excretion of urine OR urine released out the body",
+        "marks": 1
+      },
+      {
+        "code": "(b) B4",
+        "text": "any four from: 1 (J) produce sperm / male gametes; 2 for sexual reproduction; 3 to halve the number of chromosomes / produce haploid (daughter / sperm) cells OR reduction division (A 46 to 23 chromosomes); 4 so that sperm can fertilise an egg (cell) / female gamete (A sperm nucleus can fuse / join / combine with egg nucleus); 5 (zygote / fertilised egg / offspring) is diploid / has two sets of chromosomes (A maintains diploid number from one generation to the next / AW); 6 allows genetic variation (between sperm / in offspring to occur) (A creates genetically different (daughter) cells); 7 (sperm) determines the sex of the offspring / maintains a 50:50 ratio between the sexes in a population (A sperm will have either an X or a Y chromosome)",
+        "marks": 4
+      }
+    ],
+    "workedSolution": "(a) Row 1: sperm duct, E, transports sperm from testis to urethra.\nRow 2: prostate gland, D, secretes alkaline/nutrient-rich seminal fluid.\nRow 3: scrotum, F, holds and protects the testes outside the body so they remain cooler.\nRow 4: urethra, G, tube for urine and sperm to pass through.\nRow 5: penis, H, delivers semen into the vagina (or removes urine from the body).\n(b) Structure J is the testis, where meiosis produces haploid male gametes (sperm) by halving the chromosome number (46 to 23). When a sperm fertilises a haploid egg, the diploid number is restored in the zygote; meiosis also produces genetic variation among gametes.",
+    "examinerNote": "In (a), claiming the sperm duct transports urine and sperm is rejected; for the scrotum, simply stating 'regulates temperature' is ignored—specify it holds/protects the testes or keeps them cooler.",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q4",
+    "code": "0610/42/M/J/26 · Q4",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Coordination & Response",
+    "subtopic": "Blood glucose regulation and diabetes",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 13,
+    "timeMinutes": 16,
+    "prompt": "Glucose is a carbohydrate.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "List the chemical elements that are found in all carbohydrates.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(i)",
+        "text": "Figure 4.1 is a diagram that shows part of the human digestive system.\nState the letter of the structure shown in Figure 4.1 that:\nproduces urea\nproduces pepsin",
+        "marks": 2
+      },
+      {
+        "label": "(b)(ii)",
+        "text": "Structure M in Figure 4.1 releases a hormone that increases blood glucose concentration.\nState the name of this hormone and explain how it increases blood glucose concentration.",
+        "marks": 3
+      },
+      {
+        "label": "(b)(iii)",
+        "text": "State the name of one other hormone that increases blood glucose concentration.",
+        "marks": 1
+      },
+      {
+        "label": "(c)",
+        "text": "People with diabetes cannot control their blood glucose concentration.\nFigure 4.2 is a graph that shows the changes in blood glucose concentration after eating a meal in a person without diabetes and in a person with diabetes.\nDescribe the differences between the blood glucose concentrations of the person without diabetes and the person with diabetes.",
+        "marks": 3
+      },
+      {
+        "label": "(d)",
+        "text": "Outline the treatment for type 1 diabetes.",
+        "marks": 3
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjQwIDI4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSA0LjEgUGFydCBvZiB0aGUgaHVtYW4gZGlnZXN0aXZlIHN5c3RlbSB3aXRoIHN0cnVjdHVyZXMgTCwgTSwgTiwgUCwgUSBhbmQgRmlndXJlIDQuMiBHcmFwaCBvZiBibG9vZCBnbHVjb3NlIGNvbmNlbnRyYXRpb24gYWZ0ZXIgZWF0aW5nIGEgbWVhbCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSIyODAiIGZpbGw9IiNmZmZmZmYiLz48Zz48cGF0aCBkPSJNMTY0IDE2IEwxNjQgNDYgTDE4MCA0NiBMMTgwIDE2IiBmaWxsPSIjZTRlZmU5IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTYyIDE3OCBDNDYgMTIyIDUwIDYwIDExMCA0NiBDMTQ0IDQyIDE5MCA0OCAyMTQgNTggQzIwMiA4OCAxNjQgMTE0IDE0MiAxMDggQzEyNiAxMjggODQgMTc2IDYyIDE3OCBaIiBmaWxsPSIjZDRkY2Q3IiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS42Ii8+PHBhdGggZD0iTTE0NCA0NiBDMTQwIDY2IDEzMiA5NiAxMzAgMTA4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTk0IDE0MiBDODIgMTQ2IDg0IDEyOCAxMDIgMTE4IEMxMTIgMTEyIDExOCAxMTggMTEwIDEzMCBDMTA0IDEzOCA5OCAxNDIgOTQgMTQyIFoiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48cGF0aCBkPSJNMjEyIDY0IEMyNDQgNjQgMjUwIDExMiAyMjQgMTQ2IEMxOTggMTc2IDE0NiAxNzQgMTI2IDE0OCBDMTE0IDEzMiAxMzggMTE0IDE2NCAxMTIiIGZpbGw9IiNlNGVmZTkiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNMTI0IDEzNiBDMTA0IDE0OCAxMDIgMTkyIDEyOCAyMTggQzE1NCAyNDIgMTg2IDIyMCAyMDIgMjEyIEMyMTQgMjA2IDIyMiAyMjAgMjIwIDIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTI0IDEzNiBDMTA0IDE0OCAxMDIgMTkyIDEyOCAyMTggQzE1NCAyNDIgMTg2IDIyMCAyMDIgMjEyIEMyMTQgMjA2IDIyMiAyMjAgMjIwIDIzOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMzQgMTg0IEMxNDQgMTc0IDE3OCAxNzQgMjI2IDE1NCBDMjM2IDE1MCAyMzQgMTY0IDIxOCAxNzYgQzE5NiAxOTIgMTYyIDIxMiAxNDIgMjA0IEMxMzIgMjAwIDEyOCAxOTAgMTM0IDE4NCBaIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTEzOCAxODggTDIyMCAxNjIiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIxLjMiLz48cGF0aCBkPSJNMTEwIDEyNCBMMTM0IDE4NCIgc3Ryb2tlPSIjMTc1OTRhIiBzdHJva2Utd2lkdGg9IjEuMyIvPjxnIHN0cm9rZT0iIzRiNTY1MiIgc3Ryb2tlLXdpZHRoPSIxLjEiPjxsaW5lIHgxPSI3NCIgeTE9IjgwIiB4Mj0iMzIiIHkyPSI3MCIvPjxsaW5lIHgxPSI5OCIgeTE9IjEzMiIgeDI9IjMyIiB5Mj0iMTYyIi8+PGxpbmUgeDE9IjEzMiIgeTE9IjIxNCIgeDI9Ijk4IiB5Mj0iMjQ0Ii8+PGxpbmUgeDE9IjE5NCIgeTE9IjE4NCIgeDI9IjI1NCIgeTI9IjE5NCIvPjxsaW5lIHgxPSIyMjQiIHkxPSI5NiIgeDI9IjI2MiIgeTI9Ijc0Ii8+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMGYzZDMyIj48dGV4dCB4PSIxOCIgeT0iNzQiPlE8L3RleHQ+PHRleHQgeD0iMTgiIHk9IjE2NiI+UDwvdGV4dD48dGV4dCB4PSI4NiIgeT0iMjU2Ij5OPC90ZXh0Pjx0ZXh0IHg9IjI1OCIgeT0iMTk4Ij5NPC90ZXh0Pjx0ZXh0IHg9IjI2NiIgeT0iNzYiPkw8L3RleHQ+PC9nPjx0ZXh0IHg9IjEyMiIgeT0iMjcyIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MTkxOCI+RmlndXJlIDQuMTwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAwLDApIj48ZyBzdHJva2U9IiNkNGRjZDciIHN0cm9rZS13aWR0aD0iMC44Ij48bGluZSB4MT0iNzAiIHkxPSIyNCIgeDI9IjMxMCIgeTI9IjI0Ii8+PGxpbmUgeDE9IjcwIiB5MT0iNTYiIHgyPSIzMTAiIHkyPSI1NiIvPjxsaW5lIHgxPSI3MCIgeTE9Ijg4IiB4Mj0iMzEwIiB5Mj0iODgiLz48bGluZSB4MT0iNzAiIHkxPSIxMjAiIHgyPSIzMTAiIHkyPSIxMjAiLz48bGluZSB4MT0iNzAiIHkxPSIxNTIiIHgyPSIzMTAiIHkyPSIxNTIiLz48bGluZSB4MT0iMTEwIiB5MT0iMjQiIHgyPSIxMTAiIHkyPSIxODQiLz48bGluZSB4MT0iMTUwIiB5MT0iMjQiIHgyPSIxNTAiIHkyPSIxODQiLz48bGluZSB4MT0iMTkwIiB5MT0iMjQiIHgyPSIxOTAiIHkyPSIxODQiLz48bGluZSB4MT0iMjMwIiB5MT0iMjQiIHgyPSIyMzAiIHkyPSIxODQiLz48bGluZSB4MT0iMjcwIiB5MT0iMjQiIHgyPSIyNzAiIHkyPSIxODQiLz48bGluZSB4MT0iMzEwIiB5MT0iMjQiIHgyPSIzMTAiIHkyPSIxODQiLz48L2c+PHBvbHlsaW5lIHBvaW50cz0iNzAsMjQgNzAsMTg0IDMxMCwxODQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cG9seWxpbmUgcG9pbnRzPSI3MCwxMjYuNCA5MCwxMDcuMiAxMTAsOTQuNCAxMzAsMTA3LjIgMTUwLDEyMy4yIDE3MCwxMjYuNCAzMTAsMTI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBvbHlsaW5lIHBvaW50cz0iNzAsMTA3LjIgOTAsNzIgMTEwLDU2IDEzMCw2Mi40IDE1MCw3NS4yIDE5MCw4OCAyMzAsOTkuNSAyNTAsMTA0IDI3MCwxMDUuOSAzMTAsMTA3LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE3NTk0YSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI2LDQiLz48ZyBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzRiNTY1MiIgdGV4dC1hbmNob3I9ImVuZCI+PHRleHQgeD0iNjQiIHk9IjI4Ij4yNTA8L3RleHQ+PHRleHQgeD0iNjQiIHk9IjYwIj4yMDA8L3RleHQ+PHRleHQgeD0iNjQiIHk9IjkyIj4xNTA8L3RleHQ+PHRleHQgeD0iNjQiIHk9IjEyNCI+MTAwPC90ZXh0Pjx0ZXh0IHg9IjY0IiB5PSIxNTYiPjUwPC90ZXh0Pjx0ZXh0IHg9IjY0IiB5PSIxODgiPjA8L3RleHQ+PC9nPjxnIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNGI1NjUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj48dGV4dCB4PSI3MCIgeT0iMTk4Ij4wPC90ZXh0Pjx0ZXh0IHg9IjExMCIgeT0iMTk4Ij4xPC90ZXh0Pjx0ZXh0IHg9IjE1MCIgeT0iMTk4Ij4yPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMTk4Ij4zPC90ZXh0Pjx0ZXh0IHg9IjIzMCIgeT0iMTk4Ij40PC90ZXh0Pjx0ZXh0IHg9IjI3MCIgeT0iMTk4Ij41PC90ZXh0Pjx0ZXh0IHg9IjMxMCIgeT0iMTk4Ij42PC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjE0IiBmaWxsPSIjMGYzZDMyIj50aW1lIGFmdGVyIGVhdGluZyBhIG1lYWwgLyBob3VyczwvdGV4dD48L2c+PHRleHQgeD0iMjIiIHk9IjEwNCIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZmlsbD0iIzBmM2QzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDIyIDEwNCkiPmJsb29kIGdsdWNvc2UgLyBtZyBwZXIgMTAwIGNtwrM8L3RleHQ+PGxpbmUgeDE9Ijc0IiB5MT0iMjMyIiB4Mj0iMTA0IiB5Mj0iMjMyIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjExMCIgeT0iMjM2IiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzBmM2QzMiI+cGVyc29uIHdpdGhvdXQgZGlhYmV0ZXM8L3RleHQ+PGxpbmUgeDE9Ijc0IiB5MT0iMjUwIiB4Mj0iMTA0IiB5Mj0iMjUwIiBzdHJva2U9IiMxNzU5NGEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiw0Ii8+PHRleHQgeD0iMTEwIiB5PSIyNTQiIGZvbnQtZmFtaWx5PSJQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjMGYzZDMyIj5wZXJzb24gd2l0aCBkaWFiZXRlczwvdGV4dD48dGV4dCB4PSIxNjQiIHk9IjI3MiIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNDE5MTgiPkZpZ3VyZSA0LjI8L3RleHQ+PC9nPjwvc3ZnPg==",
+    "markScheme": [
+      {
+        "code": "(a) B1",
+        "text": "carbon and hydrogen and oxygen (in any order)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(i) B1",
+        "text": "(urea) Q",
+        "marks": 1
+      },
+      {
+        "code": "(b)(i) B1",
+        "text": "(pepsin) L",
+        "marks": 1
+      },
+      {
+        "code": "(b)(ii) MP1",
+        "text": "glucagon (I adrenaline / insulin)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(ii) MP2-3",
+        "text": "any two from: (stimulates) the breakdown / conversion / AW of glycogen to glucose (ecf if glucagon and glycogen are switched with each other); in liver (cells) (I muscle); prevents glucose uptake (into liver cells)",
+        "marks": 2
+      },
+      {
+        "code": "(b)(iii) B1",
+        "text": "adrenaline (A glucagon as ecf if it was not given in Q4(b)(ii))",
+        "marks": 1
+      },
+      {
+        "code": "(c) B3",
+        "text": "any three from: (without diabetes) 1 (blood glucose concentration) is always lower (ora; A lower at start / AW); 2 (blood glucose concentration) increases more slowly / increases by a smaller concentration / AW (ora); 3 (blood glucose concentration) decreases / returns to initial concentration faster (ora; A returned to initial concentration in 5 or 5.5 or 6 hours (with) and 2.5 hours (without)); 4 comparative data quote (units must be stated at least once for both variables)",
+        "marks": 3
+      },
+      {
+        "code": "(d) B3",
+        "text": "any three from: 1 insulin injection / therapy / patch / pump (I insulin unqualified; A artificial pancreas / closed loop system); 2 monitoring blood glucose / regular blood glucose tests; 3 counting / monitoring (named) carbohydrates (in diet) (A limit alcohol intake OR restrict carbohydrate / sugar content of diet); 4 matching food / carbohydrate intake to activity; 5 keeping a healthy weight; 6 pancreas transplant OR islet / beta / stem cell transplant; 7 AVP (e.g. immunotherapy OR regular exercise OR consuming sugar / glucose if blood glucose is low)",
+        "marks": 3
+      }
+    ],
+    "workedSolution": "(a) Carbon, hydrogen and oxygen.\n(b)(i) Urea is produced in the liver (Q); pepsin is produced in the stomach (L).\n(b)(ii) Glucagon stimulates the breakdown of glycogen to glucose in liver cells (and reduces glucose uptake into liver cells).\n(b)(iii) Adrenaline.\n(c) The person without diabetes always has a lower blood glucose concentration (e.g. starting at 90 mg per 100 cm³ compared to 120 mg per 100 cm³), increases by a smaller amount (peaks at 140 vs 200 mg per 100 cm³ at 1 hour), and returns to the initial concentration faster (2.5 hours vs 5–6 hours).\n(d) Regular blood glucose monitoring, insulin injections/pump, and controlling or counting carbohydrate intake to match activity.",
+    "examinerNote": "In (b)(ii), ensure clear spelling distinction between glucagon and glycogen. In (c), comparative data quotes must include units for both variables at least once. In (d), 'insulin' unqualified is ignored—specify injection, pump, patch, or therapy.",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q5",
+    "code": "0610/42/M/J/26 · Q5",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Movement into and out of Cells",
+    "subtopic": "Osmosis in plant cells, mitosis, stem cells and active transport",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Hard",
+    "marks": 14,
+    "timeMinutes": 17,
+    "prompt": "A student investigated the effect of salt solution concentration on some plant cells.\nThe student immersed cells from one onion plant in two different concentrations of salt solution, labelled A and B.\nFigure 5.1 shows photomicrographs of the plant cells one hour after being placed in the different salt solutions.",
+    "parts": [
+      {
+        "label": "(a)",
+        "text": "Explain the appearance of the plant cells shown in Figure 5.1.\n\ncells in solution A\ncells in solution B",
+        "marks": 6
+      },
+      {
+        "label": "(b)(i)",
+        "text": "Describe the roles of mitosis in a root.",
+        "marks": 3
+      },
+      {
+        "label": "(b)(ii)",
+        "text": "Roots contain stem cells.\nSuggest the role of stem cells in a root.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(iii)",
+        "text": "Roots absorb magnesium ions from the soil.\nState the name of the substance that contains magnesium ions in a palisade mesophyll cell.",
+        "marks": 1
+      },
+      {
+        "label": "(b)(iv)",
+        "text": "Explain how mineral ions are absorbed by roots.",
+        "marks": 3
+      }
+    ],
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDYwIDIyMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZpZ3VyZSA1LjEgUGxhbnQgY2VsbHMgYWZ0ZXIgb25lIGhvdXIgaW4gc2FsdCBzb2x1dGlvbiBBICh0dXJnaWQpIGFuZCBzYWx0IHNvbHV0aW9uIEIgKHBsYXNtb2x5c2VkKSI+PHJlY3Qgd2lkdGg9IjQ2MCIgaGVpZ2h0PSIyMjAiIGZpbGw9IiNmZmZmZmYiLz48Zz48cmVjdCB4PSIxOCIgeT0iMTYiIHdpZHRoPSIxOTYiIGhlaWdodD0iMTU0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxNDE5MTgiIHN0cm9rZS13aWR0aD0iMS41Ii8+PGcgZmlsbD0iI2U0ZWZlOSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuNCI+PHBvbHlnb24gcG9pbnRzPSIyMiwyMCAxMDgsMjAgMTE2LDU4IDIyLDY0Ii8+PHBvbHlnb24gcG9pbnRzPSIxMTIsMjAgMjEwLDIwIDIxMCw2MCAxMjAsNTgiLz48cG9seWdvbiBwb2ludHM9IjIyLDY4IDEyOCw2MiAxMzQsMTEyIDIyLDExNiIvPjxwb2x5Z29uIHBvaW50cz0iMTMyLDYyIDIxMCw2NCAyMTAsMTE0IDEzOCwxMTIiLz48cG9seWdvbiBwb2ludHM9IjIyLDEyMCAxMTYsMTE2IDEyMiwxNjYgMjIsMTY2Ii8+PHBvbHlnb24gcG9pbnRzPSIxMjAsMTE2IDIxMCwxMTggMjEwLDE2NiAxMjYsMTY2Ii8+PC9nPjx0ZXh0IHg9IjExNiIgeT0iMTkwIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzBmM2QzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+c29sdXRpb24gQTwvdGV4dD48L2c+PGc+PHJlY3QgeD0iMjQ2IiB5PSIxNiIgd2lkdGg9IjE5NiIgaGVpZ2h0PSIxNTQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzE0MTkxOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNkNGRjZDciIHN0cm9rZS13aWR0aD0iMS40Ij48cG9seWdvbiBwb2ludHM9IjI1MCwyMCAzMzYsMjAgMzQ0LDU4IDI1MCw2NCIvPjxwb2x5Z29uIHBvaW50cz0iMzQwLDIwIDQzOCwyMCA0MzgsNjAgMzQ4LDU4Ii8+PHBvbHlnb24gcG9pbnRzPSIyNTAsNjggMzU2LDYyIDM2MiwxMTIgMjUwLDExNiIvPjxwb2x5Z29uIHBvaW50cz0iMzYwLDYyIDQzOCw2NCA0MzgsMTE0IDM2NiwxMTIiLz48cG9seWdvbiBwb2ludHM9IjI1MCwxMjAgMzQ0LDExNiAzNTAsMTY2IDI1MCwxNjYiLz48cG9seWdvbiBwb2ludHM9IjM0OCwxMTYgNDM4LDExOCA0MzgsMTY2IDM1NCwxNjYiLz48L2c+PGcgZmlsbD0iIzE3NTk0YSIgc3Ryb2tlPSIjMTQxOTE4IiBzdHJva2Utd2lkdGg9IjEuMiI+PGVsbGlwc2UgY3g9IjI4NCIgY3k9IjQyIiByeD0iMjIiIHJ5PSIxNiIvPjxyZWN0IHg9IjM1OCIgeT0iMjYiIHdpZHRoPSI2NCIgaGVpZ2h0PSIyOCIgcng9IjE0Ii8+PGVsbGlwc2UgY3g9IjMwNCIgY3k9Ijg4IiByeD0iMjQiIHJ5PSIxOCIvPjxlbGxpcHNlIGN4PSIzOTgiIGN5PSI4OCIgcng9IjIwIiByeT0iMTciLz48ZWxsaXBzZSBjeD0iMjgwIiBjeT0iMTQ0IiByeD0iMTYiIHJ5PSIxNiIvPjxyZWN0IHg9IjMxNiIgeT0iMTMwIiB3aWR0aD0iODIiIGhlaWdodD0iMjIiIHJ4PSIxMSIvPjwvZz48dGV4dCB4PSIzNDQiIHk9IjE5MCIgZm9udC1mYW1pbHk9IlB1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMwZjNkMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnNvbHV0aW9uIEI8L3RleHQ+PC9nPjx0ZXh0IHg9IjIzMCIgeT0iMjEyIiBmb250LWZhbWlseT0iUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MTkxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmlndXJlIDUuMTwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "(a) B6",
+        "text": "any six from: 1 ref. to osmosis; 2 water moves across a partially / AW permeable membrane (A semi / selectively permeable membrane); 3 concentration of salt solution in A is lower than in B (ora); 4 water moved into cells in A (ora: water moved out of cells in B); 5 volume of vacuole / cell sap / cytoplasm increased in A (ora: decreased in B); 6 (lighter colour) because the vacuole / cell sap / cytoplasm takes up more space / is less concentrated / AW (ora: darker colour in B because takes up less space / more concentrated); 7 because (salt) solution A has a higher water potential than cells / solution A is hypotonic / solution A has a lower concentration (of salt) than in the cells (ora for B: lower water potential / hypertonic / higher salt concentration; I water concentration); 8 in solution A: cell membrane / contents / sap / water / cytoplasm pushes on cell wall OR turgor pressure has increased / is high; 9 in solution A: cell wall prevents cells from bursting / AW; 10 in solution B: cell membrane / cytoplasm comes away from the cell wall / turgor pressure has decreased (Alternative approach for MP4–MP7 allowed if treating solution A as isotonic with no net water movement)",
+        "marks": 6
+      },
+      {
+        "code": "(b)(i) B3",
+        "text": "any three from: 1 produce (new) cells; 2 (for) growth / increase in length (of root) (I cell elongation); 3 repair of (damaged) tissues; 4 replacement of cells (I repair cells); 5 asexual reproduction (A production of tubers)",
+        "marks": 3
+      },
+      {
+        "code": "(b)(ii) B1",
+        "text": "to produce unspecialised / genetically identical / undifferentiated cells OR to produce / form (daughter) cells that (can then become) specialised / named specialised cell in a root (A make more stem cells; A to produce root hair cells / phloem / xylem)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(iii) B1",
+        "text": "chlorophyll (I chloroplast)",
+        "marks": 1
+      },
+      {
+        "code": "(b)(iv) B3",
+        "text": "any three from: 1 by active transport; 2 (mineral ions absorbed) across / through a cell membrane; 3 into root hair (cells); 4 (mineral ions absorbed by active transport) from a low(er) concentration to high(er) concentration OR against the concentration gradient; 5 (active transport uses) energy (from respiration) / ATP; 6 (active transport uses) protein carriers / pumps / channels / molecules (in the cell membrane); 7 diffusion (of mineral ions) if they are in a higher concentration outside cells / in soil (I diffusion unqualified)",
+        "marks": 3
+      }
+    ],
+    "workedSolution": "(a) In solution A, the salt solution has a higher water potential than the cell sap, so water moves into the cells by osmosis across the partially permeable membrane; vacuole volume increases (appearing lighter/less concentrated), pushing the cell membrane against the cell wall (high turgor pressure) while the cell wall prevents bursting. In solution B, the salt solution has a lower water potential than the cells, so water leaves by osmosis, decreasing vacuole volume (darker/more concentrated) and causing the cell membrane/cytoplasm to pull away from the cell wall (plasmolysis).\n(b)(i) Mitosis produces new cells for growth of the root, repair of damaged tissues, replacement of worn-out cells, and asexual reproduction.\n(b)(ii) Divide to produce unspecialised cells that can differentiate into specialised root cells such as root hair cells, xylem or phloem.\n(b)(iii) Chlorophyll.\n(b)(iv) Absorbed into root hair cells across the cell membrane by active transport, moving against a concentration gradient (low to high concentration) using energy from respiration and carrier proteins in the membrane.",
+    "examinerNote": "In (a), 'water concentration' is ignored—use 'water potential' or 'salt concentration'. In (b)(iii), 'chloroplast' is ignored because the question asks for the substance (chlorophyll).",
+    "sample": false
+  },
+  {
+    "id": "pd-0610-0610-42-m-j-26-q6",
+    "code": "0610/42/M/J/26 · Q6",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0610",
+    "subjectName": "Biology",
+    "topic": "Transport in Animals",
+    "subtopic": "Heart structure, heart-lung machine and double circulation",
+    "paper": "Paper 4 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "Structured",
+    "difficulty": "Medium",
+    "marks": 11,
+    "timeMinutes": 13,
+    "prompt": "When surgeons operate on a heart, the patient can be connected to a heart-lung machine to keep blood flowing around the body during the operation.\nFigure 6.1 is a diagram of a heart-lung machine connected to a human heart.",
+    "parts": [
+      {
+        "label": "(a)(i)",
+        "text": "State the name of the heart structures labelled Q, R and S in Figure 6.1.\nQ\nR\nS",
+        "marks": 3
+      },
+      {
+        "label": "(a)(ii)",
+        "text": "State the letter of the heart structure in Figure 6.1 that separates oxygenated and deoxygenated blood.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(iii)",
+        "text": "State the name of the blood vessel in Figure 6.1 that the drainage tubes labelled U are connected to.",
+        "marks": 1
+      },
+      {
+        "label": "(a)(iv)",
+        "text": "State the name of the organ that the oxygenator replaces in Figure 6.1.",
+        "marks": 1
+      },
+      {
+        "label": "(b)",
+        "text": "State the name of the arteries that supply the heart muscle with oxygen.",
+        "marks": 1
+      },
+      {
+        "label": "(c)",
+        "text": "Complete the sentences about the human circulatory system.\n\nIn a human, blood passes through the heart ............................... during one complete circuit of the body.\nThis type of circulatory system is called a ............................... circulation.\nAn advantage of this type of circulatory system is that blood can be transported at ............................... pressure around the body. This increases the efficiency of supplying oxygen molecules to cells for ............................... to release energy.",
+        "marks": 4
+      }
+    ],
+    "diagramImg": "data:image/webp;base64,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",
+    "markScheme": [
+      {
+        "code": "(a)(i) B1",
+        "text": "Q atrioventricular valve",
+        "marks": 1
+      },
+      {
+        "code": "(a)(i) B1",
+        "text": "R semilunar valve",
+        "marks": 1
+      },
+      {
+        "code": "(a)(i) B1",
+        "text": "S left ventricle",
+        "marks": 1
+      },
+      {
+        "code": "(a)(ii) B1",
+        "text": "T",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iii) B1",
+        "text": "vena cava",
+        "marks": 1
+      },
+      {
+        "code": "(a)(iv) B1",
+        "text": "lung(s)",
+        "marks": 1
+      },
+      {
+        "code": "(b) B1",
+        "text": "coronary (artery)",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP1",
+        "text": "twice / two (times)",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP2",
+        "text": "double",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP3",
+        "text": "high(er) (A more / increase)",
+        "marks": 1
+      },
+      {
+        "code": "(c) MP4",
+        "text": "(aerobic) respiration",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "(a)(i) Q: atrioventricular valve; R: semilunar valve; S: left ventricle.\n(a)(ii) T (the septum).\n(a)(iii) Vena cava.\n(a)(iv) Lungs.\n(b) Coronary arteries.\n(c) Blood passes through the heart twice during one complete circuit of the body. This is called a double circulation. Blood can be transported at higher pressure around the body, increasing the efficiency of supplying oxygen molecules to cells for aerobic respiration to release energy.",
+    "examinerNote": "",
+    "sample": false
+  }
+]
