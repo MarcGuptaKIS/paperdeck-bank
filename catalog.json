@@ -1,0 +1,16 @@
+{
+  "packs": [
+    {
+      "file": "packs/0610/2026/0610-42-m-j-26.json",
+      "subjectCode": "0610",
+      "year": 2026,
+      "count": 6
+    },
+    {
+      "file": "packs/9709/2026/9709-12-f-m-26.json",
+      "subjectCode": "9709",
+      "year": 2026,
+      "count": 11
+    }
+  ]
+}
