@@ -1,0 +1,1891 @@
+[
+  {
+    "id": "pd-0625-0625-22-m-j-26-q1",
+    "code": "0625/22/M/J/26 · Q1",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Physical quantities and measurement techniques",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A piece of modelling clay is rolled into the shape of a cylinder.\nThe dimensions shown are approximate.\nWhich apparatus is used to determine the volume of the cylinder?",
+    "options": [
+      {
+        "key": "A",
+        "text": "a protractor"
+      },
+      {
+        "key": "B",
+        "text": "a ruler"
+      },
+      {
+        "key": "C",
+        "text": "a syringe"
+      },
+      {
+        "key": "D",
+        "text": "a stopwatch"
+      }
+    ],
+    "correctOption": "B",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgMzYwIDE1MCcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J0N5bGluZGVyIG9mIG1vZGVsbGluZyBjbGF5IHNob3dpbmcgbGVuZ3RoIGFuZCBkaWFtZXRlcic+PHJlY3Qgd2lkdGg9JzM2MCcgaGVpZ2h0PScxNTAnIGZpbGw9JyNmZmZmZmYnLz48cGF0aCBkPSdNOTAgNTAgTDI1MCA1MCBBMTYgMzIgMCAwIDEgMjUwIDExNCBMOTAgMTE0IFonIGZpbGw9JyNlNGVmZTknIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjgnLz48ZWxsaXBzZSBjeD0nOTAnIGN5PSc4Micgcng9JzE2JyByeT0nMzInIGZpbGw9JyNlNGVmZTknIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjgnLz48bGluZSB4MT0nOTAnIHkxPSczMicgeDI9JzI1MCcgeTI9JzMyJyBzdHJva2U9JyMxNzU5NGEnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHBvbHlsaW5lIHBvaW50cz0nOTcsMjggOTAsMzIgOTcsMzYnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzE3NTk0YScgc3Ryb2tlLXdpZHRoPScxLjUnLz48cG9seWxpbmUgcG9pbnRzPScyNDMsMjggMjUwLDMyIDI0MywzNicgZmlsbD0nbm9uZScgc3Ryb2tlPScjMTc1OTRhJyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc5MCcgeTE9JzI2JyB4Mj0nOTAnIHkyPSc0Nicgc3Ryb2tlPScjNGI1NjUyJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMicvPjxsaW5lIHgxPScyNTAnIHkxPScyNicgeDI9JzI1MCcgeTI9JzQ2JyBzdHJva2U9JyM0YjU2NTInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWRhc2hhcnJheT0nMyAyJy8+PHRleHQgeD0nMTcwJyB5PScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMwZjNkMzInPmxlbmd0aDwvdGV4dD48bGluZSB4MT0nMjgyJyB5MT0nNTAnIHgyPScyODInIHkyPScxMTQnIHN0cm9rZT0nIzE3NTk0YScgc3Ryb2tlLXdpZHRoPScxLjUnLz48cG9seWxpbmUgcG9pbnRzPScyNzgsNTcgMjgyLDUwIDI4Niw1NycgZmlsbD0nbm9uZScgc3Ryb2tlPScjMTc1OTRhJyBzdHJva2Utd2lkdGg9JzEuNScvPjxwb2x5bGluZSBwb2ludHM9JzI3OCwxMDcgMjgyLDExNCAyODYsMTA3JyBmaWxsPSdub25lJyBzdHJva2U9JyMxNzU5NGEnIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzI1NCcgeTE9JzUwJyB4Mj0nMjg4JyB5Mj0nNTAnIHN0cm9rZT0nIzRiNTY1Micgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtZGFzaGFycmF5PSczIDInLz48bGluZSB4MT0nMjU0JyB5MT0nMTE0JyB4Mj0nMjg4JyB5Mj0nMTE0JyBzdHJva2U9JyM0YjU2NTInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWRhc2hhcnJheT0nMyAyJy8+PHRleHQgeD0nMjkyJyB5PSc4NicgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMwZjNkMzInPmRpYW1ldGVyPC90ZXh0Pjwvc3ZnPg==",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "The volume of a cylinder is calculated from its length and diameter using V = πr²h. Both length and diameter are measured with a ruler (B).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q2",
+    "code": "0625/22/M/J/26 · Q2",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Speed-time graphs",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "The diagram shows a speed-time graph for an object.\nWhich sections of the graph show the object moving with constant, non-zero acceleration?",
+    "options": [
+      {
+        "key": "A",
+        "text": "PQ, QR and RS"
+      },
+      {
+        "key": "B",
+        "text": "PQ and RS only"
+      },
+      {
+        "key": "C",
+        "text": "QR only"
+      },
+      {
+        "key": "D",
+        "text": "ST only"
+      }
+    ],
+    "correctOption": "B",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgMzgwIDIyMCcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J1NwZWVkLXRpbWUgZ3JhcGggd2l0aCBzZWN0aW9ucyBQUSwgUVIsIFJTLCBhbmQgU1QnPjxyZWN0IHdpZHRoPSczODAnIGhlaWdodD0nMjIwJyBmaWxsPScjZmZmZmZmJy8+PGxpbmUgeDE9Jzc2JyB5MT0nMTg2JyB4Mj0nNzYnIHkyPScyNCcgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuOCcvPjxwb2x5Z29uIHBvaW50cz0nNzYsMTggNzEsMjggODEsMjgnIGZpbGw9JyMxNDE5MTgnLz48bGluZSB4MT0nNjYnIHkxPScxNzYnIHgyPSczNTAnIHkyPScxNzYnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjgnLz48cG9seWdvbiBwb2ludHM9JzM1NiwxNzYgMzQ2LDE3MSAzNDYsMTgxJyBmaWxsPScjMTQxOTE4Jy8+PHBhdGggZD0nTTc2IDE0NiBMMTQyIDc4IEwyMTAgNzggTDI0OCAxMzAgUTI5NCAxMTggMzE2IDU4JyBmaWxsPSdub25lJyBzdHJva2U9JyMxNzU5NGEnIHN0cm9rZS13aWR0aD0nMi4yJy8+PHRleHQgeD0nMzYnIHk9JzEwMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9JyMxNDE5MTgnPnNwZWVkPC90ZXh0Pjx0ZXh0IHg9JzIwNicgeT0nMjA0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZmlsbD0nIzE0MTkxOCc+dGltZTwvdGV4dD48dGV4dCB4PSc1OCcgeT0nMTgxJyB0ZXh0LWFuY2hvcj0nZW5kJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMicgZmlsbD0nIzRiNTY1Mic+MDwvdGV4dD48dGV4dCB4PSc3NicgeT0nMTk4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMicgZmlsbD0nIzRiNTY1Mic+MDwvdGV4dD48dGV4dCB4PSc2NCcgeT0nMTUwJyB0ZXh0LWFuY2hvcj0nZW5kJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZm9udC13ZWlnaHQ9JzYwMCcgZmlsbD0nIzBmM2QzMic+UDwvdGV4dD48dGV4dCB4PScxNDInIHk9JzY4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZm9udC13ZWlnaHQ9JzYwMCcgZmlsbD0nIzBmM2QzMic+UTwvdGV4dD48dGV4dCB4PScyMTAnIHk9JzY4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZm9udC13ZWlnaHQ9JzYwMCcgZmlsbD0nIzBmM2QzMic+UjwvdGV4dD48dGV4dCB4PScyNDgnIHk9JzE0OCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZvbnQtd2VpZ2h0PSc2MDAnIGZpbGw9JyMwZjNkMzInPlM8L3RleHQ+PHRleHQgeD0nMzIwJyB5PSc0OCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZvbnQtd2VpZ2h0PSc2MDAnIGZpbGw9JyMwZjNkMzInPlQ8L3RleHQ+PC9zdmc+",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Acceleration is the gradient of a speed-time graph. PQ and RS are straight, sloping lines, representing constant, non-zero acceleration (positive in PQ, negative in RS). QR has zero gradient (constant speed) and ST is curved (increasing acceleration).",
+    "examinerNote": "Students sometimes forget that a straight downward slope (RS) is still constant, non-zero acceleration (deceleration).",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q3",
+    "code": "0625/22/M/J/26 · Q3",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Mass and weight",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Which unit is a unit of weight?",
+    "options": [
+      {
+        "key": "A",
+        "text": "kilogram"
+      },
+      {
+        "key": "B",
+        "text": "kilojoule"
+      },
+      {
+        "key": "C",
+        "text": "kilometre"
+      },
+      {
+        "key": "D",
+        "text": "kilonewton"
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Weight is a gravitational force, so it is measured in newtons (N) or kilonewtons (kN). Kilogram is mass, kilojoule is energy, and kilometre is distance.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q4",
+    "code": "0625/22/M/J/26 · Q4",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Equilibrium",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Which statement gives a complete description of any object that is in equilibrium?",
+    "options": [
+      {
+        "key": "A",
+        "text": "There are no forces acting."
+      },
+      {
+        "key": "B",
+        "text": "There is no resultant force."
+      },
+      {
+        "key": "C",
+        "text": "There is no resultant force and no resultant turning effect."
+      },
+      {
+        "key": "D",
+        "text": "There is no resultant turning effect."
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "An object is in complete equilibrium when both the resultant force is zero and the resultant moment (turning effect) about any point is zero.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q5",
+    "code": "0625/22/M/J/26 · Q5",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Moments and principle of moments",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A student is designing a toy. She attaches a model plane to one end of a uniform metal rod.\nThe weight of the metal rod is 0.50 N. The weight of the model plane is 3.5 N.\nShe uses a counterbalance to keep the system in equilibrium.\nWhat is the weight of the counterbalance?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2.5 N"
+      },
+      {
+        "key": "B",
+        "text": "2.8 N"
+      },
+      {
+        "key": "C",
+        "text": "3.5 N"
+      },
+      {
+        "key": "D",
+        "text": "4.7 N"
+      }
+    ],
+    "correctOption": "A",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgNDYwIDE5MCcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J0JhbGFuY2VkIHVuaWZvcm0gbWV0YWwgcm9kIHdpdGggY291bnRlcmJhbGFuY2UsIHJvZCB3ZWlnaHQgMC41MCBOLCBwaXZvdCwgYW5kIG1vZGVsIHBsYW5lIDMuNSBOJz48cmVjdCB3aWR0aD0nNDYwJyBoZWlnaHQ9JzE5MCcgZmlsbD0nI2ZmZmZmZicvPjxyZWN0IHg9Jzk1JyB5PSc1Micgd2lkdGg9JzMxNScgaGVpZ2h0PSc4JyBmaWxsPScjZTRlZmU5JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHBvbHlnb24gcG9pbnRzPScyODgsNjAgMjg0LDc0IDI4NCwxNzggMjkyLDE3OCAyOTIsNzQnIGZpbGw9JyNmZmZmZmYnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nMTI4JyB5MT0nNjAnIHgyPScxMjgnIHkyPSc5NScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNScvPjxyZWN0IHg9JzExOCcgeT0nOTUnIHdpZHRoPScyMCcgaGVpZ2h0PSczNCcgZmlsbD0nI2U0ZWZlOScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPScxMTgnIHkxPScxMDMnIHgyPScxMzgnIHkyPScxMDMnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxJy8+PGxpbmUgeDE9JzExOCcgeTE9JzExMScgeDI9JzEzOCcgeTI9JzExMScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEnLz48bGluZSB4MT0nMTE4JyB5MT0nMTE5JyB4Mj0nMTM4JyB5Mj0nMTE5JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMScvPjxsaW5lIHgxPScyNDgnIHkxPSc2MCcgeDI9JzI0OCcgeTI9JzExMicgc3Ryb2tlPScjMTc1OTRhJyBzdHJva2Utd2lkdGg9JzEuOCcvPjxwb2x5Z29uIHBvaW50cz0nMjQ4LDExOCAyNDQsMTA4IDI1MiwxMDgnIGZpbGw9JyMxNzU5NGEnLz48dGV4dCB4PScyNDgnIHk9JzEzMycgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMwZjNkMzInPjAuNTAgTjwvdGV4dD48bGluZSB4MT0nNDA4JyB5MT0nNjAnIHgyPSc0MDgnIHkyPScxMTInIHN0cm9rZT0nIzE3NTk0YScgc3Ryb2tlLXdpZHRoPScxLjgnLz48cG9seWdvbiBwb2ludHM9JzQwOCw5MiA0MDQsODIgNDEyLDgyJyBmaWxsPScjMTc1OTRhJy8+PHRleHQgeD0nNDE2JyB5PSc4OCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMwZjNkMzInPjMuNSBOPC90ZXh0PjxlbGxpcHNlIGN4PSc0MDgnIGN5PScxMjQnIHJ4PScxOCcgcnk9JzYnIGZpbGw9JyNlNGVmZTknIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjQnLz48bGluZSB4MT0nMzkyJyB5MT0nMTI4JyB4Mj0nNDI0JyB5Mj0nMTE0JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMjgnIHkxPScyNicgeDI9JzEyOCcgeTI9JzUyJyBzdHJva2U9JyM0YjU2NTInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWRhc2hhcnJheT0nMyAyJy8+PGxpbmUgeDE9JzI0OCcgeTE9JzI2JyB4Mj0nMjQ4JyB5Mj0nNTInIHN0cm9rZT0nIzRiNTY1Micgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtZGFzaGFycmF5PSczIDInLz48bGluZSB4MT0nMjg4JyB5MT0nMjYnIHgyPScyODgnIHkyPSc1Micgc3Ryb2tlPScjNGI1NjUyJyBzdHJva2Utd2lkdGg9JzEnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMicvPjxsaW5lIHgxPSc0MDgnIHkxPScyNicgeDI9JzQwOCcgeTI9JzUyJyBzdHJva2U9JyM0YjU2NTInIHN0cm9rZS13aWR0aD0nMScgc3Ryb2tlLWRhc2hhcnJheT0nMyAyJy8+PGxpbmUgeDE9JzEzMicgeTE9JzM4JyB4Mj0nMjQ0JyB5Mj0nMzgnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjInLz48cG9seWdvbiBwb2ludHM9JzEyOCwzOCAxMzUsMzUgMTM1LDQxJyBmaWxsPScjMTQxOTE4Jy8+PHBvbHlnb24gcG9pbnRzPScyNDgsMzggMjQxLDM1IDI0MSw0MScgZmlsbD0nIzE0MTkxOCcvPjx0ZXh0IHg9JzE4OCcgeT0nMzEnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPScjMTQxOTE4Jz4xNSBjbTwvdGV4dD48bGluZSB4MT0nMjUyJyB5MT0nMzgnIHgyPScyODQnIHkyPSczOCcgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxwb2x5Z29uIHBvaW50cz0nMjQ4LDM4IDI1NSwzNSAyNTUsNDEnIGZpbGw9JyMxNDE5MTgnLz48cG9seWdvbiBwb2ludHM9JzI4OCwzOCAyODEsMzUgMjgxLDQxJyBmaWxsPScjMTQxOTE4Jy8+PHRleHQgeD0nMjY4JyB5PSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMxNDE5MTgnPjUuMCBjbTwvdGV4dD48bGluZSB4MT0nMjkyJyB5MT0nMzgnIHgyPSc0MDQnIHkyPSczOCcgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxwb2x5Z29uIHBvaW50cz0nMjg4LDM4IDI5NSwzNSAyOTUsNDEnIGZpbGw9JyMxNDE5MTgnLz48cG9seWdvbiBwb2ludHM9JzQwOCwzOCA0MDEsMzUgNDAxLDQxJyBmaWxsPScjMTQxOTE4Jy8+PHRleHQgeD0nMzQ4JyB5PSczMScgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMxNDE5MTgnPjE1IGNtPC90ZXh0Pjx0ZXh0IHg9JzEwJyB5PSczMicgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyM0YjU2NTInPm1ldGFsIHJvZDwvdGV4dD48bGluZSB4MT0nNjgnIHkxPSczMicgeDI9JzEwMCcgeTI9JzU0JyBzdHJva2U9JyM0YjU2NTInIHN0cm9rZS13aWR0aD0nMScvPjx0ZXh0IHg9JzEwJyB5PScxMzInIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPScjNGI1NjUyJz5jb3VudGVyYmFsYW5jZTwvdGV4dD48bGluZSB4MT0nOTgnIHkxPScxMjgnIHgyPScxMTgnIHkyPScxMTYnIHN0cm9rZT0nIzRiNTY1Micgc3Ryb2tlLXdpZHRoPScxJy8+PC9zdmc+",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Taking moments about the pivot: clockwise moment = 3.5 N × 15 cm = 52.5 N cm. Anticlockwise moment = (0.50 N × 5.0 cm) + (W × 20 cm) = 2.5 + 20W. Setting them equal: 2.5 + 20W = 52.5 ⇒ 20W = 50 ⇒ W = 2.5 N.",
+    "examinerNote": "A common error is using 15 cm instead of 15 + 5.0 = 20 cm for the distance from the counterbalance to the pivot.",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q6",
+    "code": "0625/22/M/J/26 · Q6",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Newton's second law and acceleration",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A model car has a mass of 0.50 kg.\nIt is accelerated from rest by a constant resultant force of 2.0 N for a time of 3.0 s.\nWhat is the maximum speed of the model car?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3.0 m/s"
+      },
+      {
+        "key": "B",
+        "text": "4.0 m/s"
+      },
+      {
+        "key": "C",
+        "text": "6.0 m/s"
+      },
+      {
+        "key": "D",
+        "text": "12 m/s"
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "a = F / m = 2.0 / 0.50 = 4.0 m/s². Since it starts from rest, v = a × t = 4.0 × 3.0 = 12 m/s.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q7",
+    "code": "0625/22/M/J/26 · Q7",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Conservation of energy",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "The total mass of a cyclist and his bicycle is 80 kg.\nThe cyclist starts from rest and rides down a hill without pedalling.\nThe vertical height of the hill is 50 m.\nAt the bottom of the hill, the speed of the cyclist is 20 m/s.\nHow much energy is wasted as the cyclist rides from the top of the hill to the bottom of the hill?",
+    "options": [
+      {
+        "key": "A",
+        "text": "less than 10 kJ"
+      },
+      {
+        "key": "B",
+        "text": "between 10 kJ and 20 kJ"
+      },
+      {
+        "key": "C",
+        "text": "between 20 kJ and 30 kJ"
+      },
+      {
+        "key": "D",
+        "text": "over 30 kJ"
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Loss in GPE = mgh = 80 × 9.8 × 50 = 39 200 J = 39.2 kJ. Gain in KE = ½mv² = 0.5 × 80 × 20² = 16 000 J = 16.0 kJ. Wasted energy = 39.2 − 16.0 = 23.2 kJ, which is between 20 kJ and 30 kJ.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q8",
+    "code": "0625/22/M/J/26 · Q8",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Energy resources",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Which energy resource does not depend upon the Sun as its source of energy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "coal"
+      },
+      {
+        "key": "B",
+        "text": "geothermal"
+      },
+      {
+        "key": "C",
+        "text": "hydroelectric"
+      },
+      {
+        "key": "D",
+        "text": "wind"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Geothermal energy comes from radioactive decay and internal thermal energy inside the Earth, not from the Sun. Coal, hydroelectric, and wind all originate from solar energy.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q9",
+    "code": "0625/22/M/J/26 · Q9",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Motion, forces and energy",
+    "subtopic": "Pressure in liquids",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A whale dives to a depth of 3000 m in sea water.\nIn addition to the gravitational field strength, which variables determine the pressure on the whale due to the water at a depth of 3000 m?",
+    "options": [
+      {
+        "key": "A",
+        "text": "depth, water density and mass of the whale only"
+      },
+      {
+        "key": "B",
+        "text": "depth and water density only"
+      },
+      {
+        "key": "C",
+        "text": "depth, surface area of the whale and mass of the whale only"
+      },
+      {
+        "key": "D",
+        "text": "depth and surface area of the whale only"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Pressure in a liquid is given by Δp = ρgΔh, which depends only on water density (ρ), gravitational field strength (g), and depth (Δh).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q10",
+    "code": "0625/22/M/J/26 · Q10",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Thermal physics",
+    "subtopic": "Kinetic particle model of matter",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A liquid is at a temperature below its boiling point.\nThe liquid is then heated to a temperature above its boiling point and becomes a gas.\nWhich row correctly compares the liquid with the gas?\n\n| | average distance between the particles | average speed of the particles |\n| --- | --- | --- |\n| A | greater in the liquid | greater in the liquid |\n| B | greater in the liquid | smaller in the liquid |\n| C | smaller in the liquid | greater in the liquid |\n| D | smaller in the liquid | smaller in the liquid |",
+    "options": [
+      {
+        "key": "A",
+        "text": "average distance: greater in the liquid; average speed: greater in the liquid"
+      },
+      {
+        "key": "B",
+        "text": "average distance: greater in the liquid; average speed: smaller in the liquid"
+      },
+      {
+        "key": "C",
+        "text": "average distance: smaller in the liquid; average speed: greater in the liquid"
+      },
+      {
+        "key": "D",
+        "text": "average distance: smaller in the liquid; average speed: smaller in the liquid"
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Particles in a liquid are closer together than in a gas (smaller average distance), and at a lower temperature they have lower average kinetic energy (smaller average speed).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q11",
+    "code": "0625/22/M/J/26 · Q11",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Thermal physics",
+    "subtopic": "Gases and the absolute scale of temperature",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "The diagram shows a sealed syringe containing a gas at a constant temperature.\nWhat happens to the gas particles and the pressure of the gas as the plunger is pushed further in?\n\n| | gas particles | pressure of the gas |\n| --- | --- | --- |\n| A | hit the walls of the syringe less frequently | decreases |\n| B | hit the walls of the syringe less frequently | increases |\n| C | hit the walls of the syringe more frequently | decreases |\n| D | hit the walls of the syringe more frequently | increases |",
+    "options": [
+      {
+        "key": "A",
+        "text": "hit the walls of the syringe less frequently | decreases"
+      },
+      {
+        "key": "B",
+        "text": "hit the walls of the syringe less frequently | increases"
+      },
+      {
+        "key": "C",
+        "text": "hit the walls of the syringe more frequently | decreases"
+      },
+      {
+        "key": "D",
+        "text": "hit the walls of the syringe more frequently | increases"
+      }
+    ],
+    "correctOption": "D",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgMzgwIDEyMCcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J1NlYWxlZCBzeXJpbmdlIGNvbnRhaW5pbmcgZ2FzIHdpdGggcGx1bmdlcic+PHJlY3Qgd2lkdGg9JzM4MCcgaGVpZ2h0PScxMjAnIGZpbGw9JyNmZmZmZmYnLz48cmVjdCB4PScxMTAnIHk9JzM4JyB3aWR0aD0nMTcwJyBoZWlnaHQ9JzQ0JyBmaWxsPScjZTRlZmU5JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS44Jy8+PHJlY3QgeD0nMjgwJyB5PSc1Micgd2lkdGg9JzE4JyBoZWlnaHQ9JzE2JyBmaWxsPScjZDRkY2Q3JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS44Jy8+PHJlY3QgeD0nMTQwJyB5PSc0MCcgd2lkdGg9JzEyJyBoZWlnaHQ9JzQwJyBmaWxsPScjMTc1OTRhJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS40Jy8+PGxpbmUgeDE9JzYwJyB5MT0nNjAnIHgyPScxNDAnIHkyPSc2MCcgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc1MicgeT0nNDQnIHdpZHRoPSc4JyBoZWlnaHQ9JzMyJyBmaWxsPScjMTQxOTE4Jy8+PHRleHQgeD0nMjE1JyB5PSc2NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMwZjNkMzInPmdhczwvdGV4dD48dGV4dCB4PSc4NicgeT0nMjYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPScjNGI1NjUyJz5wbHVuZ2VyPC90ZXh0PjxsaW5lIHgxPSc5MicgeTE9JzMwJyB4Mj0nMTEwJyB5Mj0nNTYnIHN0cm9rZT0nIzRiNTY1Micgc3Ryb2tlLXdpZHRoPScxJy8+PHRleHQgeD0nMzI1JyB5PSc2NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyM0YjU2NTInPnNlYWxlZCBlbmQ8L3RleHQ+PC9zdmc+",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Pushing the plunger in decreases the volume at constant temperature, so gas particles collide with the walls more frequently, causing the pressure to increase.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q12",
+    "code": "0625/22/M/J/26 · Q12",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Thermal physics",
+    "subtopic": "Boyle's law (pV = constant)",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A gas at constant temperature has pressure p and volume V.\nWhich graph shows how p varies with V?",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },
+      {
+        "key": "B",
+        "text": ""
+      },
+      {
+        "key": "C",
+        "text": ""
+      },
+      {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "At constant temperature, pressure is inversely proportional to volume (pV = constant), giving a smooth hyperbola curving downward towards both axes without touching them (C).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q13",
+    "code": "0625/22/M/J/26 · Q13",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Thermal physics",
+    "subtopic": "Specific heat capacity",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "900 kJ of energy is transferred to a mass of water. The temperature of the water increases from 20 °C to 45 °C.\nThe specific heat capacity of water is 4200 J/(kg °C).\nWhich mass of water is heated?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.0086 kg"
+      },
+      {
+        "key": "B",
+        "text": "5.4 kg"
+      },
+      {
+        "key": "C",
+        "text": "8.6 kg"
+      },
+      {
+        "key": "D",
+        "text": "11 kg"
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "ΔT = 45 − 20 = 25 °C. E = 900 kJ = 900 000 J. Using m = E / (cΔT) = 900 000 / (4200 × 25) = 8.57 kg ≈ 8.6 kg.",
+    "examinerNote": "Forgetting to convert 900 kJ to 900 000 J leads to distractor A (0.0086 kg).",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q14",
+    "code": "0625/22/M/J/26 · Q14",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Thermal physics",
+    "subtopic": "Evaporation",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A beaker of liquid is heated slowly so that the liquid evaporates.\nDuring evaporation, from where do the more-energetic molecules leave the liquid?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A"
+      },
+      {
+        "key": "B",
+        "text": "B"
+      },
+      {
+        "key": "C",
+        "text": "C"
+      },
+      {
+        "key": "D",
+        "text": "D"
+      }
+    ],
+    "correctOption": "A",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgMjYwIDI0MCcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J0JlYWtlciBvZiBsaXF1aWQgaGVhdGVkIGZyb20gYmVsb3cgd2l0aCBwb2ludHMgQSwgQiwgQywgYW5kIEQnPjxyZWN0IHdpZHRoPScyNjAnIGhlaWdodD0nMjQwJyBmaWxsPScjZmZmZmZmJy8+PHBhdGggZD0nTTQyIDE4IFE1MCAxOCA1MCAyOCBMNTAgMTYyIFE1MCAxNzQgNjIgMTc0IEwxNzAgMTc0IFExODIgMTc0IDE4MiAxNjIgTDE4MiAyOCBRMTgyIDE4IDE5MCAxOCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTEgNjQgUTExNiA2NiAxODEgNjQgTDE4MSAxNjIgUTE4MSAxNzMgMTcwIDE3MyBMNjIgMTczIFE1MSAxNzMgNTEgMTYyIFonIGZpbGw9JyNlNGVmZTknLz48bGluZSB4MT0nNTAnIHkxPSc2NCcgeDI9JzE4MicgeTI9JzY0JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PGNpcmNsZSBjeD0nNzInIGN5PSc2OCcgcj0nMycgZmlsbD0nIzE3NTk0YScvPjx0ZXh0IHg9JzYyJyB5PSc3MScgdGV4dC1hbmNob3I9J2VuZCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZvbnQtd2VpZ2h0PSc3MDAnIGZpbGw9JyMwZjNkMzInPkE8L3RleHQ+PGNpcmNsZSBjeD0nMTI2JyBjeT0nMTEyJyByPSczJyBmaWxsPScjMTc1OTRhJy8+PHRleHQgeD0nMTE2JyB5PScxMTcnIHRleHQtYW5jaG9yPSdlbmQnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nNzAwJyBmaWxsPScjMGYzZDMyJz5CPC90ZXh0PjxjaXJjbGUgY3g9JzY4JyBjeT0nMTU0JyByPSczJyBmaWxsPScjMTc1OTRhJy8+PHRleHQgeD0nNjAnIHk9JzE1OCcgdGV4dC1hbmNob3I9J2VuZCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZvbnQtd2VpZ2h0PSc3MDAnIGZpbGw9JyMwZjNkMzInPkM8L3RleHQ+PGNpcmNsZSBjeD0nMTI2JyBjeT0nMTYyJyByPSczJyBmaWxsPScjMTc1OTRhJy8+PHRleHQgeD0nMTE2JyB5PScxNjcnIHRleHQtYW5jaG9yPSdlbmQnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEzJyBmb250LXdlaWdodD0nNzAwJyBmaWxsPScjMGYzZDMyJz5EPC90ZXh0PjxsaW5lIHgxPScxMTYnIHkxPScyMTInIHgyPScxMTYnIHkyPScxODInIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjgnLz48cG9seWdvbiBwb2ludHM9JzExNiwxNzggMTExLDE4OCAxMjEsMTg4JyBmaWxsPScjMTQxOTE4Jy8+PHRleHQgeD0nMTE2JyB5PScyMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPScjMTQxOTE4Jz5oZWF0PC90ZXh0PjxsaW5lIHgxPScxNjQnIHkxPScxMTInIHgyPScyMDgnIHkyPScxMDAnIHN0cm9rZT0nIzRiNTY1Micgc3Ryb2tlLXdpZHRoPScxLjInLz48dGV4dCB4PScyMTInIHk9JzEwNCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyM0YjU2NTInPmxpcXVpZDwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Evaporation occurs only at the surface of a liquid (point A), where the most energetic molecules escape into the air.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q15",
+    "code": "0625/22/M/J/26 · Q15",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Thermal physics",
+    "subtopic": "Boiling and evaporation",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A student uses a tall container and a shallow dish for two experiments heating water.\nThe same mass of water at room temperature is used in each experiment.\nThe tall container is heated until the water boils and the shallow dish is kept warm at a constant temperature with a fan blowing across it.\nWhich row shows the correct graph for the mass of water remaining in each experiment?",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },
+      {
+        "key": "B",
+        "text": ""
+      },
+      {
+        "key": "C",
+        "text": ""
+      },
+      {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "correctOption": "A",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgNDYwIDE1NScgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J1RhbGwgY29udGFpbmVyIGhlYXRlZCB0byBib2lsaW5nIGFuZCBzaGFsbG93IGRpc2ggd2l0aCBmYW4gaW4gd2FybSBjb25zdGFudCB0ZW1wZXJhdHVyZSBiYXRoJz48cmVjdCB3aWR0aD0nNDYwJyBoZWlnaHQ9JzE1NScgZmlsbD0nI2ZmZmZmZicvPjxwYXRoIGQ9J005MiAxMiBMOTIgMTAyIFE5MiAxMDggOTggMTA4IEwxMzggMTA4IFExNDQgMTA4IDE0NCAxMDIgTDE0NCAxMicgZmlsbD0nbm9uZScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNicvPjxyZWN0IHg9JzkzJyB5PSczMicgd2lkdGg9JzUwJyBoZWlnaHQ9Jzc1JyBmaWxsPScjZTRlZmU5Jy8+PGxpbmUgeDE9JzkyJyB5MT0nMzInIHgyPScxNDQnIHkyPSczMicgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNCcvPjxjaXJjbGUgY3g9JzEwNCcgY3k9JzQ2JyByPScyJyBmaWxsPScjZmZmZmZmJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMScvPjxjaXJjbGUgY3g9JzEyNCcgY3k9JzQ0JyByPScyJyBmaWxsPScjZmZmZmZmJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMScvPjxjaXJjbGUgY3g9JzExOCcgY3k9JzY4JyByPScyJyBmaWxsPScjZmZmZmZmJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMScvPjxjaXJjbGUgY3g9JzExMicgY3k9Jzc2JyByPScyJyBmaWxsPScjZmZmZmZmJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMScvPjxjaXJjbGUgY3g9JzEyMicgY3k9Jzk2JyByPScyJyBmaWxsPScjZmZmZmZmJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMScvPjxjaXJjbGUgY3g9JzExNCcgY3k9JzEwMicgcj0nMicgZmlsbD0nI2ZmZmZmZicgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEnLz48bGluZSB4MT0nMTE4JyB5MT0nMTM2JyB4Mj0nMTE4JyB5Mj0nMTE2JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS42Jy8+PHBvbHlnb24gcG9pbnRzPScxMTgsMTEyIDExNCwxMjAgMTIyLDEyMCcgZmlsbD0nIzE0MTkxOCcvPjx0ZXh0IHg9JzExOCcgeT0nMTUwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nIzE0MTkxOCc+aGVhdDwvdGV4dD48dGV4dCB4PScxMCcgeT0nMjQnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPScjNGI1NjUyJz50YWxsIGNvbnRhaW5lcjwvdGV4dD48bGluZSB4MT0nNzgnIHkxPScyMScgeDI9JzkyJyB5Mj0nMjQnIHN0cm9rZT0nIzRiNTY1Micgc3Ryb2tlLXdpZHRoPScxJy8+PHRleHQgeD0nNDInIHk9JzgwJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nIzRiNTY1Mic+d2F0ZXI8L3RleHQ+PGxpbmUgeDE9Jzc0JyB5MT0nNzcnIHgyPScxMDAnIHkyPSc4Nicgc3Ryb2tlPScjNGI1NjUyJyBzdHJva2Utd2lkdGg9JzEnLz48bGluZSB4MT0nMjM4JyB5MT0nNTgnIHgyPScyMzgnIHkyPScxMDgnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScyJy8+PGVsbGlwc2UgY3g9JzIzNCcgY3k9JzQ4JyByeD0nMTAnIHJ5PScxNCcgZmlsbD0nI2U0ZWZlOScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNCcvPjxlbGxpcHNlIGN4PScyNDgnIGN5PSc0Nicgcng9JzEyJyByeT0nOScgZmlsbD0nI2U0ZWZlOScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNCcvPjxlbGxpcHNlIGN4PScyNDInIGN5PSc3Micgcng9JzUnIHJ5PScxNCcgZmlsbD0nI2U0ZWZlOScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNCcvPjx0ZXh0IHg9JzE5OCcgeT0nNDQnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPScjNGI1NjUyJz5mYW48L3RleHQ+PGxpbmUgeDE9JzIxNicgeTE9JzQyJyB4Mj0nMjI4JyB5Mj0nNDYnIHN0cm9rZT0nIzRiNTY1Micgc3Ryb2tlLXdpZHRoPScxJy8+PHBvbHlnb24gcG9pbnRzPScyNjAsNzYgMzgyLDc2IDM3NCwxMDggMjY4LDEwOCcgZmlsbD0nI2U0ZWZlOScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPScyNTgnIHkxPSc3MCcgeDI9JzI2MCcgeTI9Jzc2JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzM4NCcgeTE9JzcwJyB4Mj0nMzgyJyB5Mj0nNzYnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSczOTInIHk9Jzg2JyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nIzRiNTY1Mic+c2hhbGxvdyBkaXNoPC90ZXh0PjxsaW5lIHgxPSczODAnIHkxPSc4NCcgeDI9JzM5MCcgeTI9JzgzJyBzdHJva2U9JyM0YjU2NTInIHN0cm9rZS13aWR0aD0nMScvPjx0ZXh0IHg9JzM5MicgeT0nMTA1JyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nIzRiNTY1Mic+d2F0ZXI8L3RleHQ+PGxpbmUgeDE9JzM2NCcgeTE9Jzk2JyB4Mj0nMzkwJyB5Mj0nMTAyJyBzdHJva2U9JyM0YjU2NTInIHN0cm9rZS13aWR0aD0nMScvPjx0ZXh0IHg9JzMyMScgeT0nMTI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMScgZmlsbD0nIzBmM2QzMic+d2FybSwgY29uc3RhbnQ8L3RleHQ+PHRleHQgeD0nMzIxJyB5PScxNDInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzExJyBmaWxsPScjMGYzZDMyJz50ZW1wZXJhdHVyZSBiYXRoPC90ZXh0Pjwvc3ZnPg==",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "In the tall container, very little mass is lost while heating up to 100 °C, and then mass decreases rapidly at a steady rate to zero while boiling. In the shallow dish, evaporation occurs immediately from t = 0 at a slower steady rate.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q16",
+    "code": "0625/22/M/J/26 · Q16",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Thermal physics",
+    "subtopic": "Thermal radiation",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A warm black surface emits radiation. It is decided to increase the amount of radiation emitted.\nWhich changes increase the amount of radiation emitted?\n1 making the surface hotter\n2 changing the colour of the surface to white\n3 decreasing the area of the surface",
+    "options": [
+      {
+        "key": "A",
+        "text": "1, 2 and 3"
+      },
+      {
+        "key": "B",
+        "text": "1 and 2 only"
+      },
+      {
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "key": "D",
+        "text": "1 only"
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "A hotter surface emits more thermal radiation (1). Changing from black to white reduces emission (white is a poorer emitter), and decreasing surface area reduces total radiation emitted.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q17",
+    "code": "0625/22/M/J/26 · Q17",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "General properties of waves",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "The diagram shows the displacement-time graph for a transverse wave moving at a speed of 2.0 m/s.\nWhat is the wavelength of the transverse wave?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.2 m"
+      },
+      {
+        "key": "B",
+        "text": "4.0 m"
+      },
+      {
+        "key": "C",
+        "text": "8.0 m"
+      },
+      {
+        "key": "D",
+        "text": "16 m"
+      }
+    ],
+    "correctOption": "D",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgNDQwIDE2NScgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J0Rpc3BsYWNlbWVudC10aW1lIGdyYXBoIG9mIGEgdHJhbnN2ZXJzZSB3YXZlIHdpdGggcGVyaW9kIDguMCBzIGFuZCBhbXBsaXR1ZGUgMS4yIG0nPjxyZWN0IHdpZHRoPSc0NDAnIGhlaWdodD0nMTY1JyBmaWxsPScjZmZmZmZmJy8+PGxpbmUgeDE9JzEzMicgeTE9JzEyJyB4Mj0nMTMyJyB5Mj0nMTUwJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzEyNicgeTE9JzgyJyB4Mj0nNDA4JyB5Mj0nODInIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nMTI2JyB5MT0nMzInIHgyPScxMzInIHkyPSczMicgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPScxMjYnIHkxPScxMzInIHgyPScxMzInIHkyPScxMzInIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nMTkyJyB5MT0nODInIHgyPScxOTInIHkyPSc4OCcgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPScyNTInIHkxPSc4MicgeDI9JzI1MicgeTI9Jzg4JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzMxMicgeTE9JzgyJyB4Mj0nMzEyJyB5Mj0nODgnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nMzcyJyB5MT0nODInIHgyPSczNzInIHkyPSc4OCcgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNScvPjxwYXRoIGQ9J00xMzIgODIgQzE0NyAxNiwgMTc3IDE2LCAxOTIgODIgQzIwNyAxNDgsIDIzNyAxNDgsIDI1MiA4MiBDMjY3IDE2LCAyOTcgMTYsIDMxMiA4MiBDMzI3IDE0OCwgMzU3IDE0OCwgMzcyIDgyIEMzODIgMzgsIDM5NiAyOCwgNDA2IDMyJyBmaWxsPSdub25lJyBzdHJva2U9JyMxNzU5NGEnIHN0cm9rZS13aWR0aD0nMi4yJy8+PHRleHQgeD0nMTIyJyB5PSczNicgdGV4dC1hbmNob3I9J2VuZCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMxNDE5MTgnPjEuMjwvdGV4dD48dGV4dCB4PScxMjInIHk9Jzg2JyB0ZXh0LWFuY2hvcj0nZW5kJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMicgZmlsbD0nIzE0MTkxOCc+MDwvdGV4dD48dGV4dCB4PScxMjInIHk9JzEzNicgdGV4dC1hbmNob3I9J2VuZCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMxNDE5MTgnPuKIkjEuMjwvdGV4dD48dGV4dCB4PScxMicgeT0nNTQnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPScjMTQxOTE4Jz5kaXNwbGFjZW1lbnQgLyBtPC90ZXh0Pjx0ZXh0IHg9JzEzMicgeT0nMTAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMicgZmlsbD0nIzE0MTkxOCc+MDwvdGV4dD48dGV4dCB4PScxOTInIHk9JzEwMicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMxNDE5MTgnPjQuMDwvdGV4dD48dGV4dCB4PScyNTInIHk9JzEwMicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMxNDE5MTgnPjguMDwvdGV4dD48dGV4dCB4PSczMTInIHk9JzEwMicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTInIGZpbGw9JyMxNDE5MTgnPjEyPC90ZXh0Pjx0ZXh0IHg9JzM3MicgeT0nMTAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMicgZmlsbD0nIzE0MTkxOCc+MTY8L3RleHQ+PHRleHQgeD0nNDEyJyB5PScxMTgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEyJyBmaWxsPScjMTQxOTE4Jz50aW1lIC8gczwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "From the graph, the period T = 8.0 s, so frequency f = 1 / T = 1 / 8.0 = 0.125 Hz. Wavelength λ = v / f = vT = 2.0 × 8.0 = 16 m.",
+    "examinerNote": "Watch the x-axis label: it is time / s (giving period T = 8.0 s), not distance / m.",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q18",
+    "code": "0625/22/M/J/26 · Q18",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "Refraction of light",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "When red light travels from air into glass, the speed of the light decreases from 3.0 × 10⁸ m/s to 2.1 × 10⁸ m/s.\nThe wavelength of the light in air is 620 nm.\nWhat is the wavelength of the light in the glass?",
+    "options": [
+      {
+        "key": "A",
+        "text": "430 nm"
+      },
+      {
+        "key": "B",
+        "text": "560 nm"
+      },
+      {
+        "key": "C",
+        "text": "620 nm"
+      },
+      {
+        "key": "D",
+        "text": "890 nm"
+      }
+    ],
+    "correctOption": "A",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Frequency stays constant during refraction, so v₁ / λ₁ = v₂ / λ₂. Therefore λ₂ = 620 × (2.1 × 10⁸ / 3.0 × 10⁸) = 434 nm ≈ 430 nm.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q19",
+    "code": "0625/22/M/J/26 · Q19",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "Reflection of light",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Which description of the image of an object in a plane mirror is correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "upright and real"
+      },
+      {
+        "key": "B",
+        "text": "upright and virtual"
+      },
+      {
+        "key": "C",
+        "text": "upside down and real"
+      },
+      {
+        "key": "D",
+        "text": "upside down and virtual"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "An image formed by a plane mirror is always same size, upright, laterally inverted, and virtual.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q20",
+    "code": "0625/22/M/J/26 · Q20",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "Law of reflection",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A light ray strikes a plane mirror and is reflected.\nWhich angle is always equal in size to the angle of reflection?",
+    "options": [
+      {
+        "key": "A",
+        "text": "the angle between the incident ray and the mirror"
+      },
+      {
+        "key": "B",
+        "text": "the angle between the incident ray and the normal to the mirror"
+      },
+      {
+        "key": "C",
+        "text": "the angle between the reflected ray and the mirror"
+      },
+      {
+        "key": "D",
+        "text": "the angle between the reflected ray and the incident ray"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "By the law of reflection, the angle of incidence (the angle between the incident ray and the normal to the mirror) is always equal to the angle of reflection.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q21",
+    "code": "0625/22/M/J/26 · Q21",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "Thin lenses and sight correction",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A student is short-sighted.\nThe student is standing in a park looking at a tree in the distance.\nWhere, in relation to the retina, does the eye form an image of the tree, and which type of lens is used to correct the image?\n\n| | location of image | type of lens |\n| --- | --- | --- |\n| A | behind retina | converging |\n| B | behind retina | diverging |\n| C | in front of retina | converging |\n| D | in front of retina | diverging |",
+    "options": [
+      {
+        "key": "A",
+        "text": "location of image: behind retina; type of lens: converging"
+      },
+      {
+        "key": "B",
+        "text": "location of image: behind retina; type of lens: diverging"
+      },
+      {
+        "key": "C",
+        "text": "location of image: in front of retina; type of lens: converging"
+      },
+      {
+        "key": "D",
+        "text": "location of image: in front of retina; type of lens: diverging"
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "In a short-sighted eye, light from a distant object is focused too strongly and forms an image in front of the retina. A diverging lens spreads the rays slightly so the image focuses on the retina.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q22",
+    "code": "0625/22/M/J/26 · Q22",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "Electromagnetic spectrum and digital signals",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Students are asked to distinguish between analogue and digital signals.\nWhich statement is correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Digital signals cannot transmit data at a higher rate than analogue signals."
+      },
+      {
+        "key": "B",
+        "text": "Digital signals travel slower than analogue signals."
+      },
+      {
+        "key": "C",
+        "text": "Digital signals cannot transmit sound data."
+      },
+      {
+        "key": "D",
+        "text": "Digital signals have values of 1 or 0."
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Digital signals consist of discrete binary values (1 or 0), whereas analogue signals vary continuously.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q23",
+    "code": "0625/22/M/J/26 · Q23",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "Sound",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A quiet sound is produced by a loudspeaker. The pitch of the sound remains constant, but the loudness of the sound is increased.\nWhich property of the sound wave is increased?",
+    "options": [
+      {
+        "key": "A",
+        "text": "amplitude"
+      },
+      {
+        "key": "B",
+        "text": "frequency"
+      },
+      {
+        "key": "C",
+        "text": "speed"
+      },
+      {
+        "key": "D",
+        "text": "wavelength"
+      }
+    ],
+    "correctOption": "A",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Loudness depends on the amplitude of the sound wave; constant pitch means frequency (and therefore wavelength at constant speed) does not change.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q24",
+    "code": "0625/22/M/J/26 · Q24",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Waves",
+    "subtopic": "Compressions and rarefactions",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "In still air, the air pressure is p and the average distance between the air particles is d.\nA sound wave produces rarefactions as it travels through the air.\nIn a rarefaction, the air pressure is P and the average distance between the air particles is D.\nWhich statement is correct?",
+    "options": [
+      {
+        "key": "A",
+        "text": "P > p and D > d"
+      },
+      {
+        "key": "B",
+        "text": "P > p and D < d"
+      },
+      {
+        "key": "C",
+        "text": "P < p and D > d"
+      },
+      {
+        "key": "D",
+        "text": "P < p and D < d"
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "In a rarefaction, air particles are spread further apart than in still air (D > d), so the air pressure is lower than normal (P < p).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q25",
+    "code": "0625/22/M/J/26 · Q25",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Simple phenomena of magnetism",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Which diagram shows the magnetic field around a bar magnet?",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },
+      {
+        "key": "B",
+        "text": ""
+      },
+      {
+        "key": "C",
+        "text": ""
+      },
+      {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "correctOption": "A",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Magnetic field lines outside a bar magnet loop from the North pole (N) to the South pole (S) on both sides of the magnet, with arrows pointing from N to S (A).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q26",
+    "code": "0625/22/M/J/26 · Q26",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Electromagnets",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A crane uses an electromagnet to move heavy vehicles around in a scrap metal yard.\nWhy does the crane use an electromagnet?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Electromagnets are always stronger than all other magnets."
+      },
+      {
+        "key": "B",
+        "text": "Electromagnets attract all metals."
+      },
+      {
+        "key": "C",
+        "text": "Electromagnets attract all non-metals."
+      },
+      {
+        "key": "D",
+        "text": "Electromagnets can be switched on and off."
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "An electromagnet can be switched on to pick up ferrous scrap metal and switched off to release it.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q27",
+    "code": "0625/22/M/J/26 · Q27",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Current-voltage characteristics",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "What is the current-voltage (I-V) graph of a filament lamp?",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },
+      {
+        "key": "B",
+        "text": ""
+      },
+      {
+        "key": "C",
+        "text": ""
+      },
+      {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "As voltage increases, the filament heats up and its resistance increases, so current increases at a decreasing rate (the gradient I/V flattens towards the V-axis) symmetrically in both directions (B).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q28",
+    "code": "0625/22/M/J/26 · Q28",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Electrical energy and electrical power",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "There is an electric current I in a resistor for a time t.\nThe potential difference (p.d.) across the resistor is V.\nWhich equation can be used to calculate the energy E transferred in the resistor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "E = I × V × t"
+      },
+      {
+        "key": "B",
+        "text": "E = (I × V) / t"
+      },
+      {
+        "key": "C",
+        "text": "E = I / (V × t)"
+      },
+      {
+        "key": "D",
+        "text": "E = V / (I × t)"
+      }
+    ],
+    "correctOption": "A",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Electrical power P = I × V and energy transferred E = P × t = I × V × t.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q29",
+    "code": "0625/22/M/J/26 · Q29",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Resistors in parallel",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Two resistors, X and Y, are connected in parallel.\nThe two resistors have a combined resistance of 24 Ω.\nResistor X has a resistance of 40 Ω.\nWhat is the resistance of resistor Y?",
+    "options": [
+      {
+        "key": "A",
+        "text": "16 Ω"
+      },
+      {
+        "key": "B",
+        "text": "32 Ω"
+      },
+      {
+        "key": "C",
+        "text": "60 Ω"
+      },
+      {
+        "key": "D",
+        "text": "64 Ω"
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Using 1/R = 1/R_X + 1/R_Y: 1/24 = 1/40 + 1/R_Y ⇒ 1/R_Y = 1/24 − 1/40 = (5 − 3)/120 = 2/120 = 1/60 ⇒ R_Y = 60 Ω.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q30",
+    "code": "0625/22/M/J/26 · Q30",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Electrical safety",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Electrical appliances are connected to a mains circuit by an extension lead with multiple sockets.\nWhich situation may cause the cable of the extension lead to overheat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Appliances are connected using plugs containing fuses with low ratings."
+      },
+      {
+        "key": "B",
+        "text": "Appliance cables are surrounded by damp conditions."
+      },
+      {
+        "key": "C",
+        "text": "The earth wire touches the metal casing of one of the appliances."
+      },
+      {
+        "key": "D",
+        "text": "Multiple appliances are connected to one socket."
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Connecting multiple appliances in parallel to one extension socket increases the total current drawn through the extension cable, which can cause it to overheat.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q31",
+    "code": "0625/22/M/J/26 · Q31",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Magnetic effect of a current",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "The diagrams show a straight wire carrying a current directed into the page.\nWhich diagram shows the pattern and the direction of the magnetic field due to the current in the straight wire?",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },
+      {
+        "key": "B",
+        "text": ""
+      },
+      {
+        "key": "C",
+        "text": ""
+      },
+      {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "correctOption": "A",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "By the right-hand grip rule with thumb pointing into the page, fingers curl clockwise. The magnetic field is strongest near the wire, so the concentric circles are closer together near the wire and further apart further away (A).",
+    "examinerNote": "Both field direction (clockwise) and line spacing (closer together near the wire) must be correct.",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q32",
+    "code": "0625/22/M/J/26 · Q32",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Force on a charged particle in a magnetic field",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A beam of electrons in a vacuum is directed into a region of uniform magnetic field.\nThe initial direction of the beam is perpendicular to the field lines as shown.\nThe beam is deflected by the magnetic field.\nIn which direction is the beam deflected?",
+    "options": [
+      {
+        "key": "A",
+        "text": "upwards"
+      },
+      {
+        "key": "B",
+        "text": "downwards"
+      },
+      {
+        "key": "C",
+        "text": "out of the page"
+      },
+      {
+        "key": "D",
+        "text": "into the page"
+      }
+    ],
+    "correctOption": "C",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgMzgwIDIxMCcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J0VsZWN0cm9uIGJlYW0gZW50ZXJpbmcgdW5pZm9ybSBkb3dud2FyZCBtYWduZXRpYyBmaWVsZCBiZXR3ZWVuIE4gcG9sZSBhbmQgUyBwb2xlJz48cmVjdCB3aWR0aD0nMzgwJyBoZWlnaHQ9JzIxMCcgZmlsbD0nI2ZmZmZmZicvPjxyZWN0IHg9JzIyMCcgeT0nMTQnIHdpZHRoPScxMzQnIGhlaWdodD0nMjgnIGZpbGw9JyNlNGVmZTknIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PScyODcnIHk9JzMzJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZmlsbD0nIzBmM2QzMic+TiBwb2xlPC90ZXh0PjxyZWN0IHg9JzIyMCcgeT0nMTY4JyB3aWR0aD0nMTM0JyBoZWlnaHQ9JzI4JyBmaWxsPScjZTRlZmU5JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMjg3JyB5PScxODcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEzJyBmaWxsPScjMGYzZDMyJz5TIHBvbGU8L3RleHQ+PGcgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuMyc+PGxpbmUgeDE9JzIzMicgeTE9JzQyJyB4Mj0nMjMyJyB5Mj0nMTY4Jy8+PGxpbmUgeDE9JzI1NCcgeTE9JzQyJyB4Mj0nMjU0JyB5Mj0nMTY4Jy8+PGxpbmUgeDE9JzI3NicgeTE9JzQyJyB4Mj0nMjc2JyB5Mj0nMTY4Jy8+PGxpbmUgeDE9JzI5OCcgeTE9JzQyJyB4Mj0nMjk4JyB5Mj0nMTY4Jy8+PGxpbmUgeDE9JzMyMCcgeTE9JzQyJyB4Mj0nMzIwJyB5Mj0nMTY4Jy8+PGxpbmUgeDE9JzM0MicgeTE9JzQyJyB4Mj0nMzQyJyB5Mj0nMTY4Jy8+PC9nPjxnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjMnPjxwb2x5bGluZSBwb2ludHM9JzIyOCwxMDAgMjMyLDEwOCAyMzYsMTAwJy8+PHBvbHlsaW5lIHBvaW50cz0nMjUwLDEwMCAyNTQsMTA4IDI1OCwxMDAnLz48cG9seWxpbmUgcG9pbnRzPScyNzIsMTAwIDI3NiwxMDggMjgwLDEwMCcvPjxwb2x5bGluZSBwb2ludHM9JzI5NCwxMDAgMjk4LDEwOCAzMDIsMTAwJy8+PHBvbHlsaW5lIHBvaW50cz0nMzE2LDEwMCAzMjAsMTA4IDMyNCwxMDAnLz48cG9seWxpbmUgcG9pbnRzPSczMzgsMTAwIDM0MiwxMDggMzQ2LDEwMCcvPjwvZz48bGluZSB4MT0nMTMyJyB5MT0nMTA1JyB4Mj0nMjMyJyB5Mj0nMTA1JyBzdHJva2U9JyMxNzU5NGEnIHN0cm9rZS13aWR0aD0nMS44JyBzdHJva2UtZGFzaGFycmF5PSc1IDQnLz48cG9seWxpbmUgcG9pbnRzPScxNzYsMTAwIDE4NSwxMDUgMTc2LDExMCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMTc1OTRhJyBzdHJva2Utd2lkdGg9JzEuOCcvPjx0ZXh0IHg9JzE0JyB5PSc5OCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9JyMxNDE5MTgnPmluaXRpYWwgcGF0aCBvZjwvdGV4dD48dGV4dCB4PScxNCcgeT0nMTE2JyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZmlsbD0nIzE0MTkxOCc+ZWxlY3Ryb24gYmVhbTwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Electrons travel to the right, so conventional current is to the left. The magnetic field is downwards (N to S). Applying Fleming's left-hand rule (first finger down, second finger left) gives the thumb pointing out of the page (C).",
+    "examinerNote": "Remember that electrons are negatively charged, so conventional current is opposite to the direction of electron motion.",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q33",
+    "code": "0625/22/M/J/26 · Q33",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Electricity and magnetism",
+    "subtopic": "Transformers",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A 100% efficient transformer has 4500 turns on its primary coil and 900 turns on its secondary coil.\nThe primary coil is supplied with a current of 1.5 A at a voltage of 240 V.\nWhat is the current in the secondary coil?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.30 A"
+      },
+      {
+        "key": "B",
+        "text": "7.5 A"
+      },
+      {
+        "key": "C",
+        "text": "160 A"
+      },
+      {
+        "key": "D",
+        "text": "360 A"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "V_s = V_p × (N_s / N_p) = 240 × (900 / 4500) = 48 V. For a 100% efficient transformer, I_p V_p = I_s V_s ⇒ I_s = (1.5 × 240) / 48 = 7.5 A.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q34",
+    "code": "0625/22/M/J/26 · Q34",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Nuclear physics",
+    "subtopic": "The nuclear model of the atom",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "The diagrams represent the protons, neutrons and electrons in different atoms and ions.\nWhich diagram shows a negatively charged ion?",
+    "options": [
+      {
+        "key": "A",
+        "text": ""
+      },
+      {
+        "key": "B",
+        "text": ""
+      },
+      {
+        "key": "C",
+        "text": ""
+      },
+      {
+        "key": "D",
+        "text": ""
+      }
+    ],
+    "correctOption": "D",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "D",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "A negatively charged ion has more electrons than protons (D).",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q35",
+    "code": "0625/22/M/J/26 · Q35",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Nuclear physics",
+    "subtopic": "Deflection of radioactive emissions in electric fields",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "The diagram shows a beam of α-particles, β-particles and γ-rays moving in a vacuum towards the space between a pair of charged plates.\nWhich row shows the deflections of the different particles?\n\n| | deflection of α-particles | deflection of β-particles | deflection of γ-rays |\n| --- | --- | --- | --- |\n| A | towards X | towards Y | undeflected |\n| B | towards Y | towards X | undeflected |\n| C | undeflected | undeflected | towards X |\n| D | undeflected | towards X | towards Y |",
+    "options": [
+      {
+        "key": "A",
+        "text": "α-particles: towards X; β-particles: towards Y; γ-rays: undeflected"
+      },
+      {
+        "key": "B",
+        "text": "α-particles: towards Y; β-particles: towards X; γ-rays: undeflected"
+      },
+      {
+        "key": "C",
+        "text": "α-particles: undeflected; β-particles: undeflected; γ-rays: towards X"
+      },
+      {
+        "key": "D",
+        "text": "α-particles: undeflected; β-particles: towards X; γ-rays: towards Y"
+      }
+    ],
+    "correctOption": "A",
+    "diagramImg": "data:image/svg+xml;charset=utf-8;base64,PHN2ZyB2aWV3Qm94PScwIDAgNDYwIDE1NScgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyByb2xlPSdpbWcnIGFyaWEtbGFiZWw9J0JlYW0gb2YgYWxwaGEsIGJldGEsIGFuZCBnYW1tYSByYWRpYXRpb24gZW50ZXJpbmcgYmV0d2VlbiBwbGF0ZSBYIGF0IC01MDAwIFYgYW5kIHBsYXRlIFkgYXQgKzUwMDAgVic+PHJlY3Qgd2lkdGg9JzQ2MCcgaGVpZ2h0PScxNTUnIGZpbGw9JyNmZmZmZmYnLz48bGluZSB4MT0nMTInIHkxPSc3OCcgeDI9JzE5NicgeTI9Jzc4JyBzdHJva2U9JyMxNzU5NGEnIHN0cm9rZS13aWR0aD0nMicvPjxwb2x5Z29uIHBvaW50cz0nMjAyLDc4IDE5Miw3MyAxOTIsODMnIGZpbGw9JyMxNzU5NGEnLz48dGV4dCB4PScxOCcgeT0nNDQnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEzJyBmaWxsPScjMTQxOTE4Jz5iZWFtIG9mIM6xLXBhcnRpY2xlcyw8L3RleHQ+PHRleHQgeD0nMTQnIHk9JzY0JyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZmlsbD0nIzE0MTkxOCc+zrItcGFydGljbGVzIGFuZCDOsy1yYXlzPC90ZXh0PjxyZWN0IHg9JzIwNCcgeT0nNTInIHdpZHRoPScxODYnIGhlaWdodD0nNScgZmlsbD0nI2U0ZWZlOScgc3Ryb2tlPScjMTQxOTE4JyBzdHJva2Utd2lkdGg9JzEuNCcvPjxsaW5lIHgxPScyOTcnIHkxPScxMCcgeDI9JzI5NycgeTI9JzUyJyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMzA0JyB5PSc0NCcgZm9udC1mYW1pbHk9J1B1YmxpYyBTYW5zLCBzeXN0ZW0tdWksIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9JyMwZjNkMzInPuKIkjUwMDAgVjwvdGV4dD48dGV4dCB4PSc0MDAnIHk9JzU5JyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZmlsbD0nIzE0MTkxOCc+cGxhdGUgWDwvdGV4dD48cmVjdCB4PScyMDQnIHk9Jzk4JyB3aWR0aD0nMTg2JyBoZWlnaHQ9JzUnIGZpbGw9JyNlNGVmZTknIHN0cm9rZT0nIzE0MTkxOCcgc3Ryb2tlLXdpZHRoPScxLjQnLz48bGluZSB4MT0nMjk3JyB5MT0nMTAzJyB4Mj0nMjk3JyB5Mj0nMTQ2JyBzdHJva2U9JyMxNDE5MTgnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMzA0JyB5PScxMjQnIGZvbnQtZmFtaWx5PSdQdWJsaWMgU2Fucywgc3lzdGVtLXVpLCBzYW5zLXNlcmlmJyBmb250LXNpemU9JzEzJyBmaWxsPScjMGYzZDMyJz4rNTAwMCBWPC90ZXh0Pjx0ZXh0IHg9JzQwMCcgeT0nMTA1JyBmb250LWZhbWlseT0nUHVibGljIFNhbnMsIHN5c3RlbS11aSwgc2Fucy1zZXJpZicgZm9udC1zaXplPScxMycgZmlsbD0nIzE0MTkxOCc+cGxhdGUgWTwvdGV4dD48L3N2Zz4=",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "A",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "α-particles are positively charged so they deflect towards the negative plate X; β-particles are negatively charged so they deflect towards the positive plate Y; γ-rays are uncharged electromagnetic waves so they are undeflected.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q36",
+    "code": "0625/22/M/J/26 · Q36",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Nuclear physics",
+    "subtopic": "Radioactive decay equations",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A nucleus of radon, Rn, emits an α-particle and changes into a nucleus of polonium, Po. The equation shows the change.\nᵃ₈₆Rn → ²¹⁴_bPo + ⁴₂α\nWhat are the values of a and b?\n\n| | a | b |\n| --- | --- | --- |\n| A | 210 | 84 |\n| B | 210 | 88 |\n| C | 218 | 84 |\n| D | 218 | 88 |",
+    "options": [
+      {
+        "key": "A",
+        "text": "a = 210, b = 84"
+      },
+      {
+        "key": "B",
+        "text": "a = 210, b = 88"
+      },
+      {
+        "key": "C",
+        "text": "a = 218, b = 84"
+      },
+      {
+        "key": "D",
+        "text": "a = 218, b = 88"
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Conserving nucleon number: a = 214 + 4 = 218. Conserving proton number: 86 = b + 2 ⇒ b = 84.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q37",
+    "code": "0625/22/M/J/26 · Q37",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Nuclear physics",
+    "subtopic": "Half-life and background radiation",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A radioactive isotope has a half-life of 8.0 days.\nA detector close to a sample of this isotope gives a count rate of 200 counts per minute.\nWithout the source, the background count is 20 counts per minute.\nWhat is the count rate due to the source after 8.0 days?",
+    "options": [
+      {
+        "key": "A",
+        "text": "80 counts per minute"
+      },
+      {
+        "key": "B",
+        "text": "90 counts per minute"
+      },
+      {
+        "key": "C",
+        "text": "100 counts per minute"
+      },
+      {
+        "key": "D",
+        "text": "110 counts per minute"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Initial count rate due to the source alone = 200 − 20 = 180 counts per minute. After one half-life (8.0 days), the count rate due to the source halves to 180 / 2 = 90 counts per minute.",
+    "examinerNote": "The question asks for the count rate due to the source (90 counts/min), not the total detector reading (110 counts/min).",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q38",
+    "code": "0625/22/M/J/26 · Q38",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Nuclear physics",
+    "subtopic": "Safety precautions",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "A radiographer works in an area where there is a radioactive source.\nThe radiographer wears a lead apron.\nHow does the apron act as a safety precaution?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It increases the distance between the radiographer and the source."
+      },
+      {
+        "key": "B",
+        "text": "It reduces the time that the radiographer is exposed to radiation."
+      },
+      {
+        "key": "C",
+        "text": "It shields the radiographer by absorbing some of the radiation."
+      },
+      {
+        "key": "D",
+        "text": "It stops radiation reaching the radiographer by reflecting the radiation."
+      }
+    ],
+    "correctOption": "C",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "C",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Lead is a dense material that acts as shielding by absorbing a large proportion of ionising radiation before it reaches the body.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q39",
+    "code": "0625/22/M/J/26 · Q39",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Space physics",
+    "subtopic": "Orbital speed",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Easy",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Which expression is correct for the orbital period of the Moon around the Earth?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2πrv"
+      },
+      {
+        "key": "B",
+        "text": "2πr / v"
+      },
+      {
+        "key": "C",
+        "text": "2πr²v"
+      },
+      {
+        "key": "D",
+        "text": "2πr² / v"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "Average orbital speed v = 2πr / T, so rearranging for orbital period gives T = 2πr / v.",
+    "examinerNote": "",
+    "sample": false
+  },
+  {
+    "id": "pd-0625-0625-22-m-j-26-q40",
+    "code": "0625/22/M/J/26 · Q40",
+    "board": "Cambridge (CIE)",
+    "level": "IGCSE",
+    "subjectCode": "0625",
+    "subjectName": "Physics",
+    "topic": "Space physics",
+    "subtopic": "The light-year",
+    "paper": "Paper 2 (Extended)",
+    "year": 2026,
+    "season": "May/June",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "marks": 1,
+    "timeMinutes": 2,
+    "prompt": "Proxima Centauri is one of the closest stars to the Earth and is located approximately 4.3 light-years away.\nWhat is this distance in kilometres?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.3 × 10⁹ km"
+      },
+      {
+        "key": "B",
+        "text": "4.1 × 10¹³ km"
+      },
+      {
+        "key": "C",
+        "text": "2.2 × 10¹⁵ km"
+      },
+      {
+        "key": "D",
+        "text": "4.1 × 10¹⁶ km"
+      }
+    ],
+    "correctOption": "B",
+    "markScheme": [
+      {
+        "code": "B1",
+        "text": "B",
+        "marks": 1
+      }
+    ],
+    "workedSolution": "1 light-year ≈ 9.5 × 10¹⁵ m = 9.5 × 10¹² km. Multiplying by 4.3 gives 4.3 × 9.5 × 10¹² km = 4.085 × 10¹³ km ≈ 4.1 × 10¹³ km.",
+    "examinerNote": "Distractor D (4.1 × 10¹⁶) is the distance in metres rather than kilometres.",
+    "sample": false
+  }
+]
